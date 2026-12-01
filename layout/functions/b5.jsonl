@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":163424,"/size":16,"@id":"_aligned_offset_malloc_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478254,"/size":30,"@id":"_callthreadstart$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293136,"/size":48,"@id":"_fwprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276864,"/size":2944,"@id":"_vcwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476616,"/size":12,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291760,"/size":48,"@id":"fprintf_s"}

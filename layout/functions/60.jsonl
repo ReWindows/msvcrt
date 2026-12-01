@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":176864,"/size":272,"@id":"__wcserror_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103520,"/size":48,"@id":"_aligned_free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9104,"/size":192,"@id":"_ecvt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117300,"/size":188,"@id":"_free_osfhnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149776,"/size":464,"@id":"_mbsnbcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321208,"/size":664,"@id":"_tmpfile_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18912,"/size":16,"@id":"_toupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308000,"/size":32,"@id":"_wfopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477994,"/size":27,"@id":"_wsetlocale$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13616,"/size":16,"@id":"iswprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196688,"/size":205,"@id":"shortsort_s"}

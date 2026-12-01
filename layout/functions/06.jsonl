@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":198336,"/size":92,"@id":"RtlpImageNtHeader"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425200,"/size":32,"@id":"_finitef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291280,"/size":48,"@id":"_fprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399520,"/size":448,"@id":"_gmtime32_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304304,"/size":32,"@id":"_vscprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322544,"/size":279,"@id":"init_namebuf"}

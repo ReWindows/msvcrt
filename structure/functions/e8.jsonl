@@ -1,0 +1,11 @@
+{"@id":"?__SetUnwindTryBlock@@YAXPEA_KPEAU_DISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z","symbol_ids":["?__SetUnwindTryBlock@@YAXPEA_KPEAU_DISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"]}
+{"@id":"_IsNonwritableInCurrentImage$filt$0","symbol_ids":["_IsNonwritableInCurrentImage$filt$0","__RTCastToVoid$filt$0","__RTtypeid$filt$0"]}
+{"@id":"_aligned_free_dbg","symbol_ids":["_aligned_free_dbg"]}
+{"@id":"_cwprintf_s","symbol_ids":["_cwprintf_s"]}
+{"@id":"_gmtime64_s","symbol_ids":["_gmtime64_s"]}
+{"@id":"_isctype","symbol_ids":["_isctype"]}
+{"@id":"_iswspace_l","symbol_ids":["_iswspace_l"]}
+{"@id":"_localtime64_s","symbol_ids":["_localtime64_s"]}
+{"@id":"_mbscoll_l","symbol_ids":["_mbscoll_l"]}
+{"@id":"_wsplitpath_helper","symbol_ids":["_wsplitpath_helper"]}
+{"@id":"sqrtf","symbol_ids":["sqrtf"]}

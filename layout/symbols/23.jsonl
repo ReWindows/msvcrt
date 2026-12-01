@@ -1,0 +1,16 @@
+{"/rva":506560,"/size":0,"/vaddr":4564957888,"@id":"??_C@_0BA@BEFEIGJJ@spanish?9bolivia?$AA@"}
+{"/rva":507960,"/size":0,"/vaddr":4564959288,"@id":"??_C@_0CM@FAHFJNHO@R6016?$AN?6?9?5not?5enough?5space?5for?5th@"}
+{"/rva":588760,"/size":0,"/vaddr":4565040088,"@id":"_CrtLock_Locktab"}
+{"/rva":608196,"/size":0,"/vaddr":4565059524,"@id":"__app_type"}
+{"/procedure_size":860,"/rva":171252,"/size":860,"/vaddr":4564622580,"@id":"__crtCompareStringA_stat"}
+{"/rva":238736,"/size":28,"/vaddr":4564690064,"@id":"__crtExitProcess"}
+{"/rva":521128,"/size":0,"/vaddr":4564972456,"@id":"__real@40471547652b82fe"}
+{"/rva":238964,"/size":108,"/vaddr":4564690292,"@id":"_cinit"}
+{"/rva":110368,"/size":240,"/vaddr":4564561696,"@id":"_commit"}
+{"/procedure_size":24,"/rva":479025,"/size":24,"/vaddr":4564930353,"@id":"_fdopen$fin$0"}
+{"/rva":289824,"/size":0,"/vaddr":4564741152,"@id":"_fgetwchar"}
+{"/rva":179728,"/size":16,"/vaddr":4564631056,"@id":"_rotl"}
+{"/rva":307200,"/size":144,"/vaddr":4564758528,"@id":"_vswprintf_s_l"}
+{"/rva":432208,"/size":672,"/vaddr":4564883536,"@id":"acosf"}
+{"/rva":454528,"/size":160,"/vaddr":4564905856,"@id":"modff"}
+{"/rva":224800,"/size":112,"/vaddr":4564676128,"@id":"vswprintf_s"}

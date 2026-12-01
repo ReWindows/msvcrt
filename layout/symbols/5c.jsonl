@@ -1,0 +1,16 @@
+{"/rva":524296,"/size":0,"/vaddr":4564975624,"@id":"??_C@_03MGHMBJCF@log?$AA@"}
+{"/rva":510356,"/size":0,"/vaddr":4564961684,"@id":"??_C@_03ODNJBKGA@Mar?$AA@"}
+{"/rva":495320,"/size":0,"/vaddr":4564946648,"@id":"??_C@_04JLMDILM@?4exe?$AA@"}
+{"/rva":495360,"/size":0,"/vaddr":4564946688,"@id":"??_C@_1BK@MGMFAEKH@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/procedure_size":1639,"/rva":389744,"/size":1639,"/vaddr":4564841072,"@id":"_W_expandtime"}
+{"/rva":53168,"/size":400,"/vaddr":4564504496,"@id":"__RTDynamicCast"}
+{"/rva":488312,"/size":0,"/vaddr":4564939640,"@id":"__imp_GetVersionExW"}
+{"/rva":318012,"/size":180,"/vaddr":4564769340,"@id":"_fseek_nolock"}
+{"/rva":136080,"/size":112,"/vaddr":4564587408,"@id":"_ismbbkana_l"}
+{"/rva":114368,"/size":432,"/vaddr":4564565696,"@id":"_kbhit_nolock"}
+{"/procedure_size":20,"/rva":477840,"/size":20,"/vaddr":4564929168,"@id":"_onexit$fin$0"}
+{"/rva":310992,"/size":64,"/vaddr":4564762320,"@id":"_wscanf_l"}
+{"/rva":7232,"/size":144,"/vaddr":4564458560,"@id":"isspace"}
+{"/rva":377952,"/size":48,"/vaddr":4564829280,"@id":"memchr"}
+{"/rva":372576,"/size":16,"/vaddr":4564823904,"@id":"strxfrm"}
+{"/rva":459424,"/size":884,"/vaddr":4564910752,"@id":"tanf"}

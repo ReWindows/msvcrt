@@ -1,0 +1,15 @@
+{"/rva":495336,"/size":0,"/vaddr":4564946664,"@id":"??_C@_04NEEFLLOK@?4bat?$AA@"}
+{"/rva":506448,"/size":0,"/vaddr":4564957776,"@id":"??_C@_09BAFFPPHE@norwegian?$AA@"}
+{"/rva":504080,"/size":0,"/vaddr":4564955408,"@id":"??_C@_0BC@HKPNECK@Exec?5format?5error?$AA@"}
+{"/rva":506688,"/size":0,"/vaddr":4564958016,"@id":"??_C@_0BE@MFOOKJAI@spanish?9el?5salvador?$AA@"}
+{"/rva":495468,"/size":0,"/vaddr":4564946796,"@id":"??_C@_15HEJOKEHO@?$AA?$DP?$AA?$CK?$AA?$AA@"}
+{"/rva":82260,"/size":16,"/vaddr":4564533588,"@id":"?_ValidateWrite@@YAHPEAXI@Z"}
+{"/rva":199984,"/size":32,"/vaddr":4564651312,"@id":"_NLG_Notify"}
+{"/rva":487816,"/size":0,"/vaddr":4564939144,"@id":"__imp_GetLocaleInfoA"}
+{"/rva":531564,"/size":0,"/vaddr":4564982892,"@id":"__real@3e9058e0"}
+{"/rva":109228,"/size":420,"/vaddr":4564560556,"@id":"_chsize_nolock"}
+{"/rva":608232,"/size":0,"/vaddr":4565059560,"@id":"_core_crt_dll_init_completed"}
+{"/rva":136288,"/size":32,"/vaddr":4564587616,"@id":"_ismbbkpunct_l"}
+{"/rva":239908,"/size":16,"/vaddr":4564691236,"@id":"_unlockexit"}
+{"/rva":34488,"/size":72,"/vaddr":4564485816,"@id":"_validdrive"}
+{"/procedure_size":25,"/rva":478755,"/size":25,"/vaddr":4564930083,"@id":"_wtmpnam_helper$fin$0"}

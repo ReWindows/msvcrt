@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":366648,"/size":408,"@id":"_flswbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104896,"/size":80,"@id":"_heapmin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49912,"/size":40,"@id":"_initp_eh_hooks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135936,"/size":32,"@id":"_ismbbgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13376,"/size":32,"@id":"_iswxdigit_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431216,"/size":240,"@id":"_logbf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368784,"/size":32,"@id":"_stricoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303760,"/size":32,"@id":"_vprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304816,"/size":32,"@id":"_vsnprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377408,"/size":96,"@id":"_wcsupr_s_l"}

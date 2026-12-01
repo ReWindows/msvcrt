@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15840,"/size":352,"@id":"_mbtowc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304144,"/size":28,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430432,"/size":240,"@id":"_yn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476816,"/size":12,"@id":"`__ExceptionPtrCurrentException'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383760,"/size":176,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245756,"/size":529,"@id":"wparse_cmdline#1"}

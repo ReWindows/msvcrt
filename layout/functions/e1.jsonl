@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":82476,"/size":132,"@id":"?__StateFromIp@@YAHPEBU_s_FuncInfo@@PEAU_DISPATCHER_CONTEXT@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261332,"/size":3056,"@id":"_cprinput_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111120,"/size":80,"@id":"_creat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118260,"/size":300,"@id":"_getwch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138272,"/size":96,"@id":"_ismbclegal_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297232,"/size":48,"@id":"_printf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350592,"/size":2716,"@id":"_woutput_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37824,"/size":64,"@id":"_wremove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292000,"/size":64,"@id":"fscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382064,"/size":48,"@id":"wcscpy"}

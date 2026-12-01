@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":396224,"/size":144,"@id":"_ctime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136592,"/size":224,"@id":"_ismbcalnum_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150240,"/size":576,"@id":"_mbsnbcpy_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162224,"/size":16,"@id":"_mbstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307440,"/size":32,"@id":"_vwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188080,"/size":368,"@id":"_wmakepath_s"}

@@ -1,0 +1,19 @@
+{"/rva":497668,"/size":0,"/vaddr":4564948996,"@id":"??_C@_03OPGICMGF@?$HN?8?5?$AA@"}
+{"/rva":519160,"/size":0,"/vaddr":4564970488,"@id":"??_C@_04LAGPAAHP@sinf?$AA@"}
+{"/rva":496136,"/size":0,"/vaddr":4564947464,"@id":"??_C@_08LHJFAFGD@operator?$AA@"}
+{"/rva":588360,"/size":0,"/vaddr":4565039688,"@id":"_CrtLock_Conio_DEBUG"}
+{"/rva":531584,"/size":0,"/vaddr":4564982912,"@id":"__real@3f666666"}
+{"/rva":512920,"/size":0,"/vaddr":4564964248,"@id":"__real@3fddac670561bb4f"}
+{"/rva":245504,"/size":252,"/vaddr":4564696832,"@id":"__wsetargv"}
+{"/procedure_size":27,"/rva":476872,"/size":27,"/vaddr":4564928200,"@id":"_cgetws_s$fin$0"}
+{"/rva":257696,"/size":48,"/vaddr":4564709024,"@id":"_cprintf_s"}
+{"/procedure_size":23,"/rva":477110,"/size":23,"/vaddr":4564928438,"@id":"_dup$fin$0"}
+{"/rva":88656,"/size":96,"/vaddr":4564539984,"@id":"_execv"}
+{"/rva":200496,"/size":0,"/vaddr":4564651824,"@id":"_fpclear"}
+{"/rva":104880,"/size":16,"/vaddr":4564556208,"@id":"_heapset"}
+{"/rva":136480,"/size":32,"/vaddr":4564587808,"@id":"_ismbbpunct_l"}
+{"/procedure_size":71,"/rva":477299,"/size":71,"/vaddr":4564928627,"@id":"_open$fin$0"}
+{"/rva":399184,"/size":172,"/vaddr":4564850512,"@id":"_setsystime"}
+{"/rva":370416,"/size":240,"/vaddr":4564821744,"@id":"_strnicmp_l"}
+{"/procedure_size":32,"/rva":4096,"/size":32,"/vaddr":4564455424,"@id":"`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/rva":383936,"/size":212,"/vaddr":4564835264,"@id":"wcstok_s"}

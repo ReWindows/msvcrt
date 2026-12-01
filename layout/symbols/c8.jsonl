@@ -1,0 +1,17 @@
+{"/rva":83924,"/size":392,"/vaddr":4564535252,"@id":"??0__ExceptionPtr@@AEAA@PEBUEHExceptionRecord@@_N@Z"}
+{"/rva":512592,"/size":0,"/vaddr":4564963920,"@id":"??_C@_04PDIFKINK@acos?$AA@"}
+{"/rva":503576,"/size":0,"/vaddr":4564954904,"@id":"??_C@_06FIEBOLOH@Line?3?5?$AA@"}
+{"/rva":506368,"/size":0,"/vaddr":4564957696,"@id":"??_C@_0BC@JACMHNBP@german?9luxembourg?$AA@"}
+{"/rva":496896,"/size":0,"/vaddr":4564948224,"@id":"??_C@_0BL@CNOONJFP@?$GAplacement?5delete?5closure?8?$AA@"}
+{"/procedure_size":193,"/rva":44304,"/size":193,"/vaddr":4564495632,"@id":"CatchIt"}
+{"/rva":589024,"/size":0,"/vaddr":4565040352,"@id":"_CrtLock_Typeinfo"}
+{"/rva":197624,"/size":36,"/vaddr":4564648952,"@id":"__GSHandlerCheck"}
+{"/rva":293552,"/size":64,"/vaddr":4564744880,"@id":"_fwscanf_l"}
+{"/rva":180032,"/size":208,"/vaddr":4564631360,"@id":"_lsearch_s"}
+{"/procedure_size":23,"/rva":477050,"/size":23,"/vaddr":4564928378,"@id":"_read$fin$0"}
+{"/procedure_size":218,"/rva":385612,"/size":218,"/vaddr":4564836940,"@id":"_store_num"}
+{"/rva":307408,"/size":32,"/vaddr":4564758736,"@id":"_vwprintf_p_l"}
+{"/rva":126944,"/size":80,"/vaddr":4564578272,"@id":"_wcreat"}
+{"/rva":375648,"/size":192,"/vaddr":4564826976,"@id":"_wcsnicoll"}
+{"/procedure_size":157,"/rva":92180,"/size":157,"/vaddr":4564543508,"@id":"comexecmd"}
+{"/rva":389712,"/size":32,"/vaddr":4564841040,"@id":"strftime"}

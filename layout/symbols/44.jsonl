@@ -1,0 +1,12 @@
+{"/rva":497600,"/size":0,"/vaddr":4564948928,"@id":"??_C@_0BN@IBLMMFAP@?$GAnon?9type?9template?9parameter?$AA@"}
+{"/rva":505504,"/size":0,"/vaddr":4564956832,"@id":"??_C@_1IA@JENHHBGD@?$AAV?$AAi?$AAs?$AAu?$AAa?$AAl?$AA?5?$AAC?$AA?$CL?$AA?$CL?$AA?5?$AAC?$AAR?$AAT?$AA?3?$AA?5?$AAN?$AAo?$AAt?$AA?5?$AAe?$AAn?$AAo?$AAu?$AAg?$AAh?$AA?5?$AAm?$AAe?$AAm?$AAo?$AAr@"}
+{"/rva":531944,"/size":0,"/vaddr":4564983272,"@id":"??_R3bad_cast@@8"}
+{"/rva":86788,"/size":136,"/vaddr":4564538116,"@id":"?_InitBadAllocException@__ExceptionPtr@@CA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/procedure_size":1221,"/rva":44504,"/size":1221,"/vaddr":4564495832,"@id":"FindHandler"}
+{"/procedure_size":22,"/rva":476004,"/size":22,"/vaddr":4564927332,"@id":"__FrameUnwindToState$filt$0"}
+{"/procedure_size":25,"/rva":476905,"/size":25,"/vaddr":4564928233,"@id":"_cputs$fin$0"}
+{"/rva":239552,"/size":76,"/vaddr":4564690880,"@id":"_get_wpgmptr"}
+{"/rva":136832,"/size":224,"/vaddr":4564588160,"@id":"_ismbcalpha_l"}
+{"/rva":180288,"/size":352,"/vaddr":4564631616,"@id":"_makepath_s"}
+{"/rva":146896,"/size":16,"/vaddr":4564598224,"@id":"_mbsnbcat"}
+{"/rva":374496,"/size":128,"/vaddr":4564825824,"@id":"_wcslwr"}

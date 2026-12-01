@@ -1,0 +1,7 @@
+{"@id":"__dllonexit$fin$0","symbol_ids":["__dllonexit$fin$0","_onexit$fin$0"]}
+{"@id":"_chsize","symbol_ids":["_chsize"]}
+{"@id":"_ctime64_s","symbol_ids":["_ctime64_s"]}
+{"@id":"_mbsnbcnt_l","symbol_ids":["_mbsnbcnt_l"]}
+{"@id":"_mbsrev_l","symbol_ids":["_mbsrev_l"]}
+{"@id":"_ultow","symbol_ids":["_ultow"]}
+{"@id":"strtod","symbol_ids":["strtod"]}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":475974,"/size":24,"@id":"__DestructExceptionObject$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441420,"/size":648,"@id":"__remainder_piby2f_inline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113968,"/size":48,"@id":"_getche"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141552,"/size":64,"@id":"_mbclen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465840,"/size":24,"@id":"_statfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129552,"/size":208,"@id":"_wopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434208,"/size":624,"@id":"atan"}

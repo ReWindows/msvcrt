@@ -1,0 +1,8 @@
+{"/rva":49768,"/size":56,"/vaddr":4564501096,"@id":"?_inconsistency@@YAXXZ"}
+{"/rva":240448,"/size":0,"/vaddr":4564691776,"@id":"_CrtIsMemoryBlock"}
+{"/rva":586704,"/size":0,"/vaddr":4565038032,"@id":"__initiallocinfo"}
+{"/rva":523192,"/size":0,"/vaddr":4564974520,"@id":"__real@4238aa3b"}
+{"/rva":157488,"/size":16,"/vaddr":4564608816,"@id":"_mbsnicoll"}
+{"/rva":374784,"/size":112,"/vaddr":4564826112,"@id":"_wcsncoll"}
+{"/rva":13600,"/size":16,"/vaddr":4564464928,"@id":"iswlower"}
+{"/rva":383648,"/size":112,"/vaddr":4564834976,"@id":"wcsstr"}

@@ -1,0 +1,1 @@
+{"@id":".?AVtype_info@@","bases":[{"attributes":64,"contained_bases":0,"displacement_inside_vbtable":0,"evidence":"msvc-rtti-base-class-descriptor","is_virtual":false,"member_displacement":0,"name":".?AVtype_info@@","vbtable_displacement":-1}],"confidence":"certain","fields":[],"kind":"class","name":".?AVtype_info@@","size":null,"source":"pe-msvc-rtti"}

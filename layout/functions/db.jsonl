@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":106396,"/size":136,"@id":"_calloc_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234084,"/size":3624,"@id":"_input_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136064,"/size":16,"@id":"_ismbbkana"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":16,"@id":"_mbstrnlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193328,"/size":288,"@id":"bsearch_s"}

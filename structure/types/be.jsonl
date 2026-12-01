@@ -1,0 +1,1 @@
+{"@id":"__ExceptionPtr","confidence":"certain","evidence_symbol":"?_CurrentException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ","identity":"constructor","kind":"allocation-size-evidence","name":"__ExceptionPtr","size":160,"source":"pe-allocation-constructor-dataflow"}

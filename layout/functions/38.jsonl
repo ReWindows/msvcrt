@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":48,"@id":"??0bad_exception@std@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50704,"/size":164,"@id":"?__FrameUnwindToEmptyState@@YAXPEA_KPEAU_DISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157904,"/size":48,"@id":"_mbsninc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157968,"/size":160,"@id":"_mbsnlen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111016,"/size":104,"@id":"_putwch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369824,"/size":112,"@id":"_strncoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476428,"/size":19,"@id":"`__ExceptionPtr::_CallCopyCtor'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292064,"/size":60,"@id":"fscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":16,"@id":"iswcntrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316640,"/size":16,"@id":"putwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249168,"/size":719,"@id":"wmatch"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":56536,"/size":212,"@id":"??HDName@@QEBA?AV0@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418080,"/size":156,"@id":"_cropzeros_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463144,"/size":248,"@id":"_except1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395664,"/size":72,"@id":"_get_daylight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113680,"/size":288,"@id":"_getch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28656,"/size":16,"@id":"_getdrives"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146448,"/size":64,"@id":"_mbslwr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186992,"/size":172,"@id":"_wcserror_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":12,"@id":"_wstat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476761,"/size":12,"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322292,"/size":243,"@id":"genfname"}

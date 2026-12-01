@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":245504,"/size":252,"@id":"__wsetargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476872,"/size":27,"@id":"_cgetws_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257696,"/size":48,"@id":"_cprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88656,"/size":96,"@id":"_execv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104880,"/size":16,"@id":"_heapset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136480,"/size":32,"@id":"_ismbbpunct_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477299,"/size":71,"@id":"_open$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399184,"/size":172,"@id":"_setsystime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370416,"/size":240,"@id":"_strnicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":32,"@id":"`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383936,"/size":212,"@id":"wcstok_s"}

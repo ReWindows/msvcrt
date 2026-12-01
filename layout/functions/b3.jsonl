@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":48,"@id":"_set_errno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410624,"/size":784,"@id":"asctime_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313968,"/size":96,"@id":"fgetpos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303888,"/size":28,"@id":"vprintf"}

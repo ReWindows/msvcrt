@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":215904,"/size":607,"@id":"ReadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478223,"/size":25,"@id":"_free_locale$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150832,"/size":480,"@id":"_mbsnbicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181568,"/size":848,"@id":"_searchenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373680,"/size":264,"@id":"_wcsicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447472,"/size":704,"@id":"expf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327136,"/size":71,"@id":"write_char#2"}

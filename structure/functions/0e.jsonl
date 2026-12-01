@@ -1,0 +1,11 @@
+{"@id":"_IsExceptionObjectToBeDestroyed","symbol_ids":["_IsExceptionObjectToBeDestroyed"]}
+{"@id":"_mbsnccnt","symbol_ids":["_mbsnccnt"]}
+{"@id":"_mbsncpy_s_l","symbol_ids":["_mbsncpy_s_l"]}
+{"@id":"_mtdeletelocks","symbol_ids":["_mtdeletelocks"]}
+{"@id":"_nextafter","symbol_ids":["_nextafter"]}
+{"@id":"_strnicoll_l","symbol_ids":["_strnicoll_l"]}
+{"@id":"_vsnprintf_c","symbol_ids":["_vsnprintf_c"]}
+{"@id":"_vsprintf_p_l","symbol_ids":["_vsprintf_p_l"]}
+{"@id":"tan","symbol_ids":["tan"]}
+{"@id":"toupper","symbol_ids":["toupper"]}
+{"@id":"write_char#3","symbol_ids":["write_char"]}

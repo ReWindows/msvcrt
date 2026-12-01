@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86512,"/size":48,"@id":"?_DeleteExceptionPtr@@YAXQEAV__ExceptionPtr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257744,"/size":48,"@id":"_cprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138368,"/size":16,"@id":"_ismbclower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149152,"/size":16,"@id":"_mbsnbcoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187440,"/size":104,"@id":"_wgetenv"}
