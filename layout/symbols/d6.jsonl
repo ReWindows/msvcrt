@@ -1,7 +1,7 @@
 {"/rva":114560,"/size":80,"/vaddr":4564565888,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":60700,"/size":164,"/vaddr":4564512028,"@id":"??YDName@@QEAAAEAV0@PEBD@Z"}
-{"/rva":543280,"/size":0,"/vaddr":4564994608,"@id":"??_C@_04PDIFKINK@acos@"}
-{"/rva":541832,"/size":0,"/vaddr":4564993160,"@id":"??_C@_1BC@GDGBMEMK@?$AAH?$AAH?$AA?3?$AAm?$AAm?$AA?3?$AAs?$AAs@"}
+{"/rva":543296,"/size":0,"/vaddr":4564994624,"@id":"??_C@_04PDIFKINK@acos@"}
+{"/rva":541848,"/size":0,"/vaddr":4564993176,"@id":"??_C@_1BC@GDGBMEMK@?$AAH?$AAH?$AA?3?$AAm?$AAm?$AA?3?$AAs?$AAs@"}
 {"/rva":95840,"/size":0,"/vaddr":4564547168,"@id":"??_G?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z"}
 {"/rva":94560,"/size":0,"/vaddr":4564545888,"@id":"?__ExceptionPtrRethrow@@YAXPEBX@Z"}
 {"/rva":644280,"/size":0,"/vaddr":4565095608,"@id":"?m_badAllocExceptionPtr@__ExceptionPtr@@0V?$shared_ptr@V__ExceptionPtr@@@std@@A"}
