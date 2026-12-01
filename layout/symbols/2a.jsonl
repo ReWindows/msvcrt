@@ -1,6 +1,6 @@
 {"/rva":496380,"/size":0,"/vaddr":4564947708,"@id":"??_C@_02ECNGHCIF@?$CL?$CL?$AA@"}
-{"/rva":507160,"/size":0,"/vaddr":4564958488,"@id":"??_C@_07HBPMNPNJ@belgian?$AA@"}
-{"/rva":506216,"/size":0,"/vaddr":4564957544,"@id":"??_C@_0O@CNOMPGD@irish?9english?$AA@"}
+{"/rva":507504,"/size":0,"/vaddr":4564958832,"@id":"??_C@_07HBPMNPNJ@belgian?$AA@"}
+{"/rva":506560,"/size":0,"/vaddr":4564957888,"@id":"??_C@_0O@CNOMPGD@irish?9english?$AA@"}
 {"/procedure_size":550,"/rva":47356,"/size":550,"/vaddr":4564498684,"@id":"FindVITargetTypeInstance"}
 {"/rva":30896,"/size":68,"/vaddr":4564482224,"@id":"_CRTDLL_INIT"}
 {"/rva":530808,"/size":0,"/vaddr":4564982136,"@id":"__real@3fd7d50f6638564a"}

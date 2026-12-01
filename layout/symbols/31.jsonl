@@ -3,7 +3,7 @@
 {"/rva":510596,"/size":0,"/vaddr":4564961924,"@id":"??_C@_06JECMNKMI@Friday?$AA@"}
 {"/rva":607704,"/size":0,"/vaddr":4565059032,"@id":"?pArgList@UnDecorator@@0PEAVReplicator@@EA"}
 {"/procedure_size":233,"/rva":209024,"/size":233,"/vaddr":4564660352,"@id":"LanguageEnumProc"}
-{"/rva":612048,"/size":0,"/vaddr":4565063376,"@id":"__idtabsiz"}
+{"/rva":612064,"/size":0,"/vaddr":4565063392,"@id":"__idtabsiz"}
 {"/rva":4768,"/size":32,"/vaddr":4564456096,"@id":"__isascii"}
 {"/rva":224520,"/size":556,"/vaddr":4564675848,"@id":"__mtold12"}
 {"/rva":519360,"/size":0,"/vaddr":4564970688,"@id":"__real@3efa01a019f4ec90"}

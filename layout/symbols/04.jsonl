@@ -5,5 +5,5 @@
 {"/rva":592964,"/size":0,"/vaddr":4565044292,"@id":"_tempoff"}
 {"/rva":36176,"/size":160,"/vaddr":4564487504,"@id":"_waccess_s"}
 {"/rva":379968,"/size":108,"/vaddr":4564831296,"@id":"_wcsset_s"}
-{"/rva":609528,"/size":0,"/vaddr":4565060856,"@id":"_winver"}
+{"/rva":609544,"/size":0,"/vaddr":4565060872,"@id":"_winver"}
 {"/rva":304976,"/size":48,"/vaddr":4564756304,"@id":"vfwprintf_s"}

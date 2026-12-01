@@ -5,7 +5,7 @@
 {"/rva":487736,"/size":0,"/vaddr":4564939064,"@id":"__imp_GetProcessHeap"}
 {"/rva":512872,"/size":0,"/vaddr":4564964200,"@id":"__real@3c91a62633145c07"}
 {"/rva":519392,"/size":0,"/vaddr":4564970720,"@id":"__real@3fa5555555555555"}
-{"/rva":507056,"/size":0,"/vaddr":4564958384,"@id":"__rglangidNotDefault"}
+{"/rva":507400,"/size":0,"/vaddr":4564958728,"@id":"__rglangidNotDefault"}
 {"/rva":32528,"/size":48,"/vaddr":4564483856,"@id":"_set_errno"}
 {"/rva":414224,"/size":784,"/vaddr":4564865552,"@id":"asctime_s"}
 {"/rva":315152,"/size":96,"/vaddr":4564766480,"@id":"fgetpos"}

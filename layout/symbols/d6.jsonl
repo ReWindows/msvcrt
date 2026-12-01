@@ -1,7 +1,7 @@
 {"/rva":102896,"/size":64,"/vaddr":4564554224,"@id":"??2@YAPEAX_K@Z"}
 {"/rva":52128,"/size":164,"/vaddr":4564503456,"@id":"??YDName@@QEAAAEAV0@PEBD@Z"}
-{"/rva":506320,"/size":0,"/vaddr":4564957648,"@id":"??_C@_0BF@EALFLENP@portuguese?9brazilian?$AA@"}
-{"/rva":507408,"/size":0,"/vaddr":4564958736,"@id":"??_C@_0M@HJBGHOPO@english?9ire?$AA@"}
+{"/rva":506664,"/size":0,"/vaddr":4564957992,"@id":"??_C@_0BF@EALFLENP@portuguese?9brazilian?$AA@"}
+{"/rva":506256,"/size":0,"/vaddr":4564957584,"@id":"??_C@_0M@HJBGHOPO@english?9ire?$AA@"}
 {"/rva":84496,"/size":0,"/vaddr":4564535824,"@id":"??_G?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z"}
 {"/rva":82752,"/size":0,"/vaddr":4564534080,"@id":"?__ExceptionPtrRethrow@@YAXPEBX@Z"}
 {"/rva":607824,"/size":0,"/vaddr":4565059152,"@id":"?m_badAllocExceptionPtr@__ExceptionPtr@@0V?$shared_ptr@V__ExceptionPtr@@@std@@A"}
