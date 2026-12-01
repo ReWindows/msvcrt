@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":97296,"/size":48,"@id":"?__ExceptionPtrSwap@@YAXPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84644,"/size":824,"@id":"?getTypeEncoding@UnDecorator@@CAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259604,"/size":50,"@id":"_callthreadstartex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304224,"/size":64,"@id":"_cwscanf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":352,"@id":"_mbstowcs_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":402480,"/size":160,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95472,"/size":48,"@id":"?__ExceptionPtrSwap@@YAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82984,"/size":872,"@id":"?getTypeEncoding@UnDecorator@@CAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256872,"/size":50,"@id":"_callthreadstartex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301600,"/size":64,"@id":"_cwscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14704,"/size":336,"@id":"_mbstowcs_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399600,"/size":160,"@id":"memcpy_s"}

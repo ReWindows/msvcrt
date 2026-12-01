@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61672,"/size":228,"@id":"??HDName@@QEBA?AV0@D@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504220,"/size":20,"@id":"__crtInitCritSecAndSpinCountEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165536,"/size":16,"@id":"_mbsnbcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328640,"/size":32,"@id":"_vwprintf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407216,"/size":64,"@id":"wcsncmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334308,"/size":307,"@id":"winit_namebuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240996,"/size":133,"@id":"write_string"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60576,"/size":224,"@id":"??HDName@@QEBA?AV0@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501644,"/size":20,"@id":"__crtInitCritSecAndSpinCountEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163328,"/size":16,"@id":"_mbsnbcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325728,"/size":32,"@id":"_vwprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404320,"/size":64,"@id":"wcsncmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331204,"/size":342,"@id":"winit_namebuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238580,"/size":110,"@id":"write_string"}

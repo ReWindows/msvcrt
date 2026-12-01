@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":230256,"/size":544,"@id":"__crtMessageBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"_atoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27564,"/size":228,"@id":"_fptostr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501920,"/size":64,"@id":"_set_exp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424016,"/size":160,"@id":"_utime64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325388,"/size":132,"@id":"_vscprintf_helper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434480,"/size":208,"@id":"_wctime64_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428560,"/size":12,"@id":"mktime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211780,"/size":16,"@id":"?_HandleError@_GsFailureOnError@__gshandler_internal@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227548,"/size":552,"@id":"__crtMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":32,"@id":"_atoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26844,"/size":228,"@id":"_fptostr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499424,"/size":64,"@id":"_set_exp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421152,"/size":160,"@id":"_utime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322508,"/size":132,"@id":"_vscprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431584,"/size":208,"@id":"_wctime64_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425648,"/size":12,"@id":"mktime"}

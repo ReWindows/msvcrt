@@ -6,5 +6,5 @@
 {"@id":"_mbstok_s","symbol_ids":["_mbstok_s"]}
 {"@id":"_mktime32","symbol_ids":["_mktime32"]}
 {"@id":"_sopen","symbol_ids":["_sopen"]}
-{"@id":"atoi","symbol_ids":["atoi"]}
+{"@id":"atoi","symbol_ids":["atoi","atol"]}
 {"@id":"signal","symbol_ids":["signal"]}

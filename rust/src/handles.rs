@@ -56,6 +56,9 @@ pub struct charNode { _opaque: [u8; 0] }
 pub struct exception { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct gshandler_internal__GsFailureOnError { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct non_rtti_object { _opaque: [u8; 0] }
 
 #[repr(C)]

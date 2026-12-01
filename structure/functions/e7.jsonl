@@ -9,4 +9,3 @@
 {"@id":"_wputenv_s","symbol_ids":["_wputenv_s"]}
 {"@id":"_wsopen","symbol_ids":["_wsopen"]}
 {"@id":"setlocale$fin$2","symbol_ids":["setlocale$fin$2"]}
-{"@id":"write_multi_char#4","symbol_ids":["write_multi_char"]}

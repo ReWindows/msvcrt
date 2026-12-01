@@ -11,4 +11,3 @@
 {"@id":"fwprintf","symbol_ids":["fwprintf"]}
 {"@id":"rand_s","symbol_ids":["rand_s"]}
 {"@id":"vwprintf","symbol_ids":["vwprintf"]}
-{"@id":"write_multi_char#5","symbol_ids":["write_multi_char"]}

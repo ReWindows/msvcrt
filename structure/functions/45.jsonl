@@ -2,5 +2,5 @@
 {"@id":"_exit","symbol_ids":["_exit"]}
 {"@id":"_expand","symbol_ids":["_expand"]}
 {"@id":"_iswgraph_l","symbol_ids":["_iswgraph_l"]}
-{"@id":"_wtoi","symbol_ids":["_wtoi"]}
+{"@id":"_wtoi","symbol_ids":["_wtoi","_wtol"]}
 {"@id":"modf","symbol_ids":["modf"]}
