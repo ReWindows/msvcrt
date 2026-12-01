@@ -2,7 +2,7 @@
 {"/rva":83776,"/size":0,"/vaddr":4564535104,"@id":"_CrtMemCheckpoint"}
 {"/rva":202008,"/size":120,"/vaddr":4564653336,"@id":"__free_lconv_num"}
 {"/rva":488472,"/size":0,"/vaddr":4564939800,"@id":"__imp_Beep"}
-{"/rva":513104,"/size":0,"/vaddr":4564964432,"@id":"__real@bfc90fdb"}
+{"/rva":513264,"/size":0,"/vaddr":4564964592,"@id":"__real@bfc90fdb"}
 {"/rva":488696,"/size":0,"/vaddr":4564940024,"@id":"__xt_z"}
 {"/rva":103040,"/size":60,"/vaddr":4564554368,"@id":"_callnewh"}
 {"/procedure_size":23,"/rva":478696,"/size":23,"/vaddr":4564930024,"@id":"_commit$fin$0"}
