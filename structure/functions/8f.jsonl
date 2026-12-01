@@ -1,7 +1,9 @@
+{"@id":"__mbtow_environ","symbol_ids":["__mbtow_environ"]}
+{"@id":"_dosmaperr","symbol_ids":["_dosmaperr"]}
+{"@id":"_getstream","symbol_ids":["_getstream"]}
+{"@id":"_inc#1","symbol_ids":["_inc"]}
 {"@id":"_isupper_l","symbol_ids":["_isupper_l"]}
 {"@id":"_mbsnset_s_l","symbol_ids":["_mbsnset_s_l"]}
 {"@id":"_wcsdup_dbg","symbol_ids":["_wcsdup_dbg"]}
 {"@id":"fputws","symbol_ids":["fputws"]}
-{"@id":"sub_00006BAC","symbol_ids":["sub_00006BAC"]}
-{"@id":"sub_00068A1C","symbol_ids":["sub_00068A1C"]}
-{"@id":"sub_0007CF4A","symbol_ids":["sub_0007CF4A"]}
+{"@id":"x64tow_s","symbol_ids":["x64tow_s"]}

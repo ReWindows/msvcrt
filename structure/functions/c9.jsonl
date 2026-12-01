@@ -1,9 +1,10 @@
+{"@id":"?getLastChar@charNode@@UEBADXZ","symbol_ids":["?getLastChar@charNode@@UEBADXZ"]}
 {"@id":"?set_new_handler@@YAP6AXXZP6AXXZ@Z","symbol_ids":["?set_new_handler@@YAP6AXXZP6AXXZ@Z"]}
+{"@id":"__STRINGTOLD_L","symbol_ids":["__STRINGTOLD_L"]}
+{"@id":"__remainder_piby2","symbol_ids":["__remainder_piby2"]}
 {"@id":"_fwscanf_s_l","symbol_ids":["_fwscanf_s_l"]}
 {"@id":"_mktemp","symbol_ids":["_mktemp"]}
+{"@id":"_strcats","symbol_ids":["_strcats"]}
 {"@id":"_wcsftime_l","symbol_ids":["_wcsftime_l"]}
 {"@id":"_wcstol_l","symbol_ids":["_wcstol_l"]}
-{"@id":"sub_0000CFDC","symbol_ids":["sub_0000CFDC"]}
-{"@id":"sub_0001817C","symbol_ids":["sub_0001817C"]}
-{"@id":"sub_000441F4","symbol_ids":["sub_000441F4"]}
 {"@id":"tmpnam_s","symbol_ids":["tmpnam_s"]}

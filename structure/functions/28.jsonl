@@ -1,8 +1,6 @@
 {"@id":"_chgsign","symbol_ids":["_chgsign"]}
+{"@id":"_ioinit","symbol_ids":["_ioinit"]}
 {"@id":"_ismbchira_l","symbol_ids":["_ismbchira_l"]}
 {"@id":"_ismbcpunct_l","symbol_ids":["_ismbcpunct_l"]}
+{"@id":"_soutput_s","symbol_ids":["_soutput_s"]}
 {"@id":"_wcsncoll_l","symbol_ids":["_wcsncoll_l"]}
-{"@id":"sub_000247D0","symbol_ids":["sub_000247D0"]}
-{"@id":"sub_00034A40","symbol_ids":["sub_00034A40"]}
-{"@id":"sub_0007A750","symbol_ids":["sub_0007A750"]}
-{"@id":"sub_0007D599","symbol_ids":["sub_0007D599"]}

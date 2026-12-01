@@ -1,9 +1,10 @@
 {"@id":"_getmbcp","symbol_ids":["_getmbcp"]}
+{"@id":"_heap_term","symbol_ids":["_heap_term"]}
 {"@id":"_ismbcspace_l","symbol_ids":["_ismbcspace_l"]}
+{"@id":"_lseek_nolock","symbol_ids":["_lseek_nolock"]}
 {"@id":"_printf_p","symbol_ids":["_printf_p"]}
 {"@id":"_purecall","symbol_ids":["_purecall"]}
 {"@id":"_wspawnlpe","symbol_ids":["_wspawnlpe"]}
 {"@id":"_y1","symbol_ids":["_y1"]}
+{"@id":"check_managed_app","symbol_ids":["check_managed_app"]}
 {"@id":"strncat","symbol_ids":["strncat"]}
-{"@id":"sub_0001833C","symbol_ids":["sub_0001833C"]}
-{"@id":"sub_000662B0","symbol_ids":["sub_000662B0"]}

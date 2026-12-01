@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":205,"@id":"_getdiskfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":340944,"/size":149,"@id":"fwrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34984,"/size":273,"@id":"sub_000088A8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43444,"/size":1060,"@id":"sub_0000A9B4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67100,"/size":277,"@id":"sub_0001061C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512590,"/size":42,"@id":"sub_0007D24E"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514592,"/size":36,"@id":"sub_0007DA20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50208,"/size":48,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225212,"/size":187,"@id":"GetLcidFromLangCountry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501344,"/size":48,"@id":"_clrfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29120,"/size":224,"@id":"_getdiskfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395480,"/size":549,"@id":"_strupr_s_l_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514473,"/size":27,"@id":"_wperror$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512638,"/size":36,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340944,"/size":156,"@id":"fwrite"}

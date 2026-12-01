@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33616,"/size":315,"@id":"_chdir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130080,"/size":46,"@id":"_ungetch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":35,"@id":"_vfprintf_p_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516144,"/size":5,"@id":"memset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56384,"/size":27,"@id":"sub_0000DC40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":510336,"/size":320,"@id":"__memset_spec_plain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33616,"/size":336,"@id":"_chdir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130080,"/size":52,"@id":"_ungetch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323984,"/size":48,"@id":"_vfprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31400,"/size":360,"@id":"_wfindnext64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516144,"/size":4048,"@id":"memset"}

@@ -1,5 +1,5 @@
 {"@id":"_access","symbol_ids":["_access"]}
 {"@id":"_create_locale","symbol_ids":["_create_locale"]}
 {"@id":"_set_error_mode","symbol_ids":["_set_error_mode"]}
-{"@id":"sub_00012AE8","symbol_ids":["sub_00012AE8"]}
-{"@id":"sub_0007D773","symbol_ids":["sub_0007D773"]}
+{"@id":"vscanf","symbol_ids":["vscanf","vwscanf"]}
+{"@id":"write_multi_char","symbol_ids":["write_multi_char"]}

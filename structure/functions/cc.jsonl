@@ -1,6 +1,8 @@
+{"@id":"??_E?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z","symbol_ids":["??_E?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z","??_E?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z","??_E_Ref_count_base@std@@UEAAPEAXI@Z","??_G?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z","??_G?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEAAPEAXI@Z","??_G_Ref_count_base@std@@UEAAPEAXI@Z"]}
+{"@id":"_encode_pointer","symbol_ids":["_encode_pointer"]}
 {"@id":"_fstati64","symbol_ids":["_fstati64"]}
 {"@id":"_ismbcalpha","symbol_ids":["_ismbcalpha"]}
+{"@id":"`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''","symbol_ids":["`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''"]}
+{"@id":"cvtdate","symbol_ids":["cvtdate"]}
 {"@id":"sin","symbol_ids":["sin"]}
-{"@id":"sub_0001416C","symbol_ids":["sub_0001416C"]}
-{"@id":"sub_000349B8","symbol_ids":["sub_000349B8"]}
-{"@id":"sub_00049548","symbol_ids":["sub_00049548"]}
+{"@id":"wadd","symbol_ids":["wadd"]}

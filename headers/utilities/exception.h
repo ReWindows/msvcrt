@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from msvcrt.dll by Windissect. 7 member(s).
+// Reconstructed from msvcrt.dll by Windissect. 8 member(s).
 class exception {
 public:
     // Category: Ctor | Source: PE Export

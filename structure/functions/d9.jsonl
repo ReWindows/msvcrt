@@ -1,7 +1,7 @@
 {"@id":"??0exception@@QEAA@AEBQEBDH@Z","symbol_ids":["??0exception@@QEAA@AEBQEBDH@Z"]}
 {"@id":"_beep","symbol_ids":["_beep"]}
+{"@id":"_handle_qnan1","symbol_ids":["_handle_qnan1"]}
 {"@id":"_ismbcalnum","symbol_ids":["_ismbcalnum"]}
 {"@id":"_wassert","symbol_ids":["_wassert"]}
 {"@id":"_wcstombs_s_l","symbol_ids":["_wcstombs_s_l"]}
-{"@id":"sub_0003EC74","symbol_ids":["sub_0003EC74"]}
 {"@id":"wcsncat_s","symbol_ids":["wcsncat_s"]}

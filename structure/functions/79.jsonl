@@ -1,8 +1,9 @@
-{"@id":"__ExceptionPtrAssign","symbol_ids":["__ExceptionPtrAssign"]}
+{"@id":"??$reset@V__ExceptionPtr@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@@Z","symbol_ids":["??$reset@V__ExceptionPtr@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@@Z"]}
+{"@id":"??0_LocaleUpdate@@QEAA@PEAUlocaleinfo_struct@@@Z","symbol_ids":["??0_LocaleUpdate@@QEAA@PEAUlocaleinfo_struct@@@Z"]}
+{"@id":"_cprinput_l#1","symbol_ids":["_cprinput_l"]}
+{"@id":"_ftelli64","symbol_ids":["_ftelli64"]}
 {"@id":"_mbcjistojms","symbol_ids":["_mbcjistojms"]}
 {"@id":"_mbslwr_s","symbol_ids":["_mbslwr_s"]}
 {"@id":"_tempnam_dbg","symbol_ids":["_tempnam_dbg"]}
 {"@id":"_vcwprintf_p","symbol_ids":["_vcwprintf_p"]}
-{"@id":"sub_0003AD64","symbol_ids":["sub_0003AD64"]}
-{"@id":"sub_0006BC00","symbol_ids":["sub_0006BC00"]}
 {"@id":"vfprintf_s","symbol_ids":["vfprintf_s"]}

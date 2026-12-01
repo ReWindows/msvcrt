@@ -1,6 +1,11 @@
-{"/rva":45936,"/size":12,"/vaddr":6442496880,"@id":"??_Fbad_cast@@QEAAXXZ"}
-{"/procedure_size":57,"/rva":259120,"/size":57,"/vaddr":6442710064,"@id":"_endthread"}
-{"/rva":154112,"/size":7,"/vaddr":6442605056,"@id":"_ismbcl2"}
-{"/procedure_size":426,"/rva":457952,"/size":426,"/vaddr":6442908896,"@id":"_jn"}
-{"/rva":171456,"/size":8,"/vaddr":6442622400,"@id":"_mbsncoll"}
-{"/procedure_size":449,"/rva":255036,"/size":449,"/vaddr":6442705980,"@id":"sub_0003E43C"}
+{"/rva":547224,"/size":0,"/vaddr":6442998168,"@id":"??_C@_0DF@GAKBPDFP@R6027?$AN?6?9?5not?5enough?5space?5for?5l@"}
+{"/rva":45936,"/size":32,"/vaddr":6442496880,"@id":"??_Fbad_cast@@QEAAXXZ"}
+{"/procedure_size":414,"/rva":232888,"/size":414,"/vaddr":6442683832,"@id":"ReadStringDelimited#6"}
+{"/rva":525160,"/size":0,"/vaddr":6442976104,"@id":"__imp_HeapReAlloc"}
+{"/rva":525424,"/size":0,"/vaddr":6442976368,"@id":"__imp_PeekNamedPipe"}
+{"/rva":557904,"/size":0,"/vaddr":6443008848,"@id":"__real@3e21eeb69037ab78"}
+{"/rva":259120,"/size":64,"/vaddr":6442710064,"@id":"_endthread"}
+{"/rva":154112,"/size":16,"/vaddr":6442605056,"@id":"_ismbcl2"}
+{"/rva":457952,"/size":432,"/vaddr":6442908896,"@id":"_jn"}
+{"/rva":171456,"/size":16,"/vaddr":6442622400,"@id":"_mbsncoll"}
+{"/procedure_size":125,"/rva":259184,"/size":125,"/vaddr":6442710128,"@id":"_threadstart"}

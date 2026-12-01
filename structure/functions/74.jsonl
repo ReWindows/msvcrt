@@ -3,9 +3,4 @@
 {"@id":"_stricmp_l","symbol_ids":["_stricmp_l"]}
 {"@id":"_vcwprintf","symbol_ids":["_vcwprintf"]}
 {"@id":"_wcslwr_s_l","symbol_ids":["_wcslwr_s_l"]}
-{"@id":"sub_000077E4","symbol_ids":["sub_000077E4"]}
-{"@id":"sub_0000EA94","symbol_ids":["sub_0000EA94"]}
-{"@id":"sub_00010738","symbol_ids":["sub_00010738"]}
-{"@id":"sub_000335D0","symbol_ids":["sub_000335D0"]}
-{"@id":"sub_000390EC","symbol_ids":["sub_000390EC"]}
-{"@id":"sub_0007D966","symbol_ids":["sub_0007D966"]}
+{"@id":"strtoxlX","symbol_ids":["strtoxlX"]}

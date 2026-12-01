@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":19,"@id":"_atoi64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424016,"/size":153,"@id":"_utime64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434480,"/size":192,"@id":"_wctime64_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428560,"/size":5,"@id":"mktime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240908,"/size":81,"@id":"sub_0003AD0C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362148,"/size":396,"@id":"sub_000586A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441488,"/size":1017,"@id":"sub_0006BC90"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230256,"/size":544,"@id":"__crtMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8464,"/size":32,"@id":"_atoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27564,"/size":228,"@id":"_fptostr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501920,"/size":64,"@id":"_set_exp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424016,"/size":160,"@id":"_utime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325388,"/size":132,"@id":"_vscprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434480,"/size":208,"@id":"_wctime64_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428560,"/size":12,"@id":"mktime"}

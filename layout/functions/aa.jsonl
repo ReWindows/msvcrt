@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159952,"/size":8,"@id":"_mbscoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328672,"/size":21,"@id":"_vwprintf_p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506048,"/size":682,"@id":"memcpy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59488,"/size":63,"@id":"sub_0000E860"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63352,"/size":52,"@id":"sub_0000F778"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74172,"/size":477,"@id":"sub_000121BC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203916,"/size":260,"@id":"sub_00031C8C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60652,"/size":52,"@id":"??4DName@@QEAAAEAV0@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513404,"/size":23,"@id":"_filelength$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420816,"/size":80,"@id":"_get_timezone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430404,"/size":56,"@id":"_isindst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159952,"/size":16,"@id":"_mbscoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328672,"/size":32,"@id":"_vwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506048,"/size":768,"@id":"memcpy"}

@@ -3,10 +3,7 @@
 {"@id":"_getdcwd","symbol_ids":["_getdcwd"]}
 {"@id":"_isalnum_l","symbol_ids":["_isalnum_l"]}
 {"@id":"_ismbcdigit","symbol_ids":["_ismbcdigit"]}
+{"@id":"_pow_special","symbol_ids":["_pow_special"]}
 {"@id":"_setmaxstdio","symbol_ids":["_setmaxstdio"]}
 {"@id":"atof","symbol_ids":["atof"]}
 {"@id":"sprintf_s","symbol_ids":["sprintf_s"]}
-{"@id":"sub_0000D038","symbol_ids":["sub_0000D038"]}
-{"@id":"sub_00017D4C","symbol_ids":["sub_00017D4C"]}
-{"@id":"sub_0004DB10","symbol_ids":["sub_0004DB10"]}
-{"@id":"sub_00066120","symbol_ids":["sub_00066120"]}

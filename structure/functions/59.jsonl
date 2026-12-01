@@ -1,3 +1,4 @@
+{"@id":"?getLastChar@pDNameNode@@UEBADXZ","symbol_ids":["?getLastChar@pDNameNode@@UEBADXZ"]}
 {"@id":"___lc_handle_func","symbol_ids":["___lc_handle_func"]}
 {"@id":"__iscsym","symbol_ids":["__iscsym"]}
 {"@id":"_dup","symbol_ids":["_dup"]}
@@ -9,5 +10,5 @@
 {"@id":"_memccpy","symbol_ids":["_memccpy"]}
 {"@id":"_rotr64","symbol_ids":["_rotr64"]}
 {"@id":"_vswprintf_l","symbol_ids":["_vswprintf_l"]}
+{"@id":"_wsopen_helper","symbol_ids":["_wsopen_helper"]}
 {"@id":"setbuf","symbol_ids":["setbuf"]}
-{"@id":"sub_000519E4","symbol_ids":["sub_000519E4"]}

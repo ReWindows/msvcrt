@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56880,"/size":210,"@id":"__CxxFrameHandler4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118736,"/size":199,"@id":"_aligned_offset_malloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451568,"/size":14,"@id":"_cabs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102576,"/size":253,"@id":"_execlp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131312,"/size":80,"@id":"_set_fmode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408224,"/size":176,"@id":"wcsrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101316,"/size":492,"@id":"?_RethrowException@__ExceptionPtr@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56880,"/size":216,"@id":"__CxxFrameHandler4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118736,"/size":208,"@id":"_aligned_offset_malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451568,"/size":32,"@id":"_cabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102576,"/size":272,"@id":"_execlp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131312,"/size":96,"@id":"_set_fmode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233564,"/size":144,"@id":"_swinput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408224,"/size":192,"@id":"wcsrchr"}

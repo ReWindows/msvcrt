@@ -1,6 +1,5 @@
+{"@id":"__initstdio","symbol_ids":["__initstdio"]}
 {"@id":"_atof_l","symbol_ids":["_atof_l"]}
+{"@id":"_copytlocinfo_nolock","symbol_ids":["_copytlocinfo_nolock"]}
 {"@id":"_strnicmp","symbol_ids":["_strnicmp"]}
 {"@id":"_ui64toa","symbol_ids":["_ui64toa"]}
-{"@id":"sub_00015178","symbol_ids":["sub_00015178"]}
-{"@id":"sub_000209D4","symbol_ids":["sub_000209D4"]}
-{"@id":"sub_0007A0D0","symbol_ids":["sub_0007A0D0"]}

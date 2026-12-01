@@ -1,8 +1,7 @@
+{"@id":"__DestructExceptionObject$filt$0","symbol_ids":["__DestructExceptionObject$filt$0"]}
+{"@id":"__remainder_piby2f_inline","symbol_ids":["__remainder_piby2f_inline"]}
 {"@id":"_getche","symbol_ids":["_getche"]}
 {"@id":"_mbclen","symbol_ids":["_mbclen"]}
+{"@id":"_statfp","symbol_ids":["_statfp"]}
 {"@id":"_wopen","symbol_ids":["_wopen"]}
 {"@id":"atan","symbol_ids":["atan"]}
-{"@id":"sub_00007948","symbol_ids":["sub_00007948"]}
-{"@id":"sub_0000DB24","symbol_ids":["sub_0000DB24"]}
-{"@id":"sub_0000DF08","symbol_ids":["sub_0000DF08"]}
-{"@id":"sub_00079760","symbol_ids":["sub_00079760"]}

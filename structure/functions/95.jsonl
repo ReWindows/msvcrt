@@ -1,4 +1,3 @@
-{"@id":"_CrtCheckMemory","symbol_ids":["_CrtCheckMemory","_CrtIsValidHeapPointer"]}
+{"@id":"_mktemp_s_X","symbol_ids":["_mktemp_s_X"]}
 {"@id":"_strtoi64_l","symbol_ids":["_strtoi64_l"]}
-{"@id":"sub_0000D5FC","symbol_ids":["sub_0000D5FC"]}
-{"@id":"sub_0000DAC8","symbol_ids":["sub_0000DAC8"]}
+{"@id":"_whiteout","symbol_ids":["_whiteout"]}
