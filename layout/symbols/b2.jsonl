@@ -7,8 +7,8 @@
 {"/rva":488096,"/size":0,"/vaddr":4564939424,"@id":"__imp_SetEnvironmentVariableW"}
 {"/rva":531456,"/size":0,"/vaddr":4564982784,"@id":"__real@3f912335baec487f"}
 {"/rva":531472,"/size":0,"/vaddr":4564982800,"@id":"__real@3f94a3d4cc7a88a9"}
-{"/rva":374832,"/size":128,"/vaddr":4564826160,"@id":"_strupr"}
+{"/rva":375152,"/size":128,"/vaddr":4564826480,"@id":"_strupr"}
 {"/rva":18496,"/size":352,"/vaddr":4564469824,"@id":"_tolower_l"}
 {"/procedure_size":140,"/rva":133308,"/size":140,"/vaddr":4564584636,"@id":"setSBCS"}
-{"/rva":370016,"/size":160,"/vaddr":4564821344,"@id":"strcat"}
-{"/rva":300256,"/size":192,"/vaddr":4564751584,"@id":"swprintf"}
+{"/rva":370336,"/size":160,"/vaddr":4564821664,"@id":"strcat"}
+{"/rva":300448,"/size":192,"/vaddr":4564751776,"@id":"swprintf"}

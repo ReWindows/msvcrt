@@ -11,5 +11,5 @@
 {"/rva":46224,"/size":304,"/vaddr":4564497552,"@id":"_UnwindNestedFrames"}
 {"/rva":517176,"/size":0,"/vaddr":4564968504,"@id":"__real@3fc99999999643a3"}
 {"/rva":12176,"/size":0,"/vaddr":4564463504,"@id":"_itow_s"}
-{"/rva":314400,"/size":128,"/vaddr":4564765728,"@id":"fclose"}
-{"/rva":224000,"/size":112,"/vaddr":4564675328,"@id":"sscanf_s"}
+{"/rva":314592,"/size":128,"/vaddr":4564765920,"@id":"fclose"}
+{"/rva":224048,"/size":112,"/vaddr":4564675376,"@id":"sscanf_s"}

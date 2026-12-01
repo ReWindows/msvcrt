@@ -12,9 +12,9 @@
 {"/procedure_size":418,"/rva":111260,"/size":418,"/vaddr":4564562588,"@id":"_dup_nolock"}
 {"/rva":87424,"/size":240,"/vaddr":4564538752,"@id":"_execle"}
 {"/rva":29584,"/size":328,"/vaddr":4564480912,"@id":"_findfirst64i32"}
-{"/rva":400032,"/size":16,"/vaddr":4564851360,"@id":"_ftime64"}
+{"/rva":400352,"/size":16,"/vaddr":4564851680,"@id":"_ftime64"}
 {"/rva":137088,"/size":16,"/vaddr":4564588416,"@id":"_ismbcgraph"}
 {"/rva":151696,"/size":560,"/vaddr":4564603024,"@id":"_mbsnbset_s"}
 {"/rva":159712,"/size":16,"/vaddr":4564611040,"@id":"_mbsrchr"}
 {"/rva":161184,"/size":256,"/vaddr":4564612512,"@id":"_mbsspn_l"}
-{"/rva":307616,"/size":64,"/vaddr":4564758944,"@id":"_vswprintf_c"}
+{"/rva":307808,"/size":64,"/vaddr":4564759136,"@id":"_vswprintf_c"}

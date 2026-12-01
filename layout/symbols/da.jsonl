@@ -6,8 +6,8 @@
 {"/rva":579516,"/size":0,"/vaddr":4565030844,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":214364,"/size":132,"/vaddr":4564665692,"@id":"__crtGetLocaleInfoA"}
 {"/rva":487840,"/size":0,"/vaddr":4564939168,"@id":"__imp_GetModuleFileNameA"}
-{"/procedure_size":25,"/rva":480179,"/size":25,"/vaddr":4564931507,"@id":"_fstat64i32$fin$0"}
+{"/procedure_size":25,"/rva":480499,"/size":25,"/vaddr":4564931827,"@id":"_fstat64i32$fin$0"}
 {"/rva":141584,"/size":48,"/vaddr":4564592912,"@id":"_mbctokata_l"}
 {"/rva":34496,"/size":64,"/vaddr":4564485824,"@id":"_mkdir"}
-{"/rva":437120,"/size":592,"/vaddr":4564888448,"@id":"asinf"}
+{"/rva":437440,"/size":592,"/vaddr":4564888768,"@id":"asinf"}
 {"/rva":487976,"/size":0,"/vaddr":4564939304,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

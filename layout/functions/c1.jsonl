@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109744,"/size":256,"@id":"_close"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161440,"/size":16,"@id":"_mbsspnp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":168884,"/size":480,"@id":"_setlocale_get_all"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368016,"/size":1068,"@id":"_wopenfile"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471504,"/size":32,"@id":"setjmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368336,"/size":1068,"@id":"_wopenfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471824,"/size":32,"@id":"setjmp"}

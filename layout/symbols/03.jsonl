@@ -8,4 +8,4 @@
 {"/rva":10928,"/size":48,"/vaddr":4564462256,"@id":"_ltoa_s"}
 {"/rva":117924,"/size":60,"/vaddr":4564569252,"@id":"_unlock_fhandle"}
 {"/rva":18304,"/size":64,"/vaddr":4564469632,"@id":"strtoul"}
-{"/rva":385568,"/size":48,"/vaddr":4564836896,"@id":"wcschr"}
+{"/rva":385888,"/size":48,"/vaddr":4564837216,"@id":"wcschr"}

@@ -4,5 +4,5 @@
 {"/rva":87888,"/size":240,"/vaddr":4564539216,"@id":"_execlpe"}
 {"/rva":146336,"/size":368,"/vaddr":4564597664,"@id":"_mbslwr_s_l"}
 {"/procedure_size":149,"/rva":88864,"/size":149,"/vaddr":4564540192,"@id":"comexecmd#1"}
-{"/rva":449696,"/size":700,"/vaddr":4564901024,"@id":"exp"}
-{"/rva":404960,"/size":16,"/vaddr":4564856288,"@id":"localtime"}
+{"/rva":450016,"/size":700,"/vaddr":4564901344,"@id":"exp"}
+{"/rva":405280,"/size":16,"/vaddr":4564856608,"@id":"localtime"}

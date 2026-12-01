@@ -9,5 +9,5 @@
 {"/rva":109744,"/size":256,"/vaddr":4564561072,"@id":"_close"}
 {"/rva":161440,"/size":16,"/vaddr":4564612768,"@id":"_mbsspnp"}
 {"/procedure_size":480,"/rva":168884,"/size":480,"/vaddr":4564620212,"@id":"_setlocale_get_all"}
-{"/rva":368016,"/size":1068,"/vaddr":4564819344,"@id":"_wopenfile"}
-{"/rva":471504,"/size":32,"/vaddr":4564922832,"@id":"setjmp"}
+{"/rva":368336,"/size":1068,"/vaddr":4564819664,"@id":"_wopenfile"}
+{"/rva":471824,"/size":32,"/vaddr":4564923152,"@id":"setjmp"}

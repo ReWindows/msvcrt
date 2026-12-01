@@ -7,6 +7,6 @@
 {"/rva":33968,"/size":80,"/vaddr":4564485296,"@id":"_getcwd"}
 {"/rva":83904,"/size":0,"/vaddr":4564535232,"@id":"_initp_misc_except"}
 {"/rva":159952,"/size":16,"/vaddr":4564611280,"@id":"_mbsrev"}
-{"/rva":306160,"/size":60,"/vaddr":4564757488,"@id":"_vsnprintf_c_l"}
+{"/rva":306352,"/size":60,"/vaddr":4564757680,"@id":"_vsnprintf_c_l"}
 {"/rva":41328,"/size":1008,"/vaddr":4564492656,"@id":"_wstat64i32"}
-{"/procedure_size":34,"/rva":481741,"/size":34,"/vaddr":4564933069,"@id":"puts$fin$0"}
+{"/procedure_size":34,"/rva":482061,"/size":34,"/vaddr":4564933389,"@id":"puts$fin$0"}

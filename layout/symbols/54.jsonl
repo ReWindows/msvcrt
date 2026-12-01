@@ -8,5 +8,5 @@
 {"/rva":110000,"/size":192,"/vaddr":4564561328,"@id":"_close_nolock"}
 {"/procedure_size":153,"/rva":8956,"/size":153,"/vaddr":4564460284,"@id":"_fpcvt"}
 {"/rva":134808,"/size":656,"/vaddr":4564586136,"@id":"_setmbcp_nolock"}
-{"/procedure_size":24,"/rva":481878,"/size":24,"/vaddr":4564933206,"@id":"getc$fin$0"}
-{"/rva":308400,"/size":32,"/vaddr":4564759728,"@id":"vwprintf_s"}
+{"/procedure_size":24,"/rva":482198,"/size":24,"/vaddr":4564933526,"@id":"getc$fin$0"}
+{"/rva":308592,"/size":32,"/vaddr":4564759920,"@id":"vwprintf_s"}

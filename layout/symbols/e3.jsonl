@@ -8,8 +8,8 @@
 {"/rva":5136,"/size":112,"/vaddr":4564456464,"@id":"_iscntrl_l"}
 {"/rva":135792,"/size":32,"/vaddr":4564587120,"@id":"_ismbbkalnum"}
 {"/rva":160464,"/size":304,"/vaddr":4564611792,"@id":"_mbsset_s"}
-{"/rva":228468,"/size":160,"/vaddr":4564679796,"@id":"_safecrt_atoflt"}
-{"/rva":372832,"/size":288,"/vaddr":4564824160,"@id":"_strncoll_l"}
+{"/rva":228516,"/size":160,"/vaddr":4564679844,"@id":"_safecrt_atoflt"}
+{"/rva":373152,"/size":288,"/vaddr":4564824480,"@id":"_strncoll_l"}
 {"/rva":105792,"/size":224,"/vaddr":4564557120,"@id":"malloc"}
-{"/rva":464368,"/size":736,"/vaddr":4564915696,"@id":"tanhf"}
+{"/rva":464688,"/size":736,"/vaddr":4564916016,"@id":"tanhf"}
 {"/rva":26336,"/size":64,"/vaddr":4564477664,"@id":"wcrtomb"}

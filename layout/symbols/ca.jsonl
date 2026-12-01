@@ -7,5 +7,5 @@
 {"/rva":487872,"/size":0,"/vaddr":4564939200,"@id":"__imp_LoadLibraryExW"}
 {"/rva":166660,"/size":156,"/vaddr":4564617988,"@id":"__lc_lctostr"}
 {"/procedure_size":1975,"/rva":121128,"/size":1975,"/vaddr":4564572456,"@id":"_tsopen_nolock"}
-{"/rva":421856,"/size":220,"/vaddr":4564873184,"@id":"_wfltin2"}
-{"/procedure_size":12,"/rva":479601,"/size":12,"/vaddr":4564930929,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$1"}
+{"/rva":422176,"/size":220,"/vaddr":4564873504,"@id":"_wfltin2"}
+{"/procedure_size":12,"/rva":479921,"/size":12,"/vaddr":4564931249,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$1"}

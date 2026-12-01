@@ -1,10 +1,10 @@
 {"/rva":498572,"/size":0,"/vaddr":4564949900,"@id":"??_C@_06LIJLOJAG@const?5?$AA@"}
 {"/rva":31824,"/size":0,"/vaddr":4564483152,"@id":"_CrtSetReportMode"}
 {"/rva":579316,"/size":0,"/vaddr":4565030644,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
-{"/rva":408324,"/size":72,"/vaddr":4564859652,"@id":"__tzset"}
-{"/rva":238128,"/size":20,"/vaddr":4564689456,"@id":"_exit"}
+{"/rva":408644,"/size":72,"/vaddr":4564859972,"@id":"__tzset"}
+{"/rva":238176,"/size":20,"/vaddr":4564689504,"@id":"_exit"}
 {"/rva":104128,"/size":272,"/vaddr":4564555456,"@id":"_expand"}
 {"/rva":13152,"/size":32,"/vaddr":4564464480,"@id":"_iswgraph_l"}
-{"/procedure_size":23,"/rva":480150,"/size":23,"/vaddr":4564931478,"@id":"_locking$fin$0"}
+{"/procedure_size":23,"/rva":480470,"/size":23,"/vaddr":4564931798,"@id":"_locking$fin$0"}
 {"/rva":24016,"/size":48,"/vaddr":4564475344,"@id":"_wtoi"}
-{"/rva":457440,"/size":208,"/vaddr":4564908768,"@id":"modf"}
+{"/rva":457760,"/size":208,"/vaddr":4564909088,"@id":"modf"}

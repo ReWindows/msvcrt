@@ -5,10 +5,10 @@
 {"/rva":587664,"/size":0,"/vaddr":4565038992,"@id":"_CrtLock_Stderr_DEBUG"}
 {"/rva":487408,"/size":0,"/vaddr":4564938736,"@id":"__imp_LocalFileTimeToFileTime"}
 {"/rva":521256,"/size":0,"/vaddr":4564972584,"@id":"__real@3da9984b7f63fcd7"}
-{"/rva":418536,"/size":132,"/vaddr":4564869864,"@id":"_cfltcvt_l"}
+{"/rva":418856,"/size":132,"/vaddr":4564870184,"@id":"_cfltcvt_l"}
 {"/rva":179340,"/size":212,"/vaddr":4564630668,"@id":"_invoke_watson"}
 {"/rva":107808,"/size":144,"/vaddr":4564559136,"@id":"_ioterm"}
 {"/rva":90400,"/size":240,"/vaddr":4564541728,"@id":"_spawnlp"}
 {"/rva":194688,"/size":80,"/vaddr":4564646016,"@id":"localeconv"}
-{"/procedure_size":656,"/rva":242928,"/size":656,"/vaddr":4564694256,"@id":"parse_cmdline"}
+{"/procedure_size":656,"/rva":242976,"/size":656,"/vaddr":4564694304,"@id":"parse_cmdline"}
 {"/rva":23056,"/size":16,"/vaddr":4564474384,"@id":"wcstombs"}
