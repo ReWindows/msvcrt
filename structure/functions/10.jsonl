@@ -1,0 +1,8 @@
+{"@id":"__crtMessageBoxW","symbol_ids":["__crtMessageBoxW"]}
+{"@id":"_atoi64","symbol_ids":["_atoi64"]}
+{"@id":"_fptostr","symbol_ids":["_fptostr"]}
+{"@id":"_set_exp","symbol_ids":["_set_exp"]}
+{"@id":"_utime64","symbol_ids":["_utime64"]}
+{"@id":"_vscprintf_helper","symbol_ids":["_vscprintf_helper","_vscwprintf_helper"]}
+{"@id":"_wctime64_s","symbol_ids":["_wctime64_s"]}
+{"@id":"mktime","symbol_ids":["mktime"]}

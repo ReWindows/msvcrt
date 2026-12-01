@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":98556,"/size":136,"@id":"??_G?$shared_ptr@V__ExceptionPtr@@@std@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87568,"/size":56,"@id":"?__GetUnwindTryBlock@@YAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436448,"/size":224,"@id":"_fltin2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128048,"/size":48,"@id":"_getch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256860,"/size":132,"@id":"_getptd_noexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117760,"/size":16,"@id":"_initp_heap_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151536,"/size":32,"@id":"_ismbblead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320560,"/size":64,"@id":"_swscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323968,"/size":32,"@id":"_vscwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399056,"/size":48,"@id":"_wcsnset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38016,"/size":64,"@id":"_wmkdir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334672,"/size":112,"@id":"fgetwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485824,"/size":2112,"@id":"powf"}

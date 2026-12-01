@@ -1,0 +1,10 @@
+{"@id":"??_Ebad_exception@std@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_exception@std@@UEAAPEAXI@Z","??_Gbad_exception@std@@UEAAPEAXI@Z"]}
+{"@id":"_ftell_nolock","symbol_ids":["_ftell_nolock"]}
+{"@id":"_get_fileinfo","symbol_ids":["_get_fileinfo"]}
+{"@id":"_ismbcprint","symbol_ids":["_ismbcprint"]}
+{"@id":"_setmode","symbol_ids":["_setmode"]}
+{"@id":"_strnicoll","symbol_ids":["_strnicoll"]}
+{"@id":"_woutput_s_l","symbol_ids":["_woutput_s_l"]}
+{"@id":"_wtof","symbol_ids":["_wtof"]}
+{"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$7","symbol_ids":["`__ExceptionPtr::_CurrentException'::`1'::catch$7"]}
+{"@id":"strcpy_s","symbol_ids":["strcpy_s"]}

@@ -1,0 +1,12 @@
+{"/rva":550052,"/size":0,"/vaddr":6443000996,"@id":"??_C@_03EBAPMIKO@a?1p@"}
+{"/rva":535856,"/size":0,"/vaddr":6442986800,"@id":"??_C@_0BG@JNJLAMPM@?$GAanonymous?5namespace?8@"}
+{"/rva":542880,"/size":0,"/vaddr":6442993824,"@id":"??_C@_0BK@DPKMCKJ@No?5such?5device?5or?5address@"}
+{"/rva":644656,"/size":0,"/vaddr":6443095600,"@id":"_CrtLock_Mbcp_DEBUG"}
+{"/rva":583364,"/size":0,"/vaddr":6443034308,"@id":"__real@3eaf769c"}
+{"/rva":550488,"/size":0,"/vaddr":6443001432,"@id":"__real@3fe921fb54442d18"}
+{"/rva":38580,"/size":252,"/vaddr":6442489524,"@id":"__wdtoxmode"}
+{"/rva":118672,"/size":0,"/vaddr":6442569616,"@id":"_aligned_realloc"}
+{"/rva":425728,"/size":80,"/vaddr":6442876672,"@id":"_localtime64"}
+{"/procedure_size":98,"/rva":186612,"/size":98,"/vaddr":6442637556,"@id":"_updatetlocinfoEx_nolock"}
+{"/rva":256288,"/size":16,"/vaddr":6442707232,"@id":"exit"}
+{"/rva":19664,"/size":16,"/vaddr":6442470608,"@id":"towlower"}

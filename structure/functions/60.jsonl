@@ -1,0 +1,10 @@
+{"@id":"__wcserror_s","symbol_ids":["__wcserror_s"]}
+{"@id":"_aligned_free","symbol_ids":["_aligned_free"]}
+{"@id":"_ecvt","symbol_ids":["_ecvt"]}
+{"@id":"_free_osfhnd","symbol_ids":["_free_osfhnd"]}
+{"@id":"_mbsnbcpy_s","symbol_ids":["_mbsnbcpy_s"]}
+{"@id":"_tmpfile_helper","symbol_ids":["_tmpfile_helper"]}
+{"@id":"_toupper","symbol_ids":["_toupper"]}
+{"@id":"_wfopen","symbol_ids":["_wfopen"]}
+{"@id":"_wsetlocale$fin$0","symbol_ids":["_wsetlocale$fin$0"]}
+{"@id":"iswprint","symbol_ids":["iswprint"]}

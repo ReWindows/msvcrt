@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45376,"/size":32,"@id":"??_Fbad_cast@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361956,"/size":356,"@id":"ReadStringDelimited#6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257712,"/size":64,"@id":"_endthread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153344,"/size":16,"@id":"_ismbcl2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456256,"/size":432,"@id":"_jn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170624,"/size":16,"@id":"_mbsncoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257776,"/size":125,"@id":"_threadstart"}

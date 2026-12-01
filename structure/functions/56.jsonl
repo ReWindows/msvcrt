@@ -1,0 +1,6 @@
+{"@id":"_dupenv_s","symbol_ids":["_dupenv_s"]}
+{"@id":"_findnexti64","symbol_ids":["_findnexti64"]}
+{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
+{"@id":"_vprintf_p","symbol_ids":["_vprintf_p"]}
+{"@id":"_wdupenv_s","symbol_ids":["_wdupenv_s"]}
+{"@id":"log10f","symbol_ids":["log10f"]}

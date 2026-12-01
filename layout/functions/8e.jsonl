@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":181760,"/size":16,"@id":"___unguarded_readlc_active_add_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390292,"/size":108,"@id":"__ascii_memicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511681,"/size":25,"@id":"_alloc_osfhnd$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311904,"/size":48,"@id":"_fwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156928,"/size":64,"@id":"_mbctohira_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112160,"/size":304,"@id":"_wsystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16720,"/size":609,"@id":"strtoxq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322236,"/size":372,"@id":"vfprintf_helper"}

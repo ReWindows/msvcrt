@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":90636,"/size":767,"@id":"FindHandlerForForeignException<__FrameHandler4>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15936,"/size":336,"@id":"_mbtowc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323488,"/size":28,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458448,"/size":544,"@id":"_yn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511256,"/size":12,"@id":"`__ExceptionPtrCurrentException'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407728,"/size":176,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261928,"/size":629,"@id":"wparse_cmdline#1"}

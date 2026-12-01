@@ -1,0 +1,16 @@
+{"/rva":446880,"/size":2880,"/vaddr":6442897824,"@id":"$I10_OUTPUT"}
+{"/rva":58888,"/size":168,"/vaddr":6442509832,"@id":"??0DName@@QEAA@W4DNameStatus@@@Z"}
+{"/rva":534392,"/size":0,"/vaddr":6442985336,"@id":"??_C@_01NEMOKFLO@?$DN@"}
+{"/rva":534544,"/size":0,"/vaddr":6442985488,"@id":"??_C@_03CDNPDDLA@?$DM?$DM?$DN@"}
+{"/rva":547928,"/size":0,"/vaddr":6442998872,"@id":"??_C@_0P@GGKDKEEG@runtime?5error?5@"}
+{"/rva":543424,"/size":0,"/vaddr":6442994368,"@id":"??_C@_0P@PKCJJLLM@Too?5many?5links@"}
+{"/rva":549664,"/size":0,"/vaddr":6443000608,"@id":"??_C@_17LFPOIHDD@?$AAA?$AAp?$AAr@"}
+{"/rva":644264,"/size":0,"/vaddr":6443095208,"@id":"_CrtLock_Env"}
+{"/rva":411584,"/size":16,"/vaddr":6442862528,"@id":"_Getmonths"}
+{"/rva":525584,"/size":0,"/vaddr":6442976528,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":561964,"/size":0,"/vaddr":6443012908,"@id":"__real@c2ce8ed0"}
+{"/procedure_size":24,"/rva":512907,"/size":24,"/vaddr":6442963851,"@id":"_fseeki64$fin$0"}
+{"/rva":516112,"/size":16,"/vaddr":6442967056,"@id":"_guard_check_icall$thunk$15021643654165956172"}
+{"/rva":428144,"/size":16,"/vaddr":6442879088,"@id":"_mkgmtime64"}
+{"/rva":351984,"/size":2856,"/vaddr":6442802928,"@id":"_output_s_l"}
+{"/procedure_size":104,"/rva":493392,"/size":104,"/vaddr":6442944336,"@id":"tanf_piby4"}

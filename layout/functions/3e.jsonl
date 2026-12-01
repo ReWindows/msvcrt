@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":80848,"/size":128,"@id":"?getSignedDimension@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278324,"/size":340,"@id":"ReadStringDelimited#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419776,"/size":160,"@id":"_ctime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307824,"/size":176,"@id":"_fcloseall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428160,"/size":16,"@id":"_mktime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341500,"/size":448,"@id":"_tmpnam_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259040,"/size":32,"@id":"_unlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403856,"/size":256,"@id":"strtok"}

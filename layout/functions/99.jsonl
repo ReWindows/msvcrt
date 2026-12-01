@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":79664,"/size":916,"@id":"?getScope@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89160,"/size":1469,"@id":"FindHandler<__FrameHandler4>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188288,"/size":224,"@id":"__crtCompareStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309952,"/size":48,"@id":"_fprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5600,"/size":112,"@id":"_isprint_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232272,"/size":36,"@id":"_stdin_winput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190800,"/size":147,"@id":"ctrlevent_capture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309632,"/size":76,"@id":"fflush"}

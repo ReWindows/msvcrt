@@ -1,0 +1,11 @@
+{"/rva":536472,"/size":0,"/vaddr":6442987416,"@id":"??_C@_08GAHOLHEO@__int128@"}
+{"/rva":546248,"/size":0,"/vaddr":6442997192,"@id":"??_C@_0BK@CIDNPOGP@GetUserObjectInformationA@"}
+{"/rva":535576,"/size":0,"/vaddr":6442986520,"@id":"??_C@_0CL@FGIJHLCE@?$GAmanaged?5vector?5copy?5constructo@"}
+{"/rva":215988,"/size":516,"/vaddr":6442666932,"@id":"__getlocaleinfo"}
+{"/rva":442832,"/size":384,"/vaddr":6442893776,"@id":"_cftog_l"}
+{"/rva":183604,"/size":620,"/vaddr":6442634548,"@id":"_expandlocale"}
+{"/procedure_size":87,"/rva":511712,"/size":87,"/vaddr":6442962656,"@id":"_open_osfhandle$fin$0"}
+{"/rva":312688,"/size":80,"/vaddr":6442763632,"@id":"_set_output_format"}
+{"/rva":120224,"/size":80,"/vaddr":6442571168,"@id":"calloc"}
+{"/rva":210576,"/size":48,"/vaddr":6442661520,"@id":"longjmp"}
+{"/procedure_size":176,"/rva":320688,"/size":176,"/vaddr":6442771632,"@id":"vscan_fn#3"}

@@ -1,0 +1,9 @@
+{"/rva":537632,"/size":0,"/vaddr":6442988576,"@id":"??_C@_1BA@HMCCKBDK@?$AAC?$AAO?$AAM?$AAS?$AAP?$AAE?$AAC@"}
+{"/rva":607536,"/size":0,"/vaddr":6443058480,"@id":"_CT??_R0?AV__non_rtti_object@@@8??0__non_rtti_object@@QEAA@AEBV0@@Z24"}
+{"/rva":96432,"/size":64,"/vaddr":6442547376,"@id":"__ExceptionPtrCopy"}
+{"/rva":525280,"/size":0,"/vaddr":6442976224,"@id":"__imp_LoadLibraryExW"}
+{"/rva":182308,"/size":156,"/vaddr":6442633252,"@id":"__lc_lctostr"}
+{"/procedure_size":2072,"/rva":135880,"/size":2072,"/vaddr":6442586824,"@id":"_tsopen_nolock"}
+{"/rva":443712,"/size":224,"/vaddr":6442894656,"@id":"_wfltin2"}
+{"/procedure_size":12,"/rva":510974,"/size":12,"/vaddr":6442961918,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$1"}
+{"/procedure_size":194,"/rva":510460,"/size":194,"/vaddr":6442961404,"@id":"`__FrameHandler4::CxxCallCatchBlock'::`1'::fin$1"}

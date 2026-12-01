@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97904,"/size":12,"@id":"??1?$_DebugMallocator@H@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86716,"/size":20,"@id":"?status@DName@@QEBA?AW4DNameStatus@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231644,"/size":423,"@id":"ReadStringDelimited"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411968,"/size":16,"@id":"_Gettnames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215384,"/size":140,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420656,"/size":16,"@id":"_ftime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423072,"/size":192,"@id":"_getsystime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229856,"/size":24,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133312,"/size":128,"@id":"_isatty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158864,"/size":16,"@id":"_mbscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513008,"/size":26,"@id":"fprintf$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404112,"/size":352,"@id":"strtok_s"}

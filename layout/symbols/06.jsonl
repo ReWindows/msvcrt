@@ -1,0 +1,12 @@
+{"/rva":544544,"/size":0,"/vaddr":6442995488,"@id":"??_C@_0BC@JEAENNKH@SystemFunction036@"}
+{"/rva":546040,"/size":0,"/vaddr":6442996984,"@id":"??_C@_0M@IOAEBDAC@south?9korea@"}
+{"/rva":214180,"/size":92,"/vaddr":6442665124,"@id":"RtlpImageNtHeader"}
+{"/rva":644176,"/size":0,"/vaddr":6443095120,"@id":"_CrtLock_Time"}
+{"/rva":636420,"/size":0,"/vaddr":6443087364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":525216,"/size":0,"/vaddr":6442976160,"@id":"__imp_HeapCompact"}
+{"/rva":451264,"/size":32,"/vaddr":6442902208,"@id":"_finitef"}
+{"/rva":310000,"/size":48,"/vaddr":6442760944,"@id":"_fprintf_p"}
+{"/rva":423600,"/size":448,"/vaddr":6442874544,"@id":"_gmtime32_s"}
+{"/rva":323680,"/size":32,"/vaddr":6442774624,"@id":"_vscprintf_p_l"}
+{"/procedure_size":281,"/rva":342200,"/size":281,"/vaddr":6442793144,"@id":"init_namebuf"}
+{"/procedure_size":31,"/rva":513227,"/size":31,"/vaddr":6442964171,"@id":"vscanf$fin$0"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86672,"/size":32,"@id":"?length@pDNameNode@@UEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508032,"/size":320,"@id":"__memset_spec_ermsb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286768,"/size":48,"@id":"_cwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":32,"@id":"_get_terminate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152528,"/size":224,"@id":"_ismbcgraph_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321600,"/size":288,"@id":"_ungetc_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511133,"/size":19,"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511202,"/size":12,"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":16,"@id":"iswalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13648,"/size":16,"@id":"iswgraph"}

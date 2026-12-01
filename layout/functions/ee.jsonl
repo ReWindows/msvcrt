@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":91752,"/size":668,"@id":"??$__InternalCxxFrameHandler@V__FrameHandler4@@@@YA?AW4_EXCEPTION_DISPOSITION@@PEAUEHExceptionRecord@@PEA_KPEAU_CONTEXT@@PEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@H1E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96000,"/size":48,"@id":"??8type_info@@QEBAHAEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440064,"/size":144,"@id":"_cfltcvt_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195084,"/size":228,"@id":"_invoke_watson"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122364,"/size":132,"@id":"_ioterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104576,"/size":256,"@id":"_spawnlp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210496,"/size":80,"@id":"localeconv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259300,"/size":628,"@id":"parse_cmdline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23200,"/size":16,"@id":"wcstombs"}

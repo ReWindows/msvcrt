@@ -1,0 +1,16 @@
+{"/rva":549696,"/size":0,"/vaddr":6443000640,"@id":"??_C@_17ICPELBCN@?$AAA?$AAu?$AAg@"}
+{"/rva":649024,"/size":0,"/vaddr":6443099968,"@id":"__abort_behavior"}
+{"/rva":419536,"/size":16,"/vaddr":6442870480,"@id":"__dstbias"}
+{"/rva":550568,"/size":0,"/vaddr":6443001512,"@id":"__real@401e000000000000"}
+{"/rva":526008,"/size":0,"/vaddr":6442976952,"@id":"__xc_a"}
+{"/rva":653460,"/size":0,"/vaddr":6443104404,"@id":"_exitflag"}
+{"/rva":310096,"/size":48,"/vaddr":6442761040,"@id":"_fprintf_s_l"}
+{"/rva":34352,"/size":88,"/vaddr":6442485296,"@id":"_getdcwd"}
+{"/rva":4928,"/size":112,"/vaddr":6442455872,"@id":"_isalnum_l"}
+{"/rva":152272,"/size":16,"/vaddr":6442603216,"@id":"_ismbcdigit"}
+{"/rva":501648,"/size":320,"/vaddr":6442952592,"@id":"_pow_special"}
+{"/rva":312784,"/size":304,"/vaddr":6442763728,"@id":"_setmaxstdio"}
+{"/rva":4768,"/size":16,"/vaddr":6442455712,"@id":"atof"}
+{"/rva":516144,"/size":4048,"/vaddr":6442967088,"@id":"memset$thunk$772440563353939046"}
+{"/rva":240080,"/size":48,"/vaddr":6442691024,"@id":"sprintf_s"}
+{"/rva":524648,"/size":0,"/vaddr":6442975592,"@id":"api-ms-win-core-console-l1-2-0_NULL_THUNK_DATA"}

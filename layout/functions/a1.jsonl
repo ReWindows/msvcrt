@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":54920,"/size":456,"@id":"?setBuffer@TryBlockMap4@FH4@@QEAAXViterator@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225204,"/size":193,"@id":"ProcessCodePage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":128,"@id":"__STRINGTOLD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190736,"/size":28,"@id":"__pxcptinfoptrs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497264,"/size":688,"@id":"_handle_exc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151472,"/size":32,"@id":"_ismbbkpunct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177744,"/size":80,"@id":"_mbstok_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317856,"/size":48,"@id":"_snwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35184,"/size":1232,"@id":"_stat64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399264,"/size":80,"@id":"_wcsrev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23952,"/size":224,"@id":"_wtof_l"}

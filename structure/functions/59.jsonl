@@ -1,0 +1,14 @@
+{"@id":"?getLastChar@pDNameNode@@UEBADXZ","symbol_ids":["?getLastChar@pDNameNode@@UEBADXZ"]}
+{"@id":"___lc_handle_func","symbol_ids":["___lc_handle_func"]}
+{"@id":"__iscsym","symbol_ids":["__iscsym"]}
+{"@id":"_dup","symbol_ids":["_dup"]}
+{"@id":"_execl","symbol_ids":["_execl"]}
+{"@id":"_fpreset","symbol_ids":["_fpreset"]}
+{"@id":"_fwprintf_p_l","symbol_ids":["_fwprintf_p_l"]}
+{"@id":"_ismbcupper_l","symbol_ids":["_ismbcupper_l"]}
+{"@id":"_mbsnbicoll_l","symbol_ids":["_mbsnbicoll_l"]}
+{"@id":"_memccpy","symbol_ids":["_memccpy"]}
+{"@id":"_rotr64","symbol_ids":["_rotr64"]}
+{"@id":"_vswprintf_l","symbol_ids":["_vswprintf_l"]}
+{"@id":"_wsopen_helper","symbol_ids":["_wsopen_helper"]}
+{"@id":"setbuf","symbol_ids":["setbuf"]}

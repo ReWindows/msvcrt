@@ -1,0 +1,7 @@
+{"/rva":550392,"/size":0,"/vaddr":6443001336,"@id":"??_C@_07HIGHJEEA@_hypotf@"}
+{"/rva":534168,"/size":0,"/vaddr":6442985112,"@id":"??_C@_0CB@EEENAAHH@Bad?5read?5pointer?5?9?5no?5RTTI?5data@"}
+{"/rva":548032,"/size":0,"/vaddr":6442998976,"@id":"?__lookuptable@@3QBDB"}
+{"/rva":525872,"/size":0,"/vaddr":6442976816,"@id":"__imp_EncodePointer"}
+{"/rva":550624,"/size":0,"/vaddr":6443001568,"@id":"__real@405bf565287df3fe"}
+{"/rva":11120,"/size":28,"/vaddr":6442462064,"@id":"_ultoa_s"}
+{"/procedure_size":36,"/rva":512733,"/size":36,"/vaddr":6442963677,"@id":"doexit$fin$0"}

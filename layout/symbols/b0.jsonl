@@ -1,0 +1,16 @@
+{"/rva":59656,"/size":164,"/vaddr":6442510600,"@id":"??0pcharNode@@QEAA@PEBDH@Z"}
+{"/rva":62272,"/size":52,"/vaddr":6442513216,"@id":"??YDNameNode@@QEAAAEAV0@PEAV0@@Z"}
+{"/rva":536216,"/size":0,"/vaddr":6442987160,"@id":"??_C@_08GPDDCMKI@public?3?5@"}
+{"/rva":536248,"/size":0,"/vaddr":6442987192,"@id":"??_C@_0M@DHNBOJMP@extern?5?$CCC?$CC?5@"}
+{"/rva":543824,"/size":0,"/vaddr":6442994768,"@id":"??_C@_1CO@EAEJAADC@?$AA?$DM?$AAp?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAn?$AAa?$AAm?$AAe?$AA?5?$AAu@"}
+{"/rva":647400,"/size":0,"/vaddr":6443098344,"@id":"??_R0?AVbad_alloc@std@@@8"}
+{"/rva":584360,"/size":0,"/vaddr":6443035304,"@id":"??_R1A@?0A@EA@DNameNode@@8"}
+{"/rva":53556,"/size":296,"/vaddr":6442504500,"@id":"?UnwindNestedFrames@__FrameHandler4@@SAXPEA_KPEAUEHExceptionRecord@@PEAU_CONTEXT@@0PEAXPEAUFuncInfo4@FH4@@HHPEAUHandlerType4@5@PEAU_xDISPATCHER_CONTEXT@@E@Z"}
+{"/procedure_size":112,"/rva":224172,"/size":112,"/vaddr":6442675116,"@id":"GetLcidFromLanguage"}
+{"/rva":413204,"/size":444,"/vaddr":6442864148,"@id":"_Strftime_l"}
+{"/rva":525336,"/size":0,"/vaddr":6442976280,"@id":"__imp_EnumSystemLocalesA"}
+{"/rva":525344,"/size":0,"/vaddr":6442976288,"@id":"__imp_GetOEMCP"}
+{"/rva":551536,"/size":0,"/vaddr":6443002480,"@id":"__xmm@80000000800000008000000080000000"}
+{"/rva":153600,"/size":208,"/vaddr":6442604544,"@id":"_ismbclower_l"}
+{"/rva":178960,"/size":16,"/vaddr":6442629904,"@id":"_msize_dbg"}
+{"/procedure_size":31,"/rva":513227,"/size":31,"/vaddr":6442964171,"@id":"vwscanf$fin$0"}

@@ -1,0 +1,5 @@
+{"@id":"__except_validate_jump_buffer","symbol_ids":["__except_validate_jump_buffer"]}
+{"@id":"_cprintf_l","symbol_ids":["_cprintf_l"]}
+{"@id":"_ungetwc_nolock","symbol_ids":["_ungetwc_nolock"]}
+{"@id":"time","symbol_ids":["time"]}
+{"@id":"wcscpy_s","symbol_ids":["wcscpy_s"]}
