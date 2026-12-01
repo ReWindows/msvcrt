@@ -1,7 +1,7 @@
 {"/rva":52172,"/size":216,"/vaddr":4564503500,"@id":"??YDName@@QEAAAEAV0@W4DNameStatus@@@Z"}
-{"/rva":511392,"/size":0,"/vaddr":4564962720,"@id":"??_C@_19BIFMLPCD@?$AAJ?$AAu?$AAl?$AAy@"}
+{"/rva":511232,"/size":0,"/vaddr":4564962560,"@id":"??_C@_19BIFMLPCD@?$AAJ?$AAu?$AAl?$AAy@"}
 {"/procedure_size":400,"/rva":46592,"/size":400,"/vaddr":4564497920,"@id":"FindMITargetTypeInstance"}
-{"/rva":551160,"/size":0,"/vaddr":4565002488,"@id":"_CTA2?AVbad_cast@@"}
+{"/rva":550952,"/size":0,"/vaddr":4565002280,"@id":"_CTA2?AVbad_cast@@"}
 {"/rva":399120,"/size":64,"/vaddr":4564850448,"@id":"_difftime32"}
 {"/rva":155312,"/size":256,"/vaddr":4564606640,"@id":"_mbsncpy_l"}
 {"/procedure_size":28,"/rva":479284,"/size":28,"/vaddr":4564930612,"@id":"_pipe$fin$0"}

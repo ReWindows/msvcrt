@@ -1,5 +1,5 @@
-{"/rva":504720,"/size":0,"/vaddr":4564956048,"@id":"??_C@_0BA@BIBLIOEK@Resource?5device@"}
-{"/rva":504936,"/size":0,"/vaddr":4564956264,"@id":"??_C@_0P@LFMMIPAE@File?5too?5large@"}
+{"/rva":504560,"/size":0,"/vaddr":4564955888,"@id":"??_C@_0BA@BIBLIOEK@Resource?5device@"}
+{"/rva":504776,"/size":0,"/vaddr":4564956104,"@id":"??_C@_0P@LFMMIPAE@File?5too?5large@"}
 {"/rva":487464,"/size":0,"/vaddr":4564938792,"@id":"__imp_FindFirstFileA"}
 {"/rva":487664,"/size":0,"/vaddr":4564938992,"@id":"__imp_FlushFileBuffers"}
 {"/rva":592168,"/size":0,"/vaddr":4565043496,"@id":"__security_cookie"}

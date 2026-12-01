@@ -1,7 +1,7 @@
 {"/rva":83788,"/size":84,"/vaddr":4564535116,"@id":"??1?$shared_ptr@V__ExceptionPtr@@@std@@QEAA@XZ"}
-{"/rva":510784,"/size":0,"/vaddr":4564962112,"@id":"??_C@_03HJBDCHOM@Feb@"}
-{"/rva":495772,"/size":0,"/vaddr":4564947100,"@id":"??_C@_15HEJOKEHO@?$AA?$DP?$AA?$CK@"}
-{"/rva":495728,"/size":0,"/vaddr":4564947056,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
+{"/rva":510624,"/size":0,"/vaddr":4564961952,"@id":"??_C@_03HJBDCHOM@Feb@"}
+{"/rva":495612,"/size":0,"/vaddr":4564946940,"@id":"??_C@_15HEJOKEHO@?$AA?$DP?$AA?$CK@"}
+{"/rva":495568,"/size":0,"/vaddr":4564946896,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
 {"/rva":617368,"/size":0,"/vaddr":4565068696,"@id":"HotPatchSpareGlobal12"}
 {"/rva":487808,"/size":0,"/vaddr":4564939136,"@id":"__imp_HeapSetInformation"}
 {"/rva":88896,"/size":16,"/vaddr":4564540224,"@id":"_execvp"}
