@@ -1,6 +1,6 @@
-{"/rva":506440,"/size":0,"/vaddr":4564957768,"@id":"??_C@_0BF@JMJMGNNF@english?9south?5africa@"}
-{"/rva":495552,"/size":0,"/vaddr":4564946880,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":532264,"/size":0,"/vaddr":4564983592,"@id":"??_R3bad_cast@@8"}
+{"/rva":506600,"/size":0,"/vaddr":4564957928,"@id":"??_C@_0BF@JMJMGNNF@english?9south?5africa@"}
+{"/rva":495712,"/size":0,"/vaddr":4564947040,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":532448,"/size":0,"/vaddr":4564983776,"@id":"??_R3bad_cast@@8"}
 {"/rva":86132,"/size":128,"/vaddr":4564537460,"@id":"?_InitBadAllocException@__ExceptionPtr@@CA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
 {"/procedure_size":1282,"/rva":77080,"/size":1282,"/vaddr":4564528408,"@id":"FindHandler"}
 {"/procedure_size":22,"/rva":478021,"/size":22,"/vaddr":4564929349,"@id":"__FrameUnwindToState$filt$0"}
