@@ -1,4 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":83388,"/size":164,"@id":"??4?$shared_ptr@V__ExceptionPtr@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188432,"/size":768,"@id":"_wputenv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311872,"/size":384,"@id":"fgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83420,"/size":164,"@id":"??4?$shared_ptr@V__ExceptionPtr@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213968,"/size":361,"@id":"__crtGetLocaleInfoA_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188448,"/size":52,"@id":"_wputenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474426,"/size":12,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311824,"/size":384,"@id":"fgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247096,"/size":678,"@id":"match"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18112,"/size":52,"@id":"strtol"}

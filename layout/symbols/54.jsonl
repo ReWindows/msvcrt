@@ -5,6 +5,8 @@
 {"/rva":483296,"/size":0,"/vaddr":4564934624,"@id":"__imp_FindFirstFileA"}
 {"/rva":483496,"/size":0,"/vaddr":4564934824,"@id":"__imp_FlushFileBuffers"}
 {"/rva":588072,"/size":0,"/vaddr":4565039400,"@id":"__security_cookie"}
-{"/rva":109004,"/size":196,"/vaddr":4564560332,"@id":"_close_nolock"}
-{"/rva":134704,"/size":768,"/vaddr":4564586032,"@id":"_setmbcp_nolock"}
-{"/rva":305248,"/size":32,"/vaddr":4564756576,"@id":"vwprintf_s"}
+{"/rva":109020,"/size":196,"/vaddr":4564560348,"@id":"_close_nolock"}
+{"/procedure_size":153,"/rva":8920,"/size":153,"/vaddr":4564460248,"@id":"_fpcvt"}
+{"/rva":134720,"/size":632,"/vaddr":4564586048,"@id":"_setmbcp_nolock"}
+{"/procedure_size":24,"/rva":476463,"/size":24,"/vaddr":4564927791,"@id":"getc$fin$0"}
+{"/rva":305344,"/size":32,"/vaddr":4564756672,"@id":"vwprintf_s"}

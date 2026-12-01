@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":171728,"/size":144,"@id":"__crtCompareStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145936,"/size":128,"@id":"_mbslen_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299840,"/size":704,"@id":"_tempnam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321744,"/size":12,"@id":"_vswprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283404,"/size":415,"@id":"ReadStringDelimited#5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171744,"/size":144,"@id":"__crtCompareStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476269,"/size":31,"@id":"_gets_helper$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145952,"/size":128,"@id":"_mbslen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299936,"/size":704,"@id":"_tempnam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321888,"/size":12,"@id":"_vswprintf"}

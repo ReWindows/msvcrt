@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165568,"/size":8,"@id":"___unguarded_readlc_active_add_func"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365736,"/size":88,"@id":"__ascii_memicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":291440,"/size":48,"@id":"_fwprintf_p"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141376,"/size":64,"@id":"_mbctohira_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96784,"/size":304,"@id":"_wsystem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300788,"/size":348,"@id":"vfprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165584,"/size":8,"@id":"___unguarded_readlc_active_add_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365816,"/size":88,"@id":"__ascii_memicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475067,"/size":25,"@id":"_alloc_osfhnd$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291568,"/size":48,"@id":"_fwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141392,"/size":64,"@id":"_mbctohira_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96816,"/size":304,"@id":"_wsystem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16536,"/size":612,"@id":"strtoxq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300884,"/size":348,"@id":"vfprintf_helper"}

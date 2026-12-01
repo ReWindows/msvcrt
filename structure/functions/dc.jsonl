@@ -4,6 +4,7 @@
 {"@id":"_mbspbrk_l","symbol_ids":["_mbspbrk_l"]}
 {"@id":"_resetstkoflw","symbol_ids":["_resetstkoflw"]}
 {"@id":"_rmdir","symbol_ids":["_rmdir"]}
+{"@id":"_setmaxstdio$fin$0","symbol_ids":["_setmaxstdio$fin$0"]}
 {"@id":"_snwprintf_s","symbol_ids":["_snwprintf_s"]}
 {"@id":"_wdospawn","symbol_ids":["_wdospawn"]}
 {"@id":"_wrename","symbol_ids":["_wrename"]}
@@ -11,3 +12,4 @@
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
 {"@id":"wcspbrk","symbol_ids":["wcspbrk"]}
 {"@id":"wctomb","symbol_ids":["wctomb"]}
+{"@id":"xtoa_s","symbol_ids":["xtoa_s"]}

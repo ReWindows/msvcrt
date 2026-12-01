@@ -1,10 +1,12 @@
 {"/rva":503640,"/size":0,"/vaddr":4564954968,"@id":"??_C@_0CN@LEKKICBM@R6002?$AN?6?9?5floating?5point?5support?5@"}
 {"/rva":586592,"/size":0,"/vaddr":4565037920,"@id":"??_R0?AVpDNameNode@@@8"}
-{"/rva":246036,"/size":452,"/vaddr":4564697364,"@id":"_NMSG_WRITE"}
+{"/procedure_size":635,"/rva":77872,"/size":635,"/vaddr":4564529200,"@id":"FindHandlerForForeignException"}
+{"/rva":246148,"/size":452,"/vaddr":4564697476,"@id":"_NMSG_WRITE"}
+{"/procedure_size":46,"/rva":474282,"/size":46,"/vaddr":4564925610,"@id":"__FrameUnwindToState$fin$1"}
 {"/rva":508488,"/size":0,"/vaddr":4564959816,"@id":"__real@3ff0000000000000"}
 {"/rva":518256,"/size":0,"/vaddr":4564969584,"@id":"__real@40420fd21b95825f"}
 {"/rva":507488,"/size":0,"/vaddr":4564958816,"@id":"__real@7fefffffffffffff"}
-{"/rva":237696,"/size":96,"/vaddr":4564689024,"@id":"_amsg_exit"}
-{"/rva":109808,"/size":52,"/vaddr":4564561136,"@id":"_putwch"}
-{"/rva":408288,"/size":128,"/vaddr":4564859616,"@id":"asctime"}
+{"/rva":237808,"/size":96,"/vaddr":4564689136,"@id":"_amsg_exit"}
+{"/rva":109824,"/size":52,"/vaddr":4564561152,"@id":"_putwch"}
+{"/rva":408368,"/size":128,"/vaddr":4564859696,"@id":"asctime"}
 {"/rva":483096,"/size":0,"/vaddr":4564934424,"@id":"api-ms-win-core-console-l1-1-0_NULL_THUNK_DATA"}

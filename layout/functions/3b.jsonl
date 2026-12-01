@@ -1,4 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15760,"/size":352,"@id":"_mbtowc_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302016,"/size":24,"@id":"_vscprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428720,"/size":464,"@id":"_yn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381728,"/size":176,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301936,"/size":32,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428784,"/size":232,"@id":"_yn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474771,"/size":12,"@id":"`__ExceptionPtrCurrentException'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381808,"/size":176,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244852,"/size":621,"@id":"wparse_cmdline#1"}

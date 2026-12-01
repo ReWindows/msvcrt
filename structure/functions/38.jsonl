@@ -3,6 +3,8 @@
 {"@id":"_mbsnlen_l","symbol_ids":["_mbsnlen_l"]}
 {"@id":"_putwch_nolock","symbol_ids":["_putwch_nolock"]}
 {"@id":"_strncoll","symbol_ids":["_strncoll"]}
+{"@id":"`__ExceptionPtr::_CallCopyCtor'::`1'::catch$0","symbol_ids":["`__ExceptionPtr::_CallCopyCtor'::`1'::catch$0"]}
 {"@id":"fscanf_s","symbol_ids":["fscanf_s"]}
 {"@id":"iswcntrl","symbol_ids":["iswcntrl"]}
 {"@id":"putwc","symbol_ids":["putwc"]}
+{"@id":"wmatch","symbol_ids":["wmatch"]}

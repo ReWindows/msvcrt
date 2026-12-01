@@ -2,6 +2,7 @@
 {"@id":"?getString@DName@@QEBAPEADPEADH@Z","symbol_ids":["?getString@DName@@QEBAPEADPEADH@Z"]}
 {"@id":"___setlc_active_func","symbol_ids":["___setlc_active_func"]}
 {"@id":"__crtMessageBoxA","symbol_ids":["__crtMessageBoxA"]}
+{"@id":"_dup_nolock","symbol_ids":["_dup_nolock"]}
 {"@id":"_execle","symbol_ids":["_execle"]}
 {"@id":"_findfirst64i32","symbol_ids":["_findfirst64i32"]}
 {"@id":"_ismbcgraph","symbol_ids":["_ismbcgraph"]}

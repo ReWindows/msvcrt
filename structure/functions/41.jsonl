@@ -6,5 +6,7 @@
 {"@id":"_ismbbalpha_l","symbol_ids":["_ismbbalpha_l"]}
 {"@id":"_malloc_crt","symbol_ids":["_malloc_crt"]}
 {"@id":"_mbsset","symbol_ids":["_mbsset"]}
+{"@id":"_sopen_helper$fin$0","symbol_ids":["_sopen_helper$fin$0","_wsopen_helper$fin$0"]}
 {"@id":"_splitpath_s","symbol_ids":["_splitpath_s"]}
 {"@id":"_vfwprintf_s_l","symbol_ids":["_vfwprintf_s_l"]}
+{"@id":"x_ismbbtype_l","symbol_ids":["x_ismbbtype_l"]}

@@ -1,4 +1,6 @@
 {"@id":"??1bad_exception@std@@UEAA@XZ","symbol_ids":["??1bad_exception@std@@UEAA@XZ"]}
 {"@id":"??YReplicator@@QEAAAEAV0@AEBVDName@@@Z","symbol_ids":["??YReplicator@@QEAAAEAV0@AEBVDName@@@Z"]}
 {"@id":"_atodbl","symbol_ids":["_atodbl"]}
+{"@id":"_get_current_locale$fin$1","symbol_ids":["_get_current_locale$fin$1"]}
 {"@id":"_wcsicmp_l","symbol_ids":["_wcsicmp_l"]}
+{"@id":"write_string#2","symbol_ids":["write_string"]}

@@ -2,3 +2,4 @@
 {"@id":"_Getdays","symbol_ids":["_Getdays"]}
 {"@id":"_filelength","symbol_ids":["_filelength"]}
 {"@id":"_mbschr_l","symbol_ids":["_mbschr_l"]}
+{"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr>'::`1'::catch$1","symbol_ids":["`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr>'::`1'::catch$1"]}

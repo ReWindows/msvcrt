@@ -4,12 +4,16 @@
 {"/rva":582600,"/size":0,"/vaddr":4565033928,"@id":"_CrtLock_Conio_DEBUG"}
 {"/rva":527552,"/size":0,"/vaddr":4564978880,"@id":"__real@3f666666"}
 {"/rva":508904,"/size":0,"/vaddr":4564960232,"@id":"__real@3fddac670561bb4f"}
-{"/rva":244492,"/size":872,"/vaddr":4564695820,"@id":"__wsetargv"}
-{"/rva":256640,"/size":48,"/vaddr":4564707968,"@id":"_cprintf_s"}
-{"/rva":87216,"/size":96,"/vaddr":4564538544,"@id":"_execv"}
-{"/rva":412880,"/size":0,"/vaddr":4564864208,"@id":"_fpclear"}
-{"/rva":103792,"/size":16,"/vaddr":4564555120,"@id":"_heapset"}
-{"/rva":136144,"/size":32,"/vaddr":4564587472,"@id":"_ismbbpunct_l"}
-{"/rva":397040,"/size":164,"/vaddr":4564848368,"@id":"_setsystime"}
-{"/rva":368416,"/size":240,"/vaddr":4564819744,"@id":"_strnicmp_l"}
-{"/rva":381904,"/size":3312,"/vaddr":4564833232,"@id":"wcstok_s"}
+{"/rva":244604,"/size":248,"/vaddr":4564695932,"@id":"__wsetargv"}
+{"/procedure_size":27,"/rva":474815,"/size":27,"/vaddr":4564926143,"@id":"_cgetws_s$fin$0"}
+{"/rva":256768,"/size":48,"/vaddr":4564708096,"@id":"_cprintf_s"}
+{"/procedure_size":23,"/rva":474890,"/size":23,"/vaddr":4564926218,"@id":"_dup$fin$0"}
+{"/rva":87248,"/size":96,"/vaddr":4564538576,"@id":"_execv"}
+{"/rva":199456,"/size":0,"/vaddr":4564650784,"@id":"_fpclear"}
+{"/rva":103808,"/size":16,"/vaddr":4564555136,"@id":"_heapset"}
+{"/rva":136160,"/size":32,"/vaddr":4564587488,"@id":"_ismbbpunct_l"}
+{"/procedure_size":71,"/rva":475182,"/size":71,"/vaddr":4564926510,"@id":"_open$fin$0"}
+{"/rva":397120,"/size":164,"/vaddr":4564848448,"@id":"_setsystime"}
+{"/rva":368496,"/size":240,"/vaddr":4564819824,"@id":"_strnicmp_l"}
+{"/procedure_size":32,"/rva":4096,"/size":32,"/vaddr":4564455424,"@id":"`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/rva":381984,"/size":212,"/vaddr":4564833312,"@id":"wcstok_s"}

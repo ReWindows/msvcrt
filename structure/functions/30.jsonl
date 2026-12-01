@@ -1,6 +1,8 @@
 {"@id":"__getlocaleinfo","symbol_ids":["__getlocaleinfo"]}
 {"@id":"_cftog_l","symbol_ids":["_cftog_l"]}
 {"@id":"_expandlocale","symbol_ids":["_expandlocale"]}
+{"@id":"_open_osfhandle$fin$0","symbol_ids":["_open_osfhandle$fin$0"]}
 {"@id":"_set_output_format","symbol_ids":["_set_output_format"]}
 {"@id":"calloc","symbol_ids":["calloc"]}
 {"@id":"longjmp","symbol_ids":["longjmp"]}
+{"@id":"vscan_fn#3","symbol_ids":["vscan_fn"]}

@@ -2,6 +2,7 @@
 {"@id":"__lconv_init","symbol_ids":["__lconv_init"]}
 {"@id":"_cgets_s","symbol_ids":["_cgets_s"]}
 {"@id":"_freea","symbol_ids":["_freea","_freea_s"]}
+{"@id":"_make__time32_t","symbol_ids":["_make__time32_t"]}
 {"@id":"_mbbtype","symbol_ids":["_mbbtype"]}
 {"@id":"_mbsncat_s_l","symbol_ids":["_mbsncat_s_l"]}
 {"@id":"_scprintf_l","symbol_ids":["_scprintf_l"]}

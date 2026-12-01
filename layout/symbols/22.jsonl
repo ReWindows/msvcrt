@@ -7,8 +7,8 @@
 {"/rva":499040,"/size":0,"/vaddr":4564950368,"@id":"__newcumap"}
 {"/rva":512864,"/size":0,"/vaddr":4564964192,"@id":"__real@3fbc718839b8c4eb"}
 {"/rva":518264,"/size":0,"/vaddr":4564969592,"@id":"__real@40565a9f84f82e63"}
-{"/rva":347304,"/size":904,"/vaddr":4564798632,"@id":"_openfile"}
-{"/rva":90896,"/size":16,"/vaddr":4564542224,"@id":"_spawnvp"}
-{"/rva":316064,"/size":72,"/vaddr":4564767392,"@id":"fsetpos"}
-{"/rva":196528,"/size":24,"/vaddr":4564647856,"@id":"srand"}
+{"/rva":347592,"/size":740,"/vaddr":4564798920,"@id":"_openfile"}
+{"/rva":90928,"/size":16,"/vaddr":4564542256,"@id":"_spawnvp"}
+{"/rva":316016,"/size":72,"/vaddr":4564767344,"@id":"fsetpos"}
+{"/rva":196544,"/size":24,"/vaddr":4564647872,"@id":"srand"}
 {"/rva":21732,"/size":60,"/vaddr":4564473060,"@id":"wcstolX"}

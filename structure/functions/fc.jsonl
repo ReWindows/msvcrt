@@ -4,3 +4,4 @@
 {"@id":"_ld12told","symbol_ids":["_ld12told"]}
 {"@id":"_raise_exc","symbol_ids":["_raise_exc"]}
 {"@id":"_wfindfirsti64","symbol_ids":["_wfindfirsti64"]}
+{"@id":"ctrlevent_capture$fin$0","symbol_ids":["ctrlevent_capture$fin$0","signal$fin$0"]}

@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163248,"/size":480,"@id":"_XcptFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210836,"/size":1004,"@id":"__crtsetenv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89712,"/size":256,"@id":"_spawnlpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163264,"/size":480,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210868,"/size":1004,"@id":"__crtsetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89744,"/size":256,"@id":"_spawnlpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474370,"/size":37,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$2"}

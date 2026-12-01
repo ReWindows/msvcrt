@@ -1,6 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69164,"/size":268,"@id":"?getScopedName@UnDecorator@@CA?AVDName@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8096,"/size":16,"@id":"_atoldbl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88128,"/size":752,"@id":"_execvpe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116496,"/size":224,"@id":"_get_osfhandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139392,"/size":16,"@id":"_ismbstrail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312896,"/size":208,"@id":"fgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88160,"/size":752,"@id":"_execvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116512,"/size":224,"@id":"_get_osfhandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139408,"/size":16,"@id":"_ismbstrail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180324,"/size":657,"@id":"_putenv_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312848,"/size":208,"@id":"fgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475588,"/size":27,"@id":"setlocale$fin$1"}

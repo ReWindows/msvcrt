@@ -4,5 +4,6 @@
 {"@id":"_get_osver","symbol_ids":["_get_osver"]}
 {"@id":"_safecrt_wctomb_s","symbol_ids":["_safecrt_wctomb_s"]}
 {"@id":"_scalbf","symbol_ids":["_scalbf"]}
+{"@id":"_splitpath_helper","symbol_ids":["_splitpath_helper"]}
 {"@id":"mbstowcs_s","symbol_ids":["mbstowcs_s"]}
 {"@id":"vfwprintf","symbol_ids":["vfwprintf"]}

@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":119436,"/size":372,"@id":"_mktemp_s_X"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119452,"/size":372,"@id":"_mktemp_s_X"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17232,"/size":48,"@id":"_strtoi64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216452,"/size":80,"@id":"_whiteout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429016,"/size":78,"@id":"domain_err"}
