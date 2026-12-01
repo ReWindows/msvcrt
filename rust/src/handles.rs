@@ -11,6 +11,9 @@ pub struct DNameNode { _opaque: [u8; 0] }
 pub struct DNameStatusNode { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct DebugMallocator_int { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ExceptionPtr { _opaque: [u8; 0] }
 
 #[repr(C)]

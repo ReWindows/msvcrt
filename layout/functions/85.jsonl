@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":359520,"/size":194,"@id":"__check_float_string#3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32000,"/size":80,"@id":"_get_doserrno"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239080,"/size":204,"@id":"_initptd"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369136,"/size":128,"@id":"_mbsdup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144608,"/size":96,"@id":"_mbsinc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19456,"/size":224,"@id":"_towupper_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35824,"/size":16,"@id":"_unlink"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450864,"/size":1360,"@id":"fmod"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381696,"/size":288,"@id":"strncat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281776,"/size":188,"@id":"__check_float_string#3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":80,"@id":"_get_doserrno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240624,"/size":212,"@id":"_initptd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370368,"/size":128,"@id":"_mbsdup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145904,"/size":96,"@id":"_mbsinc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19536,"/size":224,"@id":"_towupper_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36064,"/size":16,"@id":"_unlink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479423,"/size":37,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452128,"/size":1360,"@id":"fmod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382992,"/size":256,"@id":"strncat_s"}

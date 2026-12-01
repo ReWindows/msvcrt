@@ -1,3 +1,4 @@
+{"@id":"??1?$_DebugMallocator@H@@QEAA@XZ","symbol_ids":["??1?$_DebugMallocator@H@@QEAA@XZ","_CrtDbgBreak","_CrtDoForAllClientObjects","_CrtMemCheckpoint","_CrtMemDumpAllObjectsSince","_CrtMemDumpStatistics","_CrtSetDbgBlockType","_fpclear","_fpmath","_guard_check_icall_nop","_initp_misc_except","_initp_misc_winxfltr"]}
 {"@id":"?status@DName@@QEBA?AW4DNameStatus@@XZ","symbol_ids":["?status@DName@@QEBA?AW4DNameStatus@@XZ"]}
 {"@id":"ReadStringDelimited","symbol_ids":["ReadStringDelimited"]}
 {"@id":"_Gettnames","symbol_ids":["_Gettnames"]}

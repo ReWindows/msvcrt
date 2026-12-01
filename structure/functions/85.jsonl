@@ -5,5 +5,6 @@
 {"@id":"_mbsinc","symbol_ids":["_mbsinc"]}
 {"@id":"_towupper_l","symbol_ids":["_towupper_l"]}
 {"@id":"_unlink","symbol_ids":["_unlink"]}
+{"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$1","symbol_ids":["`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$1"]}
 {"@id":"fmod","symbol_ids":["fmod"]}
 {"@id":"strncat_s","symbol_ids":["strncat_s"]}

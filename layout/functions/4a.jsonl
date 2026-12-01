@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":208,"@id":"_atodbl_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":349244,"/size":476,"@id":"_ftelli64_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299680,"/size":52,"@id":"_snwscanf_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478162,"/size":19,"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7712,"/size":208,"@id":"_atodbl_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351192,"/size":472,"@id":"_ftelli64_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301776,"/size":56,"@id":"_snwscanf_s_l"}
