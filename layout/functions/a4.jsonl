@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":189536,"/size":416,"@id":"__wcserror"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8608,"/size":112,"@id":"_chvalidator_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503196,"/size":25,"@id":"_fstat64$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153840,"/size":16,"@id":"_mbctoupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159056,"/size":608,"@id":"_mbsnbcat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102384,"/size":660,"@id":"_spawnve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":656,"@id":"_wsetlocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8544,"/size":32,"@id":"atol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464608,"/size":992,"@id":"cosf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401472,"/size":208,"@id":"strlen"}

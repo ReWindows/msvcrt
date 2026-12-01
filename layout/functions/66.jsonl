@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":157136,"/size":512,"@id":"_mbsicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264464,"/size":2736,"@id":"_vcprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262328,"/size":248,"@id":"_wcwild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502596,"/size":41,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405120,"/size":48,"@id":"wcslen"}

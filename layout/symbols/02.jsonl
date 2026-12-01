@@ -1,0 +1,14 @@
+{"/rva":95460,"/size":0,"/vaddr":4564546788,"@id":"??1?$_DebugMallocator@H@@QEAA@XZ"}
+{"/rva":531824,"/size":0,"/vaddr":4564983152,"@id":"??_C@_06NEFDFEKB@LC_ALL@"}
+{"/rva":84732,"/size":20,"/vaddr":4564536060,"@id":"?status@DName@@QEBA?AW4DNameStatus@@XZ"}
+{"/procedure_size":340,"/rva":275580,"/size":340,"/vaddr":4564726908,"@id":"ReadStringDelimited"}
+{"/rva":410592,"/size":16,"/vaddr":4564861920,"@id":"_Gettnames"}
+{"/rva":212680,"/size":140,"/vaddr":4564664008,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":562240,"/size":0,"/vaddr":4565013568,"@id":"__real@3e95c65f"}
+{"/rva":419328,"/size":16,"/vaddr":4564870656,"@id":"_ftime"}
+{"/rva":421664,"/size":192,"/vaddr":4564872992,"@id":"_getsystime"}
+{"/rva":227184,"/size":24,"/vaddr":4564678512,"@id":"_guard_check_icall_nop"}
+{"/rva":130400,"/size":128,"/vaddr":4564581728,"@id":"_isatty"}
+{"/rva":155424,"/size":16,"/vaddr":4564606752,"@id":"_mbscmp"}
+{"/procedure_size":26,"/rva":504633,"/size":26,"/vaddr":4564955961,"@id":"fprintf$fin$0"}
+{"/rva":404128,"/size":368,"/vaddr":4564855456,"@id":"strtok_s"}

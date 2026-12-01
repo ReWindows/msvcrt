@@ -1,0 +1,10 @@
+{"/rva":534960,"/size":0,"/vaddr":4564986288,"@id":"??_C@_0BA@BIBLIOEK@Resource?5device@"}
+{"/rva":535176,"/size":0,"/vaddr":4564986504,"@id":"??_C@_0P@LFMMIPAE@File?5too?5large@"}
+{"/rva":516640,"/size":0,"/vaddr":4564967968,"@id":"__imp_FindFirstFileA"}
+{"/rva":516840,"/size":0,"/vaddr":4564968168,"@id":"__imp_FlushFileBuffers"}
+{"/rva":628568,"/size":0,"/vaddr":4565079896,"@id":"__security_cookie"}
+{"/rva":121688,"/size":200,"/vaddr":4564573016,"@id":"_close_nolock"}
+{"/procedure_size":153,"/rva":9008,"/size":153,"/vaddr":4564460336,"@id":"_fpcvt"}
+{"/rva":146712,"/size":660,"/vaddr":4564598040,"@id":"_setmbcp_nolock"}
+{"/procedure_size":24,"/rva":505060,"/size":24,"/vaddr":4564956388,"@id":"getc$fin$0"}
+{"/rva":324480,"/size":32,"/vaddr":4564775808,"@id":"vwprintf_s"}

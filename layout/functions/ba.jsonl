@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":439188,"/size":36,"@id":"_cftoe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":440004,"/size":28,"@id":"_cftof"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149536,"/size":96,"@id":"_ismbcsymbol_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118196,"/size":120,"@id":"_realloc_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322272,"/size":336,"@id":"_vsnprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200816,"/size":224,"@id":"_wgetenv_helper_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452560,"/size":400,"@id":"_y0"}

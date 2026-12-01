@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94804,"/size":152,"@id":"??$_Resetp@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176016,"/size":16,"@id":"_CrtDbgReportW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283696,"/size":48,"@id":"_cscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29136,"/size":16,"@id":"_findfirsti64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250892,"/size":36,"@id":"_stdin_input_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14032,"/size":32,"@id":"iswdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474880,"/size":832,"@id":"log10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406096,"/size":80,"@id":"wcsspn"}

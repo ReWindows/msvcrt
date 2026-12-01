@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":280260,"/size":3426,"@id":"_cprinput_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123816,"/size":358,"@id":"_dup2_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503911,"/size":25,"@id":"_free_locale$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148128,"/size":32,"@id":"_ismbbprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168864,"/size":16,"@id":"_mbsnextc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242112,"/size":76,"@id":"_safecrt_fassign"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391584,"/size":16,"@id":"_strlwr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141776,"/size":268,"@id":"_write"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505090,"/size":27,"@id":"fgets$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338096,"/size":208,"@id":"rewind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316984,"/size":153,"@id":"vscan_fn#1"}

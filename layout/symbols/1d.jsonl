@@ -1,0 +1,14 @@
+{"/rva":537720,"/size":0,"/vaddr":4564989048,"@id":"??_C@_07HJLCKBG@holland@"}
+{"/rva":526920,"/size":0,"/vaddr":4564978248,"@id":"??_C@_0CH@OOJPLCPH@?$GAeh?5vector?5vbase?5constructor?5it@"}
+{"/rva":529424,"/size":0,"/vaddr":4564980752,"@id":"??_C@_15PCEAIKAA@?$AA?4?$AA?2@"}
+{"/rva":85704,"/size":20,"/vaddr":4564537032,"@id":"?__SetState@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/rva":176560,"/size":464,"/vaddr":4564627888,"@id":"__C_specific_handler"}
+{"/rva":176528,"/size":0,"/vaddr":4564627856,"@id":"__CppXcptFilter"}
+{"/rva":553848,"/size":0,"/vaddr":4565005176,"@id":"__real@00000000"}
+{"/procedure_size":24,"/rva":504532,"/size":24,"/vaddr":4564955860,"@id":"_ftelli64$fin$0"}
+{"/rva":5472,"/size":112,"/vaddr":4564456800,"@id":"_islower_l"}
+{"/rva":168880,"/size":144,"/vaddr":4564620208,"@id":"_mbsnextc_l"}
+{"/procedure_size":12,"/rva":502824,"/size":12,"/vaddr":4564954152,"@id":"`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0"}
+{"/rva":341040,"/size":116,"/vaddr":4564792368,"@id":"ungetwc"}
+{"/procedure_size":588,"/rva":258452,"/size":588,"/vaddr":4564709780,"@id":"wparse_cmdline"}
+{"/rva":516592,"/size":0,"/vaddr":4564967920,"@id":"api-ms-win-core-fibers-l1-1-0_NULL_THUNK_DATA"}

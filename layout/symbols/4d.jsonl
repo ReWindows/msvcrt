@@ -1,0 +1,15 @@
+{"/rva":93328,"/size":212,"/vaddr":4564544656,"@id":"?getStateFromIterators@UWMap4@FH4@@SAHAEBViterator@12@H0H0@Z"}
+{"/procedure_size":552,"/rva":279352,"/size":552,"/vaddr":4564730680,"@id":"ReadString#9"}
+{"/rva":175584,"/size":16,"/vaddr":4564626912,"@id":"_CrtMemCheckpoint"}
+{"/rva":215328,"/size":128,"/vaddr":4564666656,"@id":"__free_lconv_num"}
+{"/rva":517672,"/size":0,"/vaddr":4564969000,"@id":"__imp_Beep"}
+{"/rva":543504,"/size":0,"/vaddr":4564994832,"@id":"__real@bfc90fdb"}
+{"/rva":517928,"/size":0,"/vaddr":4564969256,"@id":"__xt_z"}
+{"/rva":114816,"/size":76,"/vaddr":4564566144,"@id":"_callnewh"}
+{"/procedure_size":23,"/rva":502953,"/size":23,"/vaddr":4564954281,"@id":"_commit$fin$0"}
+{"/rva":306432,"/size":392,"/vaddr":4564757760,"@id":"_flsbuf"}
+{"/rva":13760,"/size":32,"/vaddr":4564465088,"@id":"_iswupper_l"}
+{"/rva":129264,"/size":276,"/vaddr":4564580592,"@id":"_open_osfhandle"}
+{"/rva":428480,"/size":48,"/vaddr":4564879808,"@id":"_tzset"}
+{"/rva":107040,"/size":240,"/vaddr":4564558368,"@id":"_wspawnlp"}
+{"/rva":309840,"/size":64,"/vaddr":4564761168,"@id":"fwscanf"}

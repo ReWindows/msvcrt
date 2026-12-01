@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":153632,"/size":208,"@id":"_mbctolower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105904,"/size":640,"@id":"_wexecvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461168,"/size":288,"@id":"ceil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6032,"/size":160,"@id":"isalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183744,"/size":516,"@id":"setlocale"}

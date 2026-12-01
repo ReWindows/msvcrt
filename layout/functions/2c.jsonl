@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43968,"/size":32,"@id":"??4bad_cast@@QEAAAEAV0@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255584,"/size":48,"@id":"_endthreadex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337036,"/size":628,"@id":"_gets_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148272,"/size":32,"@id":"_ismbbtrail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":48,"@id":"_itoa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":96,"@id":"_spawnv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197200,"/size":368,"@id":"_strerror"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104256,"/size":240,"@id":"_wexecle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325776,"/size":32,"@id":"_wfreopen_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482640,"/size":290,"@id":"splitexp#5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319200,"/size":112,"@id":"ungetc"}

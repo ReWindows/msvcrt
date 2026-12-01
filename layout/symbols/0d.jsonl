@@ -1,0 +1,15 @@
+{"/rva":528224,"/size":0,"/vaddr":4564979552,"@id":"??_C@_05CJIMAING@long?5@"}
+{"/rva":525264,"/size":0,"/vaddr":4564976592,"@id":"??_C@_09MAGPNIBH@MoveFileW@"}
+{"/rva":526552,"/size":0,"/vaddr":4564977880,"@id":"??_C@_0BF@KDPPACIK@?$GAlocal?5static?5guard?8@"}
+{"/rva":542152,"/size":0,"/vaddr":4564993480,"@id":"??_C@_0M@LNMOKHH@_nextafterf@"}
+{"/rva":85724,"/size":68,"/vaddr":4564537052,"@id":"?__SetUnwindTryBlock@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/rva":45296,"/size":64,"/vaddr":4564496624,"@id":"?_inconsistency@@YAXXZ"}
+{"/procedure_size":630,"/rva":85928,"/size":630,"/vaddr":4564537256,"@id":"BuildCatchObjectHelperInternal<__FrameHandler4>"}
+{"/rva":175520,"/size":16,"/vaddr":4564626848,"@id":"_CrtIsMemoryBlock"}
+{"/rva":613648,"/size":0,"/vaddr":4565064976,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":622752,"/size":0,"/vaddr":4565074080,"@id":"__initiallocinfo"}
+{"/rva":553880,"/size":0,"/vaddr":4565005208,"@id":"__real@4238aa3b"}
+{"/rva":169456,"/size":16,"/vaddr":4564620784,"@id":"_mbsnicoll"}
+{"/rva":396880,"/size":112,"/vaddr":4564848208,"@id":"_wcsncoll"}
+{"/rva":14096,"/size":32,"/vaddr":4564465424,"@id":"iswlower"}
+{"/rva":406176,"/size":112,"/vaddr":4564857504,"@id":"wcsstr"}

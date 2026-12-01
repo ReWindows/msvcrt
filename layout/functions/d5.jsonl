@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":10752,"/size":32,"@id":"_ultoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284160,"/size":2976,"@id":"_vcwprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207728,"/size":48,"@id":"ldiv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317936,"/size":60,"@id":"swscanf"}

@@ -1,0 +1,9 @@
+{"@id":"_CrtSetAllocHook","symbol_ids":["_CrtSetAllocHook"]}
+{"@id":"__crtGetStringTypeA","symbol_ids":["__crtGetStringTypeA"]}
+{"@id":"_ismbslead_l","symbol_ids":["_ismbslead_l"]}
+{"@id":"_mbsnbcat_s_l","symbol_ids":["_mbsnbcat_s_l"]}
+{"@id":"_raise_excf","symbol_ids":["_raise_excf"]}
+{"@id":"_strupr_s","symbol_ids":["_strupr_s"]}
+{"@id":"_vscwprintf","symbol_ids":["_vscwprintf"]}
+{"@id":"perror$fin$0","symbol_ids":["perror$fin$0"]}
+{"@id":"towupper","symbol_ids":["towupper"]}

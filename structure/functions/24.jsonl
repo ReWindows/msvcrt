@@ -1,0 +1,13 @@
+{"@id":"??0UnDecorator@@QEAA@PEADPEBDHP6APEADJ@ZK@Z","symbol_ids":["??0UnDecorator@@QEAA@PEADPEBDHP6APEADJ@ZK@Z"]}
+{"@id":"??1exception@@UEAA@XZ","symbol_ids":["??1exception@@UEAA@XZ"]}
+{"@id":"_aligned_offset_realloc_dbg","symbol_ids":["_aligned_offset_realloc_dbg"]}
+{"@id":"_chdrive","symbol_ids":["_chdrive"]}
+{"@id":"_fclrf","symbol_ids":["_fclrf"]}
+{"@id":"_isleadbyte_l","symbol_ids":["_isleadbyte_l"]}
+{"@id":"_setlocale_set_cat","symbol_ids":["_setlocale_set_cat"]}
+{"@id":"_vscwprintf_l","symbol_ids":["_vscwprintf_l"]}
+{"@id":"_wfopen_s","symbol_ids":["_wfopen_s"]}
+{"@id":"_wsetargv","symbol_ids":["_wsetargv"]}
+{"@id":"clearerr_s$fin$0","symbol_ids":["clearerr_s$fin$0","fclose$fin$0","fgetc$fin$0","fgetwc$fin$0","fseek$fin$0","ftell$fin$0","getc$fin$0","rewind$fin$0"]}
+{"@id":"mbrlen","symbol_ids":["mbrlen"]}
+{"@id":"wgenfname","symbol_ids":["wgenfname"]}

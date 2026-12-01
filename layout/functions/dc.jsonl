@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50340,"/size":464,"@id":"__FrameUnwindToState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153392,"/size":64,"@id":"_mbclen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158704,"/size":352,"@id":"_mbsnbcat_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171712,"/size":256,"@id":"_mbspbrk_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117024,"/size":336,"@id":"_resetstkoflw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":52,"@id":"_rmdir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504757,"/size":25,"@id":"_setmaxstdio$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228032,"/size":48,"@id":"_snwprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113648,"/size":912,"@id":"_wdospawn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":384,"@id":"_wrename"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206304,"/size":272,"@id":"bsearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404832,"/size":64,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405968,"/size":64,"@id":"wcspbrk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24432,"/size":80,"@id":"wctomb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11592,"/size":307,"@id":"xtoa_s"}

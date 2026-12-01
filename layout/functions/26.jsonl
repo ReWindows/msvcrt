@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43792,"/size":32,"@id":"??0exception@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93936,"/size":128,"@id":"??_Etype_info@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93540,"/size":16,"@id":"?StateFromControlPc@__FrameHandler4@@SAHPEAUFuncInfo4@FH4@@PEAU_xDISPATCHER_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434096,"/size":64,"@id":"__inittime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307984,"/size":32,"@id":"_fputchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153104,"/size":16,"@id":"_mbcjmstojis"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449104,"/size":416,"@id":"_nextafterf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138804,"/size":356,"@id":"_wmktemp_s_X"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207712,"/size":16,"@id":"labs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402992,"/size":240,"@id":"strncpy_s"}

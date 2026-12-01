@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97644,"/size":128,"@id":"?_InitBadAllocException@__ExceptionPtr@@CA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46612,"/size":1335,"@id":"FindHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501236,"/size":22,"@id":"__FrameUnwindToState$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252656,"/size":76,"@id":"_get_wpgmptr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148592,"/size":224,"@id":"_ismbcalpha_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193504,"/size":352,"@id":"_makepath_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158688,"/size":16,"@id":"_mbsnbcat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396576,"/size":144,"@id":"_wcslwr"}

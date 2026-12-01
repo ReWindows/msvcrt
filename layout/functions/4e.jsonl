@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85792,"/size":16,"@id":"?__StateFromControlPc@@YAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220992,"/size":212,"@id":"CountryEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55664,"/size":230,"@id":"FindSITargetTypeInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364804,"/size":557,"@id":"ReadString#7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503849,"/size":25,"@id":"__updatetmbcinfo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486640,"/size":108,"@id":"_handle_qnan2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147504,"/size":32,"@id":"_ismbbalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108512,"/size":672,"@id":"_wspawnvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461456,"/size":224,"@id":"ceilf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10784,"/size":132,"@id":"x64toa"}

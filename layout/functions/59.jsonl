@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":73728,"/size":48,"@id":"?getLastChar@pDNameNode@@UEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177184,"/size":80,"@id":"___lc_handle_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4800,"/size":48,"@id":"__iscsym"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122752,"/size":248,"@id":"_dup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98608,"/size":224,"@id":"_execl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447680,"/size":32,"@id":"_fpreset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309408,"/size":48,"@id":"_fwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151088,"/size":208,"@id":"_ismbcupper_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163152,"/size":304,"@id":"_mbsnbicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389488,"/size":52,"@id":"_memccpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193008,"/size":32,"@id":"_rotr64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321472,"/size":192,"@id":"_vswprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141496,"/size":216,"@id":"_wsopen_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338304,"/size":48,"@id":"setbuf"}

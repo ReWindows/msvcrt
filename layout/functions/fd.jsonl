@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94160,"/size":48,"@id":"?before@type_info@@QEBAHAEBV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77584,"/size":60,"@id":"?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175504,"/size":16,"@id":"_CrtDumpMemoryLeaks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10656,"/size":48,"@id":"_ltoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255632,"/size":125,"@id":"_threadstartex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487680,"/size":212,"@id":"_umatherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323920,"/size":64,"@id":"_vswprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138784,"/size":20,"@id":"_wmktemp_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418208,"/size":48,"@id":"wcsftime"}

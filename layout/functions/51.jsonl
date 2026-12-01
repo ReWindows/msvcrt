@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":144,"@id":"??_E__non_rtti_object@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80336,"/size":912,"@id":"?getTemplateConstant@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245924,"/size":548,"@id":"ReadString#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175936,"/size":16,"@id":"_CrtSetReportHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491376,"/size":240,"@id":"__longjmp_internal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":32,"@id":"_atoi_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":252032,"/size":20,"@id":"_cexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130528,"/size":268,"@id":"_locking"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15920,"/size":48,"@id":"_mbstrlen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132384,"/size":224,"@id":"_open"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":416,"@id":"_strtod_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320620,"/size":196,"@id":"vprintf_helper"}

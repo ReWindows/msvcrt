@@ -1,0 +1,15 @@
+{"/rva":59744,"/size":220,"/vaddr":4564511072,"@id":"??HDName@@QEBA?AV0@D@Z"}
+{"/rva":525216,"/size":0,"/vaddr":4564976544,"@id":"??_C@_04PNGHFIJN@?4com@"}
+{"/rva":535024,"/size":0,"/vaddr":4564986352,"@id":"??_C@_0BA@CJBACOOL@Not?5a?5directory@"}
+{"/rva":541560,"/size":0,"/vaddr":4564992888,"@id":"??_C@_1BC@JGDDFFAM@?$AAF?$AAe?$AAb?$AAr?$AAu?$AAa?$AAr?$AAy@"}
+{"/rva":623344,"/size":0,"/vaddr":4565074672,"@id":"_CrtLock_Signal"}
+{"/rva":490604,"/size":20,"/vaddr":4564941932,"@id":"__crtInitCritSecAndSpinCountEx"}
+{"/rva":437608,"/size":12,"/vaddr":4564888936,"@id":"_fpmath"}
+{"/procedure_size":31,"/rva":504820,"/size":31,"/vaddr":4564956148,"@id":"_getws_helper$fin$0"}
+{"/procedure_size":25,"/rva":503911,"/size":25,"/vaddr":4564955239,"@id":"_initptd$fin$1"}
+{"/rva":161280,"/size":16,"/vaddr":4564612608,"@id":"_mbsnbcpy"}
+{"/rva":324128,"/size":32,"/vaddr":4564775456,"@id":"_vwprintf_l"}
+{"/rva":405520,"/size":64,"/vaddr":4564856848,"@id":"wcsncmp"}
+{"/procedure_size":298,"/rva":330084,"/size":298,"/vaddr":4564781412,"@id":"winit_namebuf"}
+{"/procedure_size":112,"/rva":264208,"/size":112,"/vaddr":4564715536,"@id":"write_string"}
+{"/rva":516472,"/size":0,"/vaddr":4564967800,"@id":"api-ms-win-core-datetime-l1-1-0_NULL_THUNK_DATA"}

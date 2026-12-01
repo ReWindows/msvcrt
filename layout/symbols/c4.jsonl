@@ -1,0 +1,8 @@
+{"/rva":517344,"/size":0,"/vaddr":4564968672,"@id":"__imp_ResumeThread"}
+{"/rva":123440,"/size":376,"/vaddr":4564574768,"@id":"_dup2"}
+{"/rva":427616,"/size":100,"/vaddr":4564878944,"@id":"_time64"}
+{"/rva":319312,"/size":48,"/vaddr":4564770640,"@id":"_vfprintf_l"}
+{"/rva":309168,"/size":32,"/vaddr":4564760496,"@id":"fopen"}
+{"/procedure_size":24,"/rva":505060,"/size":24,"/vaddr":4564956388,"@id":"fseek$fin$0"}
+{"/rva":6352,"/size":144,"/vaddr":4564457680,"@id":"iscntrl"}
+{"/procedure_size":79,"/rva":353404,"/size":79,"/vaddr":4564804732,"@id":"write_char#1"}

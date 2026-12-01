@@ -1,0 +1,9 @@
+{"/rva":53016,"/size":216,"/vaddr":4564504344,"@id":"?_GetEstablisherFrame@@YAPEA_KPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@0@Z"}
+{"/rva":177024,"/size":80,"/vaddr":4564628352,"@id":"___lc_codepage_func"}
+{"/rva":187728,"/size":28,"/vaddr":4564639056,"@id":"__fpecode"}
+{"/rva":516512,"/size":0,"/vaddr":4564967840,"@id":"__imp_SetLastError"}
+{"/procedure_size":25,"/rva":502982,"/size":25,"/vaddr":4564954310,"@id":"_getwche$fin$0"}
+{"/rva":313392,"/size":48,"/vaddr":4564764720,"@id":"_printf_p_l"}
+{"/rva":267328,"/size":32,"/vaddr":4564718656,"@id":"_vcprintf_p"}
+{"/rva":457568,"/size":1888,"/vaddr":4564908896,"@id":"atan2"}
+{"/rva":321440,"/size":32,"/vaddr":4564772768,"@id":"vswprintf"}

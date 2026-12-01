@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":229420,"/size":188,"@id":"__check_float_string"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257276,"/size":232,"@id":"__setargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":288,"@id":"__unDNameEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310808,"/size":376,"@id":"_getws_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173728,"/size":272,"@id":"_mbsspnp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194608,"/size":144,"@id":"_putenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316176,"/size":64,"@id":"_snscanf"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85656,"/size":48,"@id":"?__GetUnwindTryBlock@@YAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434936,"/size":216,"@id":"_fltin2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125184,"/size":48,"@id":"_getch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254124,"/size":132,"@id":"_getptd_noexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114892,"/size":20,"@id":"_initp_heap_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148064,"/size":32,"@id":"_ismbblead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317872,"/size":64,"@id":"_swscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321408,"/size":32,"@id":"_vscwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398368,"/size":48,"@id":"_wcsnset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":64,"@id":"_wmkdir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332368,"/size":112,"@id":"fgetwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494784,"/size":2112,"@id":"powf"}

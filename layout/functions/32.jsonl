@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":490880,"/size":48,"@id":"_CallSettingFrame_NotifyContinuationAddr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260600,"/size":76,"@id":"_FF_MSGBANNER"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56960,"/size":180,"@id":"__RTtypeid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212456,"/size":16,"@id":"__crtGetCommandLineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145840,"/size":208,"@id":"__updatetmbcinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147776,"/size":32,"@id":"_ismbbkalnum_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157120,"/size":16,"@id":"_mbsicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175008,"/size":64,"@id":"_mbsupr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427168,"/size":48,"@id":"_strtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320560,"/size":32,"@id":"_vprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":88,"@id":"_wgetdcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334900,"/size":188,"@id":"fread_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403440,"/size":64,"@id":"strrchr"}
