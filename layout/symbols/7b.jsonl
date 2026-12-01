@@ -1,0 +1,9 @@
+{"/rva":97612,"/size":104,"/vaddr":6442548556,"@id":"??$_Resetp@V__ExceptionPtr@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@@Z"}
+{"/rva":61408,"/size":264,"/vaddr":6442512352,"@id":"??HDName@@QEBA?AV0@AEBV0@@Z"}
+{"/rva":256288,"/size":80,"/vaddr":6442707232,"@id":"_get_osplatform"}
+{"/rva":174416,"/size":368,"/vaddr":6442625360,"@id":"_mbsnset_l"}
+{"/rva":178288,"/size":288,"/vaddr":6442629232,"@id":"_mbsstr_l"}
+{"/rva":656256,"/size":0,"/vaddr":6443107200,"@id":"_stdbuf"}
+{"/procedure_size":25,"/rva":514442,"/size":25,"/vaddr":6442965386,"@id":"_wgetenv_s$fin$0"}
+{"/rva":333392,"/size":60,"/vaddr":6442784336,"@id":"_wtmpnam"}
+{"/rva":18748,"/size":68,"/vaddr":6442469692,"@id":"strtolX"}

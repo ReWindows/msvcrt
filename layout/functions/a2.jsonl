@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":215896,"/size":64,"@id":"__except_validate_context_record"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125792,"/size":160,"@id":"_cputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103232,"/size":636,"@id":"_execve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319808,"/size":208,"@id":"_snprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18992,"/size":16,"@id":"_tolower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12112,"/size":32,"@id":"_ui64tow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433952,"/size":160,"@id":"_wctime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23680,"/size":144,"@id":"_wctomb_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109712,"/size":16,"@id":"_wexecvp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205200,"/size":384,"@id":"_wperror"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121376,"/size":220,"@id":"realloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402880,"/size":144,"@id":"strchr"}

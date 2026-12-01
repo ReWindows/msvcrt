@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":46480,"/size":44,"@id":"__AdjustPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192960,"/size":32,"@id":"__lconv_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123424,"/size":304,"@id":"_cgets_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128864,"/size":48,"@id":"_freea"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427724,"/size":751,"@id":"_make__time32_t"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156320,"/size":16,"@id":"_mbbtype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170256,"/size":704,"@id":"_mbsncat_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318800,"/size":48,"@id":"_scprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105168,"/size":288,"@id":"_spawnle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324544,"/size":48,"@id":"_vfwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328032,"/size":60,"@id":"_vswprintf_c_l"}

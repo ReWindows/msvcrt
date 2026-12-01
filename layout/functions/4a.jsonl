@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":7728,"/size":240,"@id":"_atodbl_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372164,"/size":464,"@id":"_ftelli64_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321280,"/size":72,"@id":"_snwscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512772,"/size":19,"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$8"}

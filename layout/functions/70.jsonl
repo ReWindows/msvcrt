@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":226352,"/size":60,"@id":"LcidFromHexString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414480,"/size":40,"@id":"_Strftime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":128,"@id":"__getmainargs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452992,"/size":160,"@id":"_fpclass"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210652,"/size":180,"@id":"_getenv_helper_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314800,"/size":24,"@id":"_getws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320288,"/size":44,"@id":"_snprintf_c_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421232,"/size":16,"@id":"ctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515357,"/size":24,"@id":"fread_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407264,"/size":128,"@id":"wcsncpy"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":79776,"/size":440,"@id":"?getPtrRefType@UnDecorator@@CA?AVDName@@AEBV2@0D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96044,"/size":212,"@id":"?getStartStop@UWMap4@FH4@@QEAAXHHAEAViterator@12@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189264,"/size":96,"@id":"__crtGetLocaleInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391808,"/size":112,"@id":"_memicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321616,"/size":80,"@id":"_sscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22560,"/size":12,"@id":"_wcstombs_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":16,"@id":"mbtowc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214080,"/size":140,"@id":"strerror_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321768,"/size":194,"@id":"vscan_fn#2"}

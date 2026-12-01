@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":63412,"/size":124,"@id":"?clone@DNameNode@@QEAAPEAV1@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123856,"/size":496,"@id":"_cgetws_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271296,"/size":48,"@id":"_cprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155728,"/size":176,"@id":"_ismbstrail_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196496,"/size":32,"@id":"_rotl64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201120,"/size":272,"@id":"_strerror_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":16,"@id":"_wfullpath_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312324,"/size":316,"@id":"vfscanf"}

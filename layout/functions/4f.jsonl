@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":304804,"/size":409,"@id":"ReadStringDelimited#5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188896,"/size":144,"@id":"__crtCompareStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515054,"/size":31,"@id":"_gets_helper$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162288,"/size":112,"@id":"_mbslen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322736,"/size":704,"@id":"_tempnam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325856,"/size":32,"@id":"_vswprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506816,"/size":512,"@id":"memset#1"}

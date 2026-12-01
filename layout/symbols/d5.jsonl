@@ -1,0 +1,8 @@
+{"/rva":536632,"/size":0,"/vaddr":6442987576,"@id":"??_C@_0N@DLIEFKNA@cointerface?5@"}
+{"/rva":607632,"/size":0,"/vaddr":6443058576,"@id":"_CT??_R0?AVexception@@@8??0exception@@QEAA@AEBV0@@Z24"}
+{"/rva":643952,"/size":0,"/vaddr":6443094896,"@id":"_CrtLock_Iobscan_DEBUG"}
+{"/rva":551120,"/size":0,"/vaddr":6443002064,"@id":"__real@41b99136fce2b1c2"}
+{"/rva":10848,"/size":32,"/vaddr":6442461792,"@id":"_ultoa"}
+{"/rva":288112,"/size":2960,"/vaddr":6442739056,"@id":"_vcwprintf_l"}
+{"/rva":210352,"/size":32,"/vaddr":6442661296,"@id":"ldiv"}
+{"/rva":322448,"/size":72,"/vaddr":6442773392,"@id":"swscanf"}

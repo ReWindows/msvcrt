@@ -1,0 +1,9 @@
+{"/rva":584320,"/size":0,"/vaddr":6443035264,"@id":"??_R4bad_exception@std@@6B@"}
+{"/rva":661344,"/size":0,"/vaddr":6443112288,"@id":"HotPatchSpareGlobals"}
+{"/rva":607568,"/size":0,"/vaddr":6443058512,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":525024,"/size":0,"/vaddr":6442975968,"@id":"__imp_GetDriveTypeW"}
+{"/rva":583016,"/size":0,"/vaddr":6443033960,"@id":"__real@3e48cc5a847e6cec"}
+{"/rva":551136,"/size":0,"/vaddr":6443002080,"@id":"__real@41c14553e408f827"}
+{"/procedure_size":25,"/rva":512113,"/size":25,"/vaddr":6442963057,"@id":"__unDNameEx$fin$0"}
+{"/rva":139552,"/size":52,"/vaddr":6442590496,"@id":"_putch"}
+{"/rva":525792,"/size":0,"/vaddr":6442976736,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

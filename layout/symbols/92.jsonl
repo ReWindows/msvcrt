@@ -1,0 +1,12 @@
+{"/rva":548072,"/size":0,"/vaddr":6442999016,"@id":"??_C@_03FICNPLNB@TMP@"}
+{"/rva":535280,"/size":0,"/vaddr":6442986224,"@id":"??_C@_0CG@CFDHKGGD@?$GAmanaged?5vector?5constructor?5ite@"}
+{"/rva":53708,"/size":392,"/vaddr":6442504652,"@id":"?GetRangeOfTrysToCheck@__FrameHandler4@@SA?AU?$pair@Viterator@TryBlockMap4@FH4@@V123@@std@@AEAVTryBlockMap4@FH4@@HPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@5@H@Z"}
+{"/rva":47264,"/size":196,"/vaddr":6442498208,"@id":"_CxxThrowException"}
+{"/rva":418064,"/size":384,"/vaddr":6442869008,"@id":"_W_Getdays_l"}
+{"/rva":120128,"/size":400,"/vaddr":6442571072,"@id":"_heapwalk"}
+{"/rva":457152,"/size":784,"/vaddr":6442908096,"@id":"_j1"}
+{"/rva":321536,"/size":80,"/vaddr":6442772480,"@id":"_sscanf_l"}
+{"/rva":231648,"/size":192,"/vaddr":6442682592,"@id":"_vsnprintf_s"}
+{"/rva":382384,"/size":4112,"/vaddr":6442833328,"@id":"_winput_s_l"}
+{"/rva":313184,"/size":112,"/vaddr":6442764128,"@id":"fopen_s"}
+{"/procedure_size":34,"/rva":515157,"/size":34,"/vaddr":6442966101,"@id":"wprintf$fin$0"}

@@ -1,0 +1,7 @@
+{"/rva":100880,"/size":48,"/vaddr":6442551824,"@id":"?_Delete_this@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ"}
+{"/rva":182804,"/size":384,"/vaddr":6442633748,"@id":"__freetlocinfo"}
+{"/rva":563152,"/size":0,"/vaddr":6443014096,"@id":"__real@3f3c8034c85dfff0"}
+{"/rva":550952,"/size":0,"/vaddr":6443001896,"@id":"__real@40d63ec5c5caea74"}
+{"/rva":551352,"/size":0,"/vaddr":6443002296,"@id":"__real@43f95c305d45494a"}
+{"/rva":402736,"/size":144,"/vaddr":6442853680,"@id":"strcat_s"}
+{"/procedure_size":27,"/rva":515230,"/size":27,"/vaddr":6442966174,"@id":"vwprintf_helper$fin$0"}

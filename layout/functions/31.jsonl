@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":53668,"/size":40,"@id":"?GetEstablisherFrame@__FrameHandler4@@SAPEA_KPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226112,"/size":233,"@id":"LanguageEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4784,"/size":32,"@id":"__isascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241908,"/size":472,"@id":"__mtold12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258116,"/size":68,"@id":"_freeptd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514226,"/size":25,"@id":"_get_current_locale$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173776,"/size":352,"@id":"_mbsnicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24736,"/size":32,"@id":"_wtoi_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512833,"/size":12,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$2"}

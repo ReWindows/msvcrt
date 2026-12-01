@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":59488,"/size":72,"@id":"??0DName@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299920,"/size":396,"@id":"ReadStringDelimited#4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416544,"/size":264,"@id":"_W_store_num"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219624,"/size":1016,"@id":"__free_lc_time"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215248,"/size":232,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123280,"/size":144,"@id":"_cgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314272,"/size":16,"@id":"_getmaxstdio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451488,"/size":64,"@id":"_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157856,"/size":16,"@id":"_mbctolower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430080,"/size":112,"@id":"_time32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193920,"/size":16,"@id":"abs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149320,"/size":128,"@id":"getSystemCP"}

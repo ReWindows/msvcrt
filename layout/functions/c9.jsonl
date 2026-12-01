@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76160,"/size":16,"@id":"?getLastChar@charNode@@UEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118640,"/size":32,"@id":"?set_new_handler@@YAP6AXXZP6AXXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437792,"/size":192,"@id":"__STRINGTOLD_L"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502096,"/size":1392,"@id":"__remainder_piby2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313792,"/size":64,"@id":"_fwscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135648,"/size":112,"@id":"_mktemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187264,"/size":120,"@id":"_strcats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420528,"/size":48,"@id":"_wcsftime_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22240,"/size":64,"@id":"_wcstol_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344464,"/size":92,"@id":"tmpnam_s"}

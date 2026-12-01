@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83892,"/size":572,"@id":"?getTemplateName@UnDecorator@@CA?AVDName@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172112,"/size":480,"@id":"_mbsncpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500080,"/size":784,"@id":"_raise_exc_ex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130132,"/size":44,"@id":"_ungetch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400752,"/size":32,"@id":"_wcsset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329800,"/size":248,"@id":"_wfreopen_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":112,"@id":"btowc"}

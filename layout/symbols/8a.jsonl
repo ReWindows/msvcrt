@@ -1,0 +1,14 @@
+{"/rva":53212,"/size":92,"/vaddr":6442504156,"@id":"??$_CallSETranslator@V__FrameHandler4@@@@YAHPEAUEHExceptionRecord@@PEA_KPEAU_CONTEXT@@PEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@K1@Z"}
+{"/rva":534512,"/size":0,"/vaddr":6442985456,"@id":"??_C@_02EHCHHCKH@?$DM?$DN@"}
+{"/rva":534588,"/size":0,"/vaddr":6442985532,"@id":"??_C@_02MHEGNOJ@?$FO?$DN@"}
+{"/rva":535768,"/size":0,"/vaddr":6442986712,"@id":"??_C@_0BN@MECKDCOJ@?5Class?5Hierarchy?5Descriptor?8@"}
+{"/rva":536048,"/size":0,"/vaddr":6442986992,"@id":"??_C@_0CB@KJDOOODE@?$GAlocal?5static?5destructor?5helper@"}
+{"/rva":46928,"/size":64,"/vaddr":6442497872,"@id":"?set_unexpected@@YAP6AXXZP6AXXZ@Z"}
+{"/rva":412640,"/size":16,"/vaddr":6442863584,"@id":"_Getdays"}
+{"/rva":524544,"/size":0,"/vaddr":6442975488,"@id":"__imp_FileTimeToSystemTime"}
+{"/rva":551456,"/size":0,"/vaddr":6443002400,"@id":"__real@3f0951665d321061"}
+{"/rva":550968,"/size":0,"/vaddr":6443001912,"@id":"__real@40de9e7da39bf79d"}
+{"/rva":128240,"/size":304,"/vaddr":6442579184,"@id":"_filelength"}
+{"/rva":159456,"/size":224,"/vaddr":6442610400,"@id":"_mbschr_l"}
+{"/procedure_size":42,"/rva":512590,"/size":42,"/vaddr":6442963534,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr>'::`1'::catch$1"}
+{"/rva":318576,"/size":160,"/vaddr":6442769520,"@id":"vwscanf"}

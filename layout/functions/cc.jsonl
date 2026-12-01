@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":99296,"/size":44,"@id":"??_E?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257744,"/size":16,"@id":"_encode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130192,"/size":16,"@id":"_fstati64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152800,"/size":16,"@id":"_ismbcalpha"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515600,"/size":89,"@id":"`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432236,"/size":732,"@id":"cvtdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469888,"/size":896,"@id":"sin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266628,"/size":88,"@id":"wadd"}

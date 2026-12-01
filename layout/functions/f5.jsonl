@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":181056,"/size":80,"@id":"___mb_cur_max_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312112,"/size":64,"@id":"_fscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133920,"/size":52,"@id":"_getwche"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196528,"/size":16,"@id":"_lrotr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177280,"/size":416,"@id":"_mbsset_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179184,"/size":64,"@id":"_mbsupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38232,"/size":312,"@id":"_wgetdcwd_lk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145840,"/size":64,"@id":"_wsopen_s"}

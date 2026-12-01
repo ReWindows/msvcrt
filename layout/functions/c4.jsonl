@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":127072,"/size":292,"@id":"_dup2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430208,"/size":108,"@id":"_time64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323856,"/size":48,"@id":"_vfprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313152,"/size":32,"@id":"fopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6368,"/size":144,"@id":"iscntrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249636,"/size":71,"@id":"write_char#1"}

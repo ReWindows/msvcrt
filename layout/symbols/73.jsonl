@@ -1,0 +1,15 @@
+{"/rva":542704,"/size":0,"/vaddr":6442993648,"@id":"??_C@_0CF@GOGNBNAK@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Li@"}
+{"/rva":76408,"/size":112,"/vaddr":6442527352,"@id":"?getNumberOfDimensions@UnDecorator@@CAHXZ"}
+{"/procedure_size":409,"/rva":304804,"/size":409,"/vaddr":6442755748,"@id":"ReadStringDelimited#8"}
+{"/rva":559960,"/size":0,"/vaddr":6443010904,"@id":"__real@3fc5555555548f7c"}
+{"/rva":113840,"/size":1224,"/vaddr":6442564784,"@id":"_cenvarg"}
+{"/rva":310824,"/size":84,"/vaddr":6442761768,"@id":"_fflush_nolock"}
+{"/rva":312912,"/size":240,"/vaddr":6442763856,"@id":"_fsopen"}
+{"/rva":119728,"/size":116,"/vaddr":6442570672,"@id":"_heap_init"}
+{"/rva":159696,"/size":256,"/vaddr":6442610640,"@id":"_mbscmp_l"}
+{"/rva":15744,"/size":192,"/vaddr":6442466688,"@id":"_mbstrlen_l"}
+{"/rva":317344,"/size":48,"/vaddr":6442768288,"@id":"_printf_l"}
+{"/rva":146164,"/size":1948,"/vaddr":6442597108,"@id":"_write_nolock"}
+{"/procedure_size":40,"/rva":514796,"/size":40,"/vaddr":6442965740,"@id":"flsall$fin$0"}
+{"/rva":403808,"/size":320,"/vaddr":6442854752,"@id":"strnlen"}
+{"/procedure_size":110,"/rva":11004,"/size":110,"/vaddr":6442461948,"@id":"xtoa"}

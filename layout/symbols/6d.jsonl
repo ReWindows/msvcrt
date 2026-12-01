@@ -1,0 +1,13 @@
+{"/rva":60704,"/size":60,"/vaddr":6442511648,"@id":"??4DName@@QEAAAEAV0@PEBD@Z"}
+{"/rva":583492,"/size":0,"/vaddr":6443034436,"@id":"??_C@_04ODHECPBC@fabs@"}
+{"/rva":73500,"/size":392,"/vaddr":6442524444,"@id":"?getECSUDataType@UnDecorator@@CA?AVDName@@XZ"}
+{"/rva":539904,"/size":0,"/vaddr":6442990848,"@id":"_XcptActTab"}
+{"/rva":97136,"/size":32,"/vaddr":6442548080,"@id":"__ExceptionPtrCreate"}
+{"/rva":583112,"/size":0,"/vaddr":6443034056,"@id":"__real@3fe5de431d442afd"}
+{"/rva":268320,"/size":64,"/vaddr":6442719264,"@id":"_cprintf"}
+{"/procedure_size":111,"/rva":513250,"/size":111,"/vaddr":6442964194,"@id":"_dup_nolock$fin$0"}
+{"/rva":421792,"/size":448,"/vaddr":6442872736,"@id":"_ftime32_s"}
+{"/rva":178688,"/size":496,"/vaddr":6442629632,"@id":"_mbstok_s_l"}
+{"/rva":232176,"/size":92,"/vaddr":6442683120,"@id":"_snwscanf_s"}
+{"/rva":6208,"/size":160,"/vaddr":6442457152,"@id":"isalpha"}
+{"/rva":402240,"/size":48,"/vaddr":6442853184,"@id":"wcsxfrm"}

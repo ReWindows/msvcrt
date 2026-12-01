@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":190912,"/size":224,"@id":"__dllonexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224664,"/size":312,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":176,"@id":"__wgetmainargs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34800,"/size":16,"@id":"_fullpath_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11232,"/size":48,"@id":"_ltoa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133476,"/size":60,"@id":"_unlock_fhandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18816,"/size":64,"@id":"strtoul"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406048,"/size":144,"@id":"wcschr"}

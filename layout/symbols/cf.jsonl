@@ -1,0 +1,12 @@
+{"/rva":534584,"/size":0,"/vaddr":6442985528,"@id":"??_C@_02DHLNPPGH@?$HM?$DN@"}
+{"/rva":549312,"/size":0,"/vaddr":6443000256,"@id":"??_C@_03IDFGHECI@Jun@"}
+{"/rva":558016,"/size":0,"/vaddr":6443008960,"@id":"??_C@_04OBBKPIAC@cosf@"}
+{"/rva":87344,"/size":0,"/vaddr":6442538288,"@id":"?length@charNode@@UEBAHXZ"}
+{"/rva":526000,"/size":0,"/vaddr":6442976944,"@id":"__castguard_check_failure_os_handled_fptr"}
+{"/rva":559896,"/size":0,"/vaddr":6443010840,"@id":"__real@3f2a01a01a01ee80"}
+{"/rva":582464,"/size":0,"/vaddr":6443033408,"@id":"__real@3fd8a8b0da56cb17"}
+{"/rva":526032,"/size":0,"/vaddr":6442976976,"@id":"__xi_a"}
+{"/rva":501376,"/size":144,"/vaddr":6442952320,"@id":"_ctrlfp"}
+{"/rva":115064,"/size":936,"/vaddr":6442566008,"@id":"_dospawn"}
+{"/procedure_size":23,"/rva":513404,"/size":23,"/vaddr":6442964348,"@id":"_lseek$fin$0"}
+{"/rva":392752,"/size":16,"/vaddr":6442843696,"@id":"strcoll"}

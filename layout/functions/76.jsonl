@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":95752,"/size":128,"@id":"?GetHandlerSearchState@__FrameHandler4@@SAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95880,"/size":164,"@id":"?ReadEntry@UWMap4@FH4@@AEAAXPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97008,"/size":48,"@id":"?_Doraise@bad_typeid@@MEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76008,"/size":120,"@id":"?getLastChar@DName@@QEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56348,"/size":36,"@id":"_SetImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418848,"/size":16,"@id":"_W_Gettnames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362624,"/size":72,"@id":"_ftbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196576,"/size":224,"@id":"_lsearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112368,"/size":16,"@id":"_wspawnvp"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94888,"/size":864,"@id":"?FrameUnwindToState@__FrameHandler4@@SAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320348,"/size":8,"@id":"GetTInputFnSL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189468,"/size":1050,"@id":"__crtLCMapStringA_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259312,"/size":276,"@id":"_beginthreadex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420728,"/size":72,"@id":"_get_dstbias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151856,"/size":32,"@id":"_ismbbalpha"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171168,"/size":288,"@id":"_mbsncmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276192,"/size":16,"@id":"_vcprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37232,"/size":336,"@id":"_wchdir"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21584,"/size":52,"@id":"_wcstoui64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":32,"@id":"mblen"}

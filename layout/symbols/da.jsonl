@@ -1,0 +1,12 @@
+{"/rva":93164,"/size":128,"/vaddr":6442544108,"@id":"??0HandlerMap4@FH4@@QEAA@PEBUTryBlockMapEntry4@1@_KH@Z"}
+{"/rva":60764,"/size":184,"/vaddr":6442511708,"@id":"??4DName@@QEAAAEAV0@W4DNameStatus@@@Z"}
+{"/rva":543208,"/size":0,"/vaddr":6442994152,"@id":"??_C@_0M@NAAJNNGH@File?5exists@"}
+{"/rva":636412,"/size":0,"/vaddr":6443087356,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":636892,"/size":0,"/vaddr":6443087836,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":231472,"/size":128,"/vaddr":6442682416,"@id":"__crtGetLocaleInfoA"}
+{"/rva":525248,"/size":0,"/vaddr":6442976192,"@id":"__imp_GetModuleFileNameA"}
+{"/procedure_size":25,"/rva":513433,"/size":25,"/vaddr":6442964377,"@id":"_fstat64i32$fin$0"}
+{"/rva":157808,"/size":48,"/vaddr":6442608752,"@id":"_mbctokata_l"}
+{"/rva":35360,"/size":64,"/vaddr":6442486304,"@id":"_mkdir"}
+{"/rva":463456,"/size":640,"/vaddr":6442914400,"@id":"asinf"}
+{"/rva":525384,"/size":0,"/vaddr":6442976328,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":33424,"/size":32,"@id":"_access"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184208,"/size":276,"@id":"_create_locale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193120,"/size":96,"@id":"_set_error_mode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318576,"/size":160,"@id":"vscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240892,"/size":81,"@id":"write_multi_char"}

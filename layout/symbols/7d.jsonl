@@ -1,0 +1,14 @@
+{"/rva":549464,"/size":0,"/vaddr":6443000408,"@id":"??_C@_02CJNFDJBF@PM@"}
+{"/rva":547072,"/size":0,"/vaddr":6442998016,"@id":"??_C@_0DF@JIJJFJDC@R6024?$AN?6?9?5not?5enough?5space?5for?5_@"}
+{"/rva":544960,"/size":0,"/vaddr":6442995904,"@id":"??_C@_0M@KFHFPFED@english?9aus@"}
+{"/rva":88192,"/size":0,"/vaddr":6442539136,"@id":"?_ValidateWrite@@YAHPEAXI@Z"}
+{"/rva":216048,"/size":32,"/vaddr":6442666992,"@id":"_NLG_Notify"}
+{"/rva":525312,"/size":0,"/vaddr":6442976256,"@id":"__imp_GetLocaleInfoA"}
+{"/rva":583436,"/size":0,"/vaddr":6443034380,"@id":"__real@3e9058e0"}
+{"/rva":124380,"/size":420,"/vaddr":6442575324,"@id":"_chsize_nolock"}
+{"/rva":651648,"/size":0,"/vaddr":6443102592,"@id":"_core_crt_dll_init_completed"}
+{"/rva":152272,"/size":32,"/vaddr":6442603216,"@id":"_ismbbkpunct_l"}
+{"/rva":257140,"/size":16,"/vaddr":6442708084,"@id":"_unlockexit"}
+{"/rva":35264,"/size":80,"/vaddr":6442486208,"@id":"_validdrive"}
+{"/procedure_size":25,"/rva":515263,"/size":25,"/vaddr":6442966207,"@id":"_wtmpnam_helper$fin$0"}
+{"/rva":525544,"/size":0,"/vaddr":6442976488,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}

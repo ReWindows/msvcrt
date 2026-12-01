@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":88544,"/size":80,"@id":"_CallSettingFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400096,"/size":368,"@id":"_wcsnicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433936,"/size":16,"@id":"_wctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436768,"/size":76,"@id":"clock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337168,"/size":312,"@id":"fputs"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44656,"/size":48,"@id":"??0bad_cast@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118560,"/size":80,"@id":"?_set_new_mode@@YAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271232,"/size":64,"@id":"_cprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312724,"/size":188,"@id":"_fseeki64_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13504,"/size":32,"@id":"_iswcntrl_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196240,"/size":192,"@id":"_lfind_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156848,"/size":320,"@id":"_mbccpy_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452496,"/size":64,"@id":"_set_controlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24704,"/size":32,"@id":"_wtoi64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":80,"@id":"isleadbyte"}
