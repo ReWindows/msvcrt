@@ -1,7 +1,5 @@
+{"@id":"?_Reset0@?$_Ptr_base@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@PEAV_Ref_count_base@2@@Z","symbol_ids":["?_Reset0@?$_Ptr_base@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@PEAV_Ref_count_base@2@@Z"]}
 {"@id":"__strncnt","symbol_ids":["__strncnt"]}
 {"@id":"_mbctohira","symbol_ids":["_mbctohira"]}
 {"@id":"_utime32","symbol_ids":["_utime32"]}
 {"@id":"fgetc","symbol_ids":["fgetc","getc"]}
-{"@id":"sub_000158F8","symbol_ids":["sub_000158F8"]}
-{"@id":"sub_00016BEC","symbol_ids":["sub_00016BEC"]}
-{"@id":"sub_0001D424","symbol_ids":["sub_0001D424"]}

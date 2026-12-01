@@ -1,7 +1,8 @@
+{"@id":"ReadString#5","symbol_ids":["ReadString"]}
+{"@id":"_getptd","symbol_ids":["_getptd"]}
 {"@id":"_mbsncmp","symbol_ids":["_mbsncmp"]}
 {"@id":"_snwprintf_l","symbol_ids":["_snwprintf_l"]}
 {"@id":"_strset_s","symbol_ids":["_strset_s"]}
+{"@id":"_swoutput_s","symbol_ids":["_swoutput_s"]}
 {"@id":"qsort","symbol_ids":["qsort"]}
 {"@id":"sinhf","symbol_ids":["sinhf"]}
-{"@id":"sub_00065348","symbol_ids":["sub_00065348"]}
-{"@id":"sub_0007CFD9","symbol_ids":["sub_0007CFD9"]}

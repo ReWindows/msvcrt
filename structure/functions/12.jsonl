@@ -1,4 +1,7 @@
+{"@id":"??HDName@@QEBA?AV0@D@Z","symbol_ids":["??HDName@@QEBA?AV0@D@Z"]}
+{"@id":"__crtInitCritSecAndSpinCountEx","symbol_ids":["__crtInitCritSecAndSpinCountEx"]}
 {"@id":"_mbsnbcpy","symbol_ids":["_mbsnbcpy"]}
 {"@id":"_vwprintf_l","symbol_ids":["_vwprintf_l"]}
-{"@id":"sub_00035DE0","symbol_ids":["sub_00035DE0"]}
 {"@id":"wcsncmp","symbol_ids":["wcsncmp"]}
+{"@id":"winit_namebuf","symbol_ids":["winit_namebuf"]}
+{"@id":"write_string","symbol_ids":["write_string"]}

@@ -1,5 +1,6 @@
+{"@id":"__memset_spec_plain","symbol_ids":["__memset_spec_plain"]}
 {"@id":"_chdir","symbol_ids":["_chdir"]}
 {"@id":"_ungetch","symbol_ids":["_ungetch"]}
 {"@id":"_vfprintf_p_l","symbol_ids":["_vfprintf_p_l"]}
-{"@id":"memset","symbol_ids":["memset"]}
-{"@id":"sub_0000DC40","symbol_ids":["sub_0000DC40"]}
+{"@id":"_wfindnext64i32","symbol_ids":["_wfindnext64i32"]}
+{"@id":"memset","symbol_ids":["memset","memset$thunk$772440563353939046"]}

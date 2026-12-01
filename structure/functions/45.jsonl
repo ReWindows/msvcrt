@@ -1,7 +1,6 @@
+{"@id":"__tzset","symbol_ids":["__tzset"]}
 {"@id":"_exit","symbol_ids":["_exit"]}
 {"@id":"_expand","symbol_ids":["_expand"]}
 {"@id":"_iswgraph_l","symbol_ids":["_iswgraph_l"]}
 {"@id":"_wtoi","symbol_ids":["_wtoi"]}
 {"@id":"modf","symbol_ids":["modf"]}
-{"@id":"sub_000075DC","symbol_ids":["sub_000075DC"]}
-{"@id":"sub_0007D680","symbol_ids":["sub_0007D680"]}

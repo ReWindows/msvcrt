@@ -1,5 +1,14 @@
+{"@id":"??_Ebad_cast@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_cast@@UEAAPEAXI@Z"]}
+{"@id":"?doPchar@DName@@AEAAXPEBDH@Z","symbol_ids":["?doPchar@DName@@AEAAXPEBDH@Z"]}
+{"@id":"?getDecoratedName@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getDecoratedName@UnDecorator@@CA?AVDName@@XZ"]}
+{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
+{"@id":"_get_lc_time","symbol_ids":["_get_lc_time"]}
 {"@id":"_mbsupr_s_l","symbol_ids":["_mbsupr_s_l"]}
+{"@id":"_set_statfp","symbol_ids":["_set_statfp"]}
 {"@id":"_swprintf_c_l","symbol_ids":["_swprintf_c_l"]}
+{"@id":"_tsopen_nolock#1","symbol_ids":["_tsopen_nolock"]}
+{"@id":"_ungetwch_nolock","symbol_ids":["_ungetwch_nolock"]}
 {"@id":"_vsnwprintf_l","symbol_ids":["_vsnwprintf_l"]}
 {"@id":"_wcsupr","symbol_ids":["_wcsupr"]}
+{"@id":"_wgetpath","symbol_ids":["_wgetpath"]}
 {"@id":"wscanf_s","symbol_ids":["wscanf_s"]}

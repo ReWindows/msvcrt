@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154368,"/size":190,"@id":"_ismbclower_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179792,"/size":5,"@id":"_msize_dbg"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93292,"/size":216,"@id":"sub_00016C6C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96456,"/size":237,"@id":"sub_000178C8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497072,"/size":10,"@id":"sub_000795B0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501920,"/size":50,"@id":"sub_0007A8A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":516112,"/size":5,"@id":"sub_0007E010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60344,"/size":176,"@id":"??0pcharNode@@QEAA@PEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63032,"/size":52,"@id":"??YDNameNode@@QEAAAEAV0@PEAV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54100,"/size":296,"@id":"?UnwindNestedFrames@__FrameHandler4@@SAXPEA_KPEAUEHExceptionRecord@@PEAU_CONTEXT@@0PEAXPEAUFuncInfo4@FH4@@HHPEAUHandlerType4@5@PEAU_xDISPATCHER_CONTEXT@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":121,"@id":"GetLcidFromLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414536,"/size":456,"@id":"_Strftime_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154368,"/size":208,"@id":"_ismbclower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179792,"/size":16,"@id":"_msize_dbg"}

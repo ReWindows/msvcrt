@@ -1,7 +1,11 @@
+{"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
+{"@id":"??0bad_alloc@std@@QEAA@XZ","symbol_ids":["??0bad_alloc@std@@QEAA@XZ"]}
+{"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_exception@std@@QEAA@AEBV01@@Z"]}
+{"@id":"_alloc_osfhnd$fin$0","symbol_ids":["_alloc_osfhnd$fin$0"]}
 {"@id":"_ftime32","symbol_ids":["_ftime32"]}
+{"@id":"_putch_nolock","symbol_ids":["_putch_nolock"]}
 {"@id":"_snscanf_s","symbol_ids":["_snscanf_s"]}
 {"@id":"_strset","symbol_ids":["_strset"]}
 {"@id":"_vfprintf_p","symbol_ids":["_vfprintf_p"]}
 {"@id":"_vsnprintf_l","symbol_ids":["_vsnprintf_l"]}
-{"@id":"sub_0003905C","symbol_ids":["sub_0003905C"]}
-{"@id":"sub_0005346C","symbol_ids":["sub_0005346C"]}
+{"@id":"_winput_l","symbol_ids":["_winput_l"]}

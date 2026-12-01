@@ -1,5 +1,8 @@
+{"@id":"?getScopedName@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getScopedName@UnDecorator@@CA?AVDName@@XZ"]}
 {"@id":"_atoldbl","symbol_ids":["_atoldbl"]}
 {"@id":"_execvpe","symbol_ids":["_execvpe"]}
 {"@id":"_get_osfhandle","symbol_ids":["_get_osfhandle"]}
 {"@id":"_ismbstrail","symbol_ids":["_ismbstrail"]}
+{"@id":"_putenv_helper","symbol_ids":["_putenv_helper"]}
 {"@id":"fgetws","symbol_ids":["fgetws"]}
+{"@id":"setlocale$fin$1","symbol_ids":["setlocale$fin$1"]}

@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":451648,"/size":25,"@id":"_chgsignf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139792,"/size":287,"@id":"_read"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104880,"/size":9,"@id":"_set_fileinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319520,"/size":216,"@id":"_swprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478080,"/size":211,"@id":"floorf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45520,"/size":125,"@id":"sub_0000B1D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225408,"/size":121,"@id":"sub_00037080"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451648,"/size":32,"@id":"_chgsignf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139792,"/size":296,"@id":"_read"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104880,"/size":16,"@id":"_set_fileinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319520,"/size":224,"@id":"_swprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26248,"/size":262,"@id":"_wcrtomb_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478080,"/size":224,"@id":"floorf"}

@@ -1,7 +1,13 @@
 {"@id":"__BuildCatchObject","symbol_ids":["__BuildCatchObject"]}
+{"@id":"__memset_spec_avx_ermsb_repmovsb","symbol_ids":["__memset_spec_avx_ermsb_repmovsb"]}
+{"@id":"__termcon","symbol_ids":["__termcon"]}
+{"@id":"_cftoe_l","symbol_ids":["_cftoe_l"]}
+{"@id":"_freebuf","symbol_ids":["_freebuf"]}
+{"@id":"_fwrite_nolock","symbol_ids":["_fwrite_nolock"]}
 {"@id":"_ismbbalpha_l","symbol_ids":["_ismbbalpha_l"]}
+{"@id":"_malloc_crt","symbol_ids":["_malloc_crt"]}
 {"@id":"_mbsset","symbol_ids":["_mbsset"]}
+{"@id":"_sopen_helper$fin$0","symbol_ids":["_sopen_helper$fin$0","_wsopen_helper$fin$0"]}
 {"@id":"_splitpath_s","symbol_ids":["_splitpath_s"]}
 {"@id":"_vfwprintf_s_l","symbol_ids":["_vfwprintf_s_l"]}
-{"@id":"sub_0000F428","symbol_ids":["sub_0000F428"]}
-{"@id":"sub_00023AF4","symbol_ids":["sub_00023AF4"]}
+{"@id":"x_ismbbtype_l","symbol_ids":["x_ismbbtype_l"]}

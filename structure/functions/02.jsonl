@@ -1,9 +1,11 @@
+{"@id":"??1?$_DebugMallocator@H@@QEAA@XZ","symbol_ids":["??1?$_DebugMallocator@H@@QEAA@XZ","_CrtDbgBreak","_CrtDoForAllClientObjects","_CrtMemCheckpoint","_CrtMemDumpAllObjectsSince","_CrtMemDumpStatistics","_CrtSetDbgBlockType","_fpclear","_fpmath","_initp_misc_except","_initp_misc_winxfltr"]}
+{"@id":"?status@DName@@QEBA?AW4DNameStatus@@XZ","symbol_ids":["?status@DName@@QEBA?AW4DNameStatus@@XZ"]}
+{"@id":"ReadStringDelimited","symbol_ids":["ReadStringDelimited"]}
 {"@id":"_Gettnames","symbol_ids":["_Gettnames"]}
+{"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
 {"@id":"_ftime","symbol_ids":["_ftime","_ftime64"]}
 {"@id":"_getsystime","symbol_ids":["_getsystime"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
 {"@id":"_isatty","symbol_ids":["_isatty"]}
 {"@id":"_mbscmp","symbol_ids":["_mbscmp"]}
 {"@id":"strtok_s","symbol_ids":["strtok_s"]}
-{"@id":"sub_000346D4","symbol_ids":["sub_000346D4"]}
-{"@id":"sub_0004E66C","symbol_ids":["sub_0004E66C"]}
-{"@id":"sub_00079C00","symbol_ids":["sub_00079C00"]}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":193936,"/size":1838,"@id":"_assert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119936,"/size":81,"@id":"_heapchk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135760,"/size":11,"@id":"_mktemp_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121072,"/size":61,"@id":"free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353584,"/size":2867,"@id":"sub_00056530"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357072,"/size":5069,"@id":"sub_000572D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67644,"/size":636,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193936,"/size":1856,"@id":"_assert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119936,"/size":96,"@id":"_heapchk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135760,"/size":20,"@id":"_mktemp_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121072,"/size":80,"@id":"free"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515387,"/size":24,"@id":"setvbuf$fin$0"}

@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":189040,"/size":214,"@id":"__crtCompareStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311424,"/size":37,"@id":"_fprintf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5600,"/size":98,"@id":"_isprint_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":311104,"/size":67,"@id":"fflush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310940,"/size":136,"@id":"sub_0004BE9C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":515324,"/size":27,"@id":"sub_0007DCFC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80276,"/size":936,"@id":"?getScope@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89840,"/size":1514,"@id":"FindHandler<__FrameHandler4>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189040,"/size":224,"@id":"__crtCompareStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311424,"/size":48,"@id":"_fprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5600,"/size":112,"@id":"_isprint_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233528,"/size":36,"@id":"_stdin_winput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191568,"/size":147,"@id":"ctrlevent_capture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311104,"/size":76,"@id":"fflush"}

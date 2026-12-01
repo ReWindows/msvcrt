@@ -1,6 +1,4 @@
-{"@id":"__ExceptionPtrCopyException","symbol_ids":["__ExceptionPtrCopyException"]}
 {"@id":"_atodbl_l","symbol_ids":["_atodbl_l"]}
+{"@id":"_ftelli64_nolock","symbol_ids":["_ftelli64_nolock"]}
 {"@id":"_snwscanf_s_l","symbol_ids":["_snwscanf_s_l"]}
-{"@id":"sub_00015EF0","symbol_ids":["sub_00015EF0"]}
-{"@id":"sub_00038DB8","symbol_ids":["sub_00038DB8"]}
-{"@id":"sub_000608D8","symbol_ids":["sub_000608D8"]}
+{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$8","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$8"]}

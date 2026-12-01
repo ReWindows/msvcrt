@@ -1,4 +1,4 @@
-{"@id":"sub_00039038","symbol_ids":["sub_00039038"]}
-{"@id":"sub_0003D064","symbol_ids":["sub_0003D064"]}
-{"@id":"sub_000493B0","symbol_ids":["sub_000493B0"]}
+{"@id":"_close_nolock","symbol_ids":["_close_nolock"]}
+{"@id":"_fpcvt","symbol_ids":["_fpcvt"]}
+{"@id":"_setmbcp_nolock","symbol_ids":["_setmbcp_nolock"]}
 {"@id":"vwprintf_s","symbol_ids":["vwprintf_s"]}

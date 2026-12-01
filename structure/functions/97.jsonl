@@ -1,5 +1,7 @@
+{"@id":"?getExternalDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z","symbol_ids":["?getExternalDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z"]}
+{"@id":"_initp_misc_rand_s","symbol_ids":["_initp_misc_rand_s"]}
 {"@id":"_iswprint_l","symbol_ids":["_iswprint_l"]}
 {"@id":"_mbschr","symbol_ids":["_mbschr"]}
+{"@id":"_mtterm","symbol_ids":["_mtterm"]}
 {"@id":"_scprintf_p_l","symbol_ids":["_scprintf_p_l"]}
-{"@id":"sub_00010534","symbol_ids":["sub_00010534"]}
-{"@id":"sub_0003EEF0","symbol_ids":["sub_0003EEF0"]}
+{"@id":"wcstoxq","symbol_ids":["wcstoxq"]}

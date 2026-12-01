@@ -4,13 +4,11 @@
 {"@id":"_ismbbprint_l","symbol_ids":["_ismbbprint_l"]}
 {"@id":"_mbccpy_l","symbol_ids":["_mbccpy_l"]}
 {"@id":"_mbsncoll_l","symbol_ids":["_mbsncoll_l"]}
+{"@id":"_powf_special","symbol_ids":["_powf_special"]}
 {"@id":"_putenv","symbol_ids":["_putenv"]}
 {"@id":"_sprintf_s_l","symbol_ids":["_sprintf_s_l"]}
+{"@id":"_stbuf","symbol_ids":["_stbuf"]}
 {"@id":"_wcsdup","symbol_ids":["_wcsdup"]}
 {"@id":"ispunct","symbol_ids":["ispunct"]}
 {"@id":"iswctype","symbol_ids":["iswctype"]}
-{"@id":"sub_0000D504","symbol_ids":["sub_0000D504"]}
-{"@id":"sub_0001DAFC","symbol_ids":["sub_0001DAFC"]}
-{"@id":"sub_0006987C","symbol_ids":["sub_0006987C"]}
-{"@id":"sub_0007D353","symbol_ids":["sub_0007D353"]}
 {"@id":"wcstombs_s","symbol_ids":["wcstombs_s"]}

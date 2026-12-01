@@ -1,5 +1,11 @@
-{"/procedure_size":238,"/rva":9952,"/size":238,"/vaddr":6442460896,"@id":"_fcvt_s"}
-{"/procedure_size":102,"/rva":56184,"/size":102,"/vaddr":6442507128,"@id":"sub_0000DB78"}
-{"/procedure_size":114,"/rva":187264,"/size":114,"/vaddr":6442638208,"@id":"sub_0002DB80"}
-{"/procedure_size":140,"/rva":287864,"/size":140,"/vaddr":6442738808,"@id":"sub_00046478"}
-{"/procedure_size":24,"/rva":514766,"/size":24,"/vaddr":6442965710,"@id":"sub_0007DACE"}
+{"/rva":546044,"/size":0,"/vaddr":6442996988,"@id":"??_C@_06FKAPCJLB@slovak@"}
+{"/rva":543288,"/size":0,"/vaddr":6442994232,"@id":"??_C@_0BB@HMGGCEBG@Invalid?5argument@"}
+{"/rva":545152,"/size":0,"/vaddr":6442996096,"@id":"??_C@_0L@PLDJKEIL@english?9us@"}
+{"/rva":636532,"/size":0,"/vaddr":6443087476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l1-1-0"}
+{"/rva":525392,"/size":0,"/vaddr":6442976336,"@id":"__imp_VirtualAlloc"}
+{"/rva":646592,"/size":0,"/vaddr":6443097536,"@id":"__lc_time_curr"}
+{"/rva":562028,"/size":0,"/vaddr":6443012972,"@id":"__real@3d2aaaab"}
+{"/procedure_size":3856,"/rva":305256,"/size":3856,"/vaddr":6442756200,"@id":"_cprinput_s_l#1"}
+{"/rva":9952,"/size":256,"/vaddr":6442460896,"@id":"_fcvt_s"}
+{"/rva":656628,"/size":0,"/vaddr":6443107572,"@id":"_nhandle"}
+{"/procedure_size":25,"/rva":514083,"/size":25,"/vaddr":6442965027,"@id":"_setmbcp$fin$0"}

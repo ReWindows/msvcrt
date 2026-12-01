@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46864,"/size":56,"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396048,"/size":109,"@id":"_strupr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19008,"/size":331,"@id":"_tolower_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87328,"/size":4,"@id":"sub_00015520"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87392,"/size":4,"@id":"sub_00015560"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259712,"/size":125,"@id":"sub_0003F680"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345236,"/size":24,"@id":"sub_00054494"}
-{"/cfg_edges":[],"/instructions":[],"/rva":512974,"/size":19,"@id":"sub_0007D3CE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46864,"/size":64,"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396048,"/size":128,"@id":"_strupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19008,"/size":352,"@id":"_tolower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512523,"/size":61,"@id":"`__FrameHandler4::FrameUnwindToState'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149456,"/size":118,"@id":"setSBCS"}

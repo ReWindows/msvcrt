@@ -1,12 +1,8 @@
-{"@id":"__ExceptionPtrCompare","symbol_ids":["__ExceptionPtrCompare"]}
+{"@id":"??$_Resetp@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z","symbol_ids":["??$_Resetp@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z"]}
 {"@id":"_cscanf_s","symbol_ids":["_cscanf_s"]}
 {"@id":"_findfirsti64","symbol_ids":["_findfirsti64"]}
+{"@id":"_stdin_input_s","symbol_ids":["_stdin_input_s"]}
+{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$7","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$7"]}
 {"@id":"iswdigit","symbol_ids":["iswdigit"]}
 {"@id":"log10","symbol_ids":["log10"]}
-{"@id":"sub_0000B2F0","symbol_ids":["sub_0000B2F0"]}
-{"@id":"sub_00011984","symbol_ids":["sub_00011984"]}
-{"@id":"sub_00015540","symbol_ids":["sub_00015540"]}
-{"@id":"sub_0004A868","symbol_ids":["sub_0004A868"]}
-{"@id":"sub_00050868","symbol_ids":["sub_00050868"]}
-{"@id":"sub_0007D27E","symbol_ids":["sub_0007D27E"]}
 {"@id":"wcsspn","symbol_ids":["wcsspn"]}

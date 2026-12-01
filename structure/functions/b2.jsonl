@@ -1,8 +1,5 @@
 {"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z","symbol_ids":["?set_terminate@@YAP6AXXZP6AXXZ@Z"]}
 {"@id":"_strupr","symbol_ids":["_strupr"]}
 {"@id":"_tolower_l","symbol_ids":["_tolower_l"]}
-{"@id":"sub_00015520","symbol_ids":["sub_00015520"]}
-{"@id":"sub_00015560","symbol_ids":["sub_00015560"]}
-{"@id":"sub_0003F680","symbol_ids":["sub_0003F680"]}
-{"@id":"sub_00054494","symbol_ids":["sub_00054494"]}
-{"@id":"sub_0007D3CE","symbol_ids":["sub_0007D3CE"]}
+{"@id":"`__FrameHandler4::FrameUnwindToState'::`1'::fin$1","symbol_ids":["`__FrameHandler4::FrameUnwindToState'::`1'::fin$1"]}
+{"@id":"setSBCS","symbol_ids":["setSBCS"]}

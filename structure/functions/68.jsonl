@@ -1,9 +1,8 @@
-{"@id":"_CrtDbgReport","symbol_ids":["_CrtDbgReport","_CrtDbgReportV","_CrtDbgReportW","_CrtDbgReportWV","_CrtDumpMemoryLeaks","_CrtIsMemoryBlock","_CrtMemDifference","_CrtReportBlockType","_CrtSetAllocHook","_CrtSetBreakAlloc","_CrtSetDbgFlag","_CrtSetDumpClient","_CrtSetReportFile","_CrtSetReportHook","_CrtSetReportHook2","_CrtSetReportMode","_crtAssertBusy","_crtBreakAlloc","_crtDbgFlag","_get_sbh_threshold"]}
+{"@id":"??0pDNameNode@@QEAA@PEAVDName@@@Z","symbol_ids":["??0pDNameNode@@QEAA@PEAVDName@@@Z"]}
+{"@id":"__get_sigabrt","symbol_ids":["__get_sigabrt"]}
 {"@id":"_calloc_dbg","symbol_ids":["_calloc_dbg"]}
+{"@id":"_cftof2_l","symbol_ids":["_cftof2_l"]}
 {"@id":"_cgetws","symbol_ids":["_cgetws"]}
+{"@id":"_lock_file2","symbol_ids":["_lock_file2"]}
 {"@id":"_wcsicmp","symbol_ids":["_wcsicmp"]}
 {"@id":"ftell","symbol_ids":["ftell"]}
-{"@id":"sub_00015A60","symbol_ids":["sub_00015A60"]}
-{"@id":"sub_0003CF84","symbol_ids":["sub_0003CF84"]}
-{"@id":"sub_0005706C","symbol_ids":["sub_0005706C"]}
-{"@id":"sub_0007D304","symbol_ids":["sub_0007D304"]}

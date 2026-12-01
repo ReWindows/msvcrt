@@ -1,8 +1,10 @@
+{"@id":"LcidFromHexString","symbol_ids":["LcidFromHexString"]}
 {"@id":"_Strftime","symbol_ids":["_Strftime"]}
 {"@id":"__getmainargs","symbol_ids":["__getmainargs"]}
 {"@id":"_fpclass","symbol_ids":["_fpclass"]}
+{"@id":"_getenv_helper_nolock","symbol_ids":["_getenv_helper_nolock"]}
 {"@id":"_getws","symbol_ids":["_getws"]}
 {"@id":"_snprintf_c_l","symbol_ids":["_snprintf_c_l"]}
 {"@id":"ctime","symbol_ids":["ctime"]}
-{"@id":"sub_0000CB94","symbol_ids":["sub_0000CB94"]}
+{"@id":"fread_s$fin$0","symbol_ids":["fread_s$fin$0"]}
 {"@id":"wcsncpy","symbol_ids":["wcsncpy"]}

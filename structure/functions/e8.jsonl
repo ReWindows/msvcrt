@@ -5,7 +5,5 @@
 {"@id":"_iswspace_l","symbol_ids":["_iswspace_l"]}
 {"@id":"_localtime64_s","symbol_ids":["_localtime64_s"]}
 {"@id":"_mbscoll_l","symbol_ids":["_mbscoll_l"]}
+{"@id":"_wsplitpath_helper","symbol_ids":["_wsplitpath_helper"]}
 {"@id":"sqrtf","symbol_ids":["sqrtf"]}
-{"@id":"sub_00010FF4","symbol_ids":["sub_00010FF4"]}
-{"@id":"sub_0001F7C0","symbol_ids":["sub_0001F7C0"]}
-{"@id":"sub_00024A7C","symbol_ids":["sub_00024A7C"]}

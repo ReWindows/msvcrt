@@ -1,5 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151792,"/size":21,"@id":"_ismbbalnum"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112384,"/size":672,"@id":"_wspawnvpe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468752,"/size":217,"@id":"ceilf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87992,"/size":5,"@id":"sub_000157B8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400924,"/size":609,"@id":"sub_00061E1C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88408,"/size":16,"@id":"?__StateFromControlPc@@YAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224976,"/size":229,"@id":"CountryEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57480,"/size":205,"@id":"FindSITargetTypeInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367364,"/size":556,"@id":"ReadString#7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514083,"/size":25,"@id":"__updatetmbcinfo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499920,"/size":128,"@id":"_handle_qnan2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151792,"/size":32,"@id":"_ismbbalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112384,"/size":688,"@id":"_wspawnvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468752,"/size":224,"@id":"ceilf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10880,"/size":118,"@id":"x64toa"}

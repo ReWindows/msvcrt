@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":515,"@id":"__BuildCatchObjectHelper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175984,"/size":8,"@id":"_mbspbrk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399392,"/size":193,"@id":"_wcsnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339516,"/size":165,"@id":"sub_00052E3C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":343808,"/size":255,"@id":"sub_00053F00"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511622,"/size":168,"@id":"sub_0007CE86"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68488,"/size":1132,"@id":"?getBasicDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50464,"/size":528,"@id":"__BuildCatchObjectHelper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175984,"/size":16,"@id":"_mbspbrk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399392,"/size":208,"@id":"_wcsnicmp"}

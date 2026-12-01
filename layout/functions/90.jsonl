@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":276112,"/size":47,"@id":"_cprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103136,"/size":88,"@id":"_execv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120032,"/size":5,"@id":"_heapset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152464,"/size":23,"@id":"_ismbbpunct_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424368,"/size":177,"@id":"_setsystime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394512,"/size":233,"@id":"_strnicmp_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88004,"/size":102,"@id":"sub_000157C4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339920,"/size":473,"@id":"sub_00052FD0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513404,"/size":23,"@id":"sub_0007D57C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409280,"/size":211,"@id":"wcstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263112,"/size":252,"@id":"__wsetargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513128,"/size":27,"@id":"_cgetws_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276112,"/size":64,"@id":"_cprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103136,"/size":96,"@id":"_execv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120032,"/size":16,"@id":"_heapset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152464,"/size":32,"@id":"_ismbbpunct_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513664,"/size":111,"@id":"_open$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424368,"/size":184,"@id":"_setsystime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394512,"/size":240,"@id":"_strnicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":32,"@id":"`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409280,"/size":232,"@id":"wcstok_s"}

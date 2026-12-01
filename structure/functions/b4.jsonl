@@ -1,4 +1,7 @@
+{"@id":"??_G__ExceptionPtr@@QEAAPEAXI@Z","symbol_ids":["??_G__ExceptionPtr@@QEAAPEAXI@Z"]}
+{"@id":"_capture_argv","symbol_ids":["_capture_argv","_wcapture_argv"]}
 {"@id":"_mbsrchr_l","symbol_ids":["_mbsrchr_l"]}
 {"@id":"_strcmpi","symbol_ids":["_strcmpi","_stricmp"]}
 {"@id":"_telli64","symbol_ids":["_telli64"]}
-{"@id":"sub_0007D7AE","symbol_ids":["sub_0007D7AE"]}
+{"@id":"_wsetenvp","symbol_ids":["_wsetenvp"]}
+{"@id":"fputc$fin$0","symbol_ids":["fputc$fin$0","fputs$fin$0","fputwc$fin$0","putc$fin$0","ungetc$fin$0","ungetwc$fin$0","vfwscanf$fin$0"]}

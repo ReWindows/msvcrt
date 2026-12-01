@@ -1,5 +1,6 @@
+{"@id":"??0DName@@QEAA@_J@Z","symbol_ids":["??0DName@@QEAA@_J@Z"]}
+{"@id":"__get_flsindex","symbol_ids":["__get_flsindex"]}
+{"@id":"_ld12told","symbol_ids":["_ld12told"]}
+{"@id":"_raise_exc","symbol_ids":["_raise_exc"]}
 {"@id":"_wfindfirsti64","symbol_ids":["_wfindfirsti64"]}
-{"@id":"sub_00035084","symbol_ids":["sub_00035084"]}
-{"@id":"sub_00040D14","symbol_ids":["sub_00040D14"]}
-{"@id":"sub_000491F8","symbol_ids":["sub_000491F8"]}
-{"@id":"sub_0007D025","symbol_ids":["sub_0007D025"]}
+{"@id":"ctrlevent_capture$fin$0","symbol_ids":["ctrlevent_capture$fin$0","signal$fin$0"]}

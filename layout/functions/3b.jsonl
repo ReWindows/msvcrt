@@ -1,8 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16256,"/size":329,"@id":"_mbtowc_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325360,"/size":21,"@id":"_vscprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460160,"/size":524,"@id":"_yn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27792,"/size":416,"@id":"sub_00006C90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85716,"/size":669,"@id":"sub_00014ED4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126620,"/size":439,"@id":"sub_0001EE9C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497088,"/size":20,"@id":"sub_000795C0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409088,"/size":182,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91360,"/size":780,"@id":"FindHandlerForForeignException<__FrameHandler4>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16256,"/size":336,"@id":"_mbtowc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325360,"/size":28,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460160,"/size":544,"@id":"_yn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409088,"/size":192,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263364,"/size":630,"@id":"wparse_cmdline#1"}
