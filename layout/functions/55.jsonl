@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83184,"/size":48,"@id":"?__ExceptionPtrSwap@@YAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78376,"/size":1216,"@id":"?getTypeEncoding@UnDecorator@@CAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241772,"/size":70,"@id":"_callthreadstartex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283328,"/size":48,"@id":"_cwscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14848,"/size":352,"@id":"_mbstowcs_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377568,"/size":160,"@id":"memcpy_s"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50012,"/size":12,"@id":"?_CallMemberFunction0@@YAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163552,"/size":80,"@id":"___lc_collate_cp_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475558,"/size":25,"@id":"__unDName$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292976,"/size":16,"@id":"_get_output_format"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120784,"/size":56,"@id":"_sopen_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372864,"/size":160,"@id":"_wcsicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408720,"/size":368,"@id":"_wstrdate_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196336,"/size":48,"@id":"rand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297632,"/size":160,"@id":"sprintf"}

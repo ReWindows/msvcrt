@@ -1,0 +1,14 @@
+{"/rva":55088,"/size":132,"/vaddr":4564506416,"@id":"??4DName@@QEAAAEAV0@AEBV0@@Z"}
+{"/rva":491296,"/size":0,"/vaddr":4564942624,"@id":"??_C@_07ICFHOGAF@__int16?$AA@"}
+{"/rva":498240,"/size":0,"/vaddr":4564949568,"@id":"??_C@_0BA@CJBACOOL@Not?5a?5directory?$AA@"}
+{"/rva":498784,"/size":0,"/vaddr":4564950112,"@id":"??_C@_17LGKOMLJ@?$AA?4?$AA?4?$AA?4?$AA?$AA@"}
+{"/rva":68604,"/size":404,"/vaddr":4564519932,"@id":"?getExtendedDataIndirectType@UnDecorator@@CA?AVDName@@AEADAEA_NH@Z"}
+{"/rva":75600,"/size":80,"/vaddr":4564526928,"@id":"?getString@DNameStatusNode@@UEBAPEADPEADH@Z"}
+{"/rva":587112,"/size":0,"/vaddr":4565038440,"@id":"_CrtLock_Stdout"}
+{"/procedure_size":272,"/rva":474886,"/size":272,"/vaddr":4564926214,"@id":"__CxxCallCatchBlock$filt$0"}
+{"/rva":609088,"/size":0,"/vaddr":4565060416,"@id":"_bufin"}
+{"/procedure_size":40,"/rva":477814,"/size":40,"/vaddr":4564929142,"@id":"_rmtmp$fin$0"}
+{"/rva":18096,"/size":48,"/vaddr":4564469424,"@id":"_strtol_l"}
+{"/rva":374016,"/size":16,"/vaddr":4564825344,"@id":"_wcslwr_s"}
+{"/rva":25920,"/size":432,"/vaddr":4564477248,"@id":"_wcsrtombs_helper"}
+{"/rva":292496,"/size":48,"/vaddr":4564743824,"@id":"fwprintf_s"}

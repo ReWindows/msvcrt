@@ -1,0 +1,11 @@
+{"/rva":238140,"/size":52,"/vaddr":4564689468,"@id":"__crtdll_callstaticterminators"}
+{"/rva":480312,"/size":0,"/vaddr":4564931640,"@id":"__imp_GetStartupInfoW"}
+{"/rva":526272,"/size":0,"/vaddr":4564977600,"@id":"__real@3ff1dfcb8caa40b8"}
+{"/rva":518592,"/size":0,"/vaddr":4564969920,"@id":"__real@c0874910d52d3051"}
+{"/procedure_size":23,"/rva":476312,"/size":23,"/vaddr":4564927640,"@id":"_chsize_s$fin$0"}
+{"/procedure_size":25,"/rva":477523,"/size":25,"/vaddr":4564928851,"@id":"_freefls$fin$0"}
+{"/rva":368160,"/size":204,"/vaddr":4564819488,"@id":"_stricoll_l"}
+{"/rva":370368,"/size":144,"/vaddr":4564821696,"@id":"_strnset_s"}
+{"/rva":371360,"/size":48,"/vaddr":4564822688,"@id":"_strupr_l"}
+{"/procedure_size":135,"/rva":212836,"/size":135,"/vaddr":4564664164,"@id":"copy_environ"}
+{"/rva":13888,"/size":16,"/vaddr":4564465216,"@id":"is_wctype"}

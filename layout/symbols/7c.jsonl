@@ -1,0 +1,5 @@
+{"/rva":84592,"/size":68,"/vaddr":4564535920,"@id":"?_BadAllocException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/rva":514728,"/size":0,"/vaddr":4564966056,"@id":"__real@3ba3198a2e037073"}
+{"/rva":197200,"/size":36,"/vaddr":4564648528,"@id":"__security_check_cookie"}
+{"/rva":396496,"/size":432,"/vaddr":4564847824,"@id":"_ftime64_s"}
+{"/rva":479928,"/size":0,"/vaddr":4564931256,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":48,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207888,"/size":172,"@id":"GetLcidFromLangCountry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464948,"/size":36,"@id":"_clrfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28416,"/size":224,"@id":"_getdiskfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370708,"/size":526,"@id":"_strupr_s_l_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477337,"/size":27,"@id":"_wperror$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318544,"/size":168,"@id":"fwrite"}

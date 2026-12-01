@@ -1,0 +1,11 @@
+{"/rva":506256,"/size":0,"/vaddr":4564957584,"@id":"??_C@_0BE@CKGJFCPC@dddd?0?5MMMM?5dd?0?5yyyy?$AA@"}
+{"/rva":512560,"/size":0,"/vaddr":4564963888,"@id":"__real@3e45798ee2308c3a"}
+{"/rva":527400,"/size":0,"/vaddr":4564978728,"@id":"_d_max"}
+{"/rva":239020,"/size":84,"/vaddr":4564690348,"@id":"_init_pointers"}
+{"/rva":344320,"/size":3724,"/vaddr":4564795648,"@id":"_input_s_l"}
+{"/procedure_size":224,"/rva":118664,"/size":224,"/vaddr":4564569992,"@id":"_locking_nolock"}
+{"/rva":144544,"/size":176,"/vaddr":4564595872,"@id":"_mbsdec_l"}
+{"/rva":145280,"/size":224,"/vaddr":4564596608,"@id":"_mbsicoll_l"}
+{"/rva":304800,"/size":32,"/vaddr":4564756128,"@id":"_vsnwprintf"}
+{"/rva":216592,"/size":3744,"/vaddr":4564667920,"@id":"_winput_s"}
+{"/procedure_size":26,"/rva":477686,"/size":26,"/vaddr":4564929014,"@id":"fwprintf$fin$0"}

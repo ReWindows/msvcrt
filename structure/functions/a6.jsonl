@@ -1,0 +1,5 @@
+{"@id":"_free_locale","symbol_ids":["_free_locale"]}
+{"@id":"_malloc_dbg","symbol_ids":["_malloc_dbg"]}
+{"@id":"pow","symbol_ids":["pow"]}
+{"@id":"strerror","symbol_ids":["strerror"]}
+{"@id":"wctob","symbol_ids":["wctob"]}

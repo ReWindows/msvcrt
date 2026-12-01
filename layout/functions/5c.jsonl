@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":389072,"/size":1639,"@id":"_W_expandtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53056,"/size":400,"@id":"__RTDynamicCast"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317100,"/size":180,"@id":"_fseek_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135536,"/size":112,"@id":"_ismbbkana_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113824,"/size":432,"@id":"_kbhit_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309920,"/size":64,"@id":"_wscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7232,"/size":144,"@id":"isspace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377296,"/size":48,"@id":"memchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371920,"/size":16,"@id":"strxfrm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458736,"/size":884,"@id":"tanf"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49312,"/size":48,"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371248,"/size":112,"@id":"_strupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18512,"/size":352,"@id":"_tolower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132968,"/size":140,"@id":"setSBCS"}

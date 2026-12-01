@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42768,"/size":128,"@id":"??0exception@@QEAA@AEBQEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43648,"/size":112,"@id":"??_Eexception@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339904,"/size":3420,"@id":"_input_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10528,"/size":48,"@id":"_itoa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249648,"/size":108,"@id":"_lock_file"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242500,"/size":124,"@id":"_mtinitlocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247156,"/size":85,"@id":"add"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":64,"@id":"remove"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456400,"/size":272,"@id":"sqrt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457632,"/size":461,"@id":"tan_piby4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382496,"/size":240,"@id":"wcsncpy_s"}

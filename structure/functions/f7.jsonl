@@ -1,0 +1,10 @@
+{"@id":"?clone@DNameNode@@QEAAPEAV1@XZ","symbol_ids":["?clone@DNameNode@@QEAAPEAV1@XZ"]}
+{"@id":"?destroy@?$_DebugMallocator@V?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@@@QEBAXQEAV?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@@Z","symbol_ids":["?destroy@?$_DebugMallocator@V?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@@@QEBAXQEAV?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@@Z"]}
+{"@id":"_cgetws_s","symbol_ids":["_cgetws_s"]}
+{"@id":"_cprintf_p_l","symbol_ids":["_cprintf_p_l"]}
+{"@id":"_ismbstrail_l","symbol_ids":["_ismbstrail_l"]}
+{"@id":"_rotl64","symbol_ids":["_rotl64"]}
+{"@id":"_strerror_s","symbol_ids":["_strerror_s"]}
+{"@id":"_wfullpath_dbg","symbol_ids":["_wfullpath_dbg"]}
+{"@id":"splitexp#1","symbol_ids":["splitexp"]}
+{"@id":"vfscanf","symbol_ids":["vfscanf"]}

@@ -1,0 +1,12 @@
+{"@id":"?getMemory@HeapManager@@QEAAPEAX_KH@Z","symbol_ids":["?getMemory@HeapManager@@QEAAPEAX_KH@Z"]}
+{"@id":"_findnext64i32","symbol_ids":["_findnext64i32"]}
+{"@id":"_mbscpy_s","symbol_ids":["_mbscpy_s"]}
+{"@id":"_mbsinc_l","symbol_ids":["_mbsinc_l"]}
+{"@id":"_mbsnbcnt","symbol_ids":["_mbsnbcnt"]}
+{"@id":"_mbsnicmp","symbol_ids":["_mbsnicmp"]}
+{"@id":"_pclose","symbol_ids":["_pclose"]}
+{"@id":"_strtoi64","symbol_ids":["_strtoi64"]}
+{"@id":"_strtoui64_l","symbol_ids":["_strtoui64_l"]}
+{"@id":"_wopen$fin$0","symbol_ids":["_wopen$fin$0"]}
+{"@id":"_wtmpnam_s","symbol_ids":["_wtmpnam_s"]}
+{"@id":"puts","symbol_ids":["puts"]}

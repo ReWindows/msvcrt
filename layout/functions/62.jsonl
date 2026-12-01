@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83168,"/size":16,"@id":"?__ExceptionPtrToBool@@YA_NPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467600,"/size":32,"@id":"DecodePointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240772,"/size":136,"@id":"_mtinit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106256,"/size":140,"@id":"_recalloc_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403424,"/size":336,"@id":"_strdate_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300112,"/size":256,"@id":"_swprintf_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437360,"/size":592,"@id":"atanf"}

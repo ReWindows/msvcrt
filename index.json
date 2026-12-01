@@ -1,0 +1,12 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498820-32501CCF4A34462A8A9A6F1AD7494E7E-1",
+      "sha256": "628ae302e49726fc73f929a128fa929059e72407ad56b11bab133b0cc59949a2"
+    }
+  ],
+  "format": 2,
+  "module": "msvcrt"
+}

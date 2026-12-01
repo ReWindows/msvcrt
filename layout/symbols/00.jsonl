@@ -1,0 +1,9 @@
+{"/rva":497800,"/size":0,"/vaddr":4564949128,"@id":"??_C@_0BI@BJFCGOHL@Operation?5not?5permitted?$AA@"}
+{"/procedure_size":24,"/rva":475301,"/size":24,"/vaddr":4564926629,"@id":"__DestructExceptionObject$filt$0"}
+{"/procedure_size":623,"/rva":440780,"/size":623,"/vaddr":4564892108,"@id":"__remainder_piby2f_inline"}
+{"/rva":113424,"/size":48,"/vaddr":4564564752,"@id":"_getche"}
+{"/rva":141008,"/size":64,"/vaddr":4564592336,"@id":"_mbclen"}
+{"/rva":465156,"/size":24,"/vaddr":4564916484,"@id":"_statfp"}
+{"/procedure_size":25,"/rva":476874,"/size":25,"/vaddr":4564928202,"@id":"_ungetwch$fin$0"}
+{"/rva":129008,"/size":208,"/vaddr":4564580336,"@id":"_wopen"}
+{"/rva":433568,"/size":624,"/vaddr":4564884896,"@id":"atan"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42720,"/size":48,"@id":"??0bad_typeid@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86144,"/size":52,"@id":"?_Get_deleter@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEBAPEAXAEBVtype_info@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477042,"/size":25,"@id":"__updatetlocinfo$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383492,"/size":1457,"@id":"_expandtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289888,"/size":16,"@id":"_flushall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161680,"/size":16,"@id":"_mbstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402608,"/size":16,"@id":"_mktime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120496,"/size":72,"@id":"_sopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8432,"/size":48,"@id":"atoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174960,"/size":656,"@id":"signal"}

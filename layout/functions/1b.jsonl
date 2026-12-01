@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":416844,"/size":236,"@id":"_cftof_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":272,"@id":"_core_crt_dll_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112720,"/size":320,"@id":"_filelengthi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365648,"/size":348,"@id":"_filwbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290320,"/size":48,"@id":"_fprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366512,"/size":160,"@id":"_mbscat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162336,"/size":16,"@id":"_mbsupr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162912,"/size":16,"@id":"_realloc_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290416,"/size":336,"@id":"fprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18864,"/size":48,"@id":"tolower"}

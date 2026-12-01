@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":467536,"/size":16,"@id":"GetTimeFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216240,"/size":194,"@id":"__check_float_string"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243432,"/size":240,"@id":"__setargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81776,"/size":280,"@id":"__unDNameEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293624,"/size":376,"@id":"_getws_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161024,"/size":256,"@id":"_mbsspnp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180784,"/size":144,"@id":"_putenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298768,"/size":64,"@id":"_snscanf"}
