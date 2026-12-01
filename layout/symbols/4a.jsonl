@@ -1,6 +1,5 @@
-{"/rva":82080,"/size":108,"/vaddr":4564533408,"@id":"__ExceptionPtrCopyException"}
-{"/rva":574852,"/size":0,"/vaddr":4565026180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
-{"/rva":526560,"/size":0,"/vaddr":4564977888,"@id":"__real@3f92e29003c692d9"}
+{"/rva":81808,"/size":108,"/vaddr":4564533136,"@id":"__ExceptionPtrCopyException"}
+{"/rva":526552,"/size":0,"/vaddr":4564977880,"@id":"__real@3f92e29003c692d9"}
 {"/rva":7680,"/size":208,"/vaddr":4564459008,"@id":"_atodbl_l"}
-{"/rva":347084,"/size":508,"/vaddr":4564798412,"@id":"_ftelli64_nolock"}
-{"/rva":298720,"/size":52,"/vaddr":4564750048,"@id":"_snwscanf_s_l"}
+{"/rva":345932,"/size":488,"/vaddr":4564797260,"@id":"_ftelli64_nolock"}
+{"/rva":297952,"/size":52,"/vaddr":4564749280,"@id":"_snwscanf_s_l"}

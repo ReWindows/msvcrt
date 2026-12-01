@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":32544,"/size":336,"@id":"_chdir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113744,"/size":48,"@id":"_ungetch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300752,"/size":48,"@id":"_vfprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113312,"/size":48,"@id":"_ungetch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299984,"/size":48,"@id":"_vfprintf_p_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30332,"/size":324,"@id":"_wfindnext64i32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473152,"/size":256,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471552,"/size":256,"@id":"memset"}

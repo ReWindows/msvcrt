@@ -1,9 +1,10 @@
 {"/rva":492184,"/size":0,"/vaddr":4564943512,"@id":"??_C@_01JKBOJNNK@?$FO?$AA@"}
 {"/rva":502936,"/size":0,"/vaddr":4564954264,"@id":"??_C@_05JMPCFJFJ@swiss?$AA@"}
-{"/rva":483848,"/size":0,"/vaddr":4564935176,"@id":"__imp_VirtualAlloc"}
-{"/rva":585856,"/size":0,"/vaddr":4565037184,"@id":"__lc_time_curr"}
+{"/rva":574624,"/size":0,"/vaddr":4565025952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l1-1-0"}
+{"/rva":483856,"/size":0,"/vaddr":4564935184,"@id":"__imp_VirtualAlloc"}
+{"/rva":585872,"/size":0,"/vaddr":4565037200,"@id":"__lc_time_curr"}
 {"/rva":519168,"/size":0,"/vaddr":4564970496,"@id":"__real@3d2aaaab"}
-{"/procedure_size":3329,"/rva":264212,"/size":3329,"/vaddr":4564715540,"@id":"_cprinput_s_l#1"}
+{"/procedure_size":3734,"/rva":282892,"/size":3734,"/vaddr":4564734220,"@id":"_cprinput_s_l#1"}
 {"/rva":9744,"/size":240,"/vaddr":4564461072,"@id":"_fcvt_s"}
-{"/rva":608484,"/size":0,"/vaddr":4565059812,"@id":"_nhandle"}
-{"/procedure_size":25,"/rva":475488,"/size":25,"/vaddr":4564926816,"@id":"_setmbcp$fin$0"}
+{"/rva":608516,"/size":0,"/vaddr":4565059844,"@id":"_nhandle"}
+{"/procedure_size":25,"/rva":473911,"/size":25,"/vaddr":4564925239,"@id":"_setmbcp$fin$0"}

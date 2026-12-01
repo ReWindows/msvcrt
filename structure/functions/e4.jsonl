@@ -4,5 +4,4 @@
 {"@id":"_fcvt","symbol_ids":["_fcvt"]}
 {"@id":"_scalb","symbol_ids":["_scalb"]}
 {"@id":"raise","symbol_ids":["raise"]}
-{"@id":"shortsort","symbol_ids":["shortsort"]}
 {"@id":"x64toa_s","symbol_ids":["x64toa_s"]}
