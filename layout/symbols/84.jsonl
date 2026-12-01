@@ -1,5 +1,5 @@
-{"/rva":82960,"/size":0,"/vaddr":4564534288,"@id":"??1?$shared_ptr@V__ExceptionPtr@@@std@@QEAA@XZ"}
-{"/rva":479888,"/size":0,"/vaddr":4564931216,"@id":"__imp_HeapSetInformation"}
-{"/rva":89040,"/size":16,"/vaddr":4564540368,"@id":"_execvp"}
-{"/rva":157232,"/size":48,"/vaddr":4564608560,"@id":"_mbsninc"}
-{"/rva":480360,"/size":0,"/vaddr":4564931688,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":84420,"/size":84,"/vaddr":4564535748,"@id":"??1?$shared_ptr@V__ExceptionPtr@@@std@@QEAA@XZ"}
+{"/rva":487696,"/size":0,"/vaddr":4564939024,"@id":"__imp_HeapSetInformation"}
+{"/rva":89552,"/size":16,"/vaddr":4564540880,"@id":"_execvp"}
+{"/rva":157856,"/size":48,"/vaddr":4564609184,"@id":"_mbsninc"}
+{"/rva":488168,"/size":0,"/vaddr":4564939496,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

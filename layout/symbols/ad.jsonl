@@ -1,17 +1,17 @@
-{"/rva":491680,"/size":0,"/vaddr":4564943008,"@id":"??_C@_04OKOHEJBO@?5?$DP?$DP?5?$AA@"}
-{"/rva":489552,"/size":0,"/vaddr":4564940880,"@id":"??_C@_0BN@IMDCHIKM@?$GAscalar?5deleting?5destructor?8?$AA@"}
-{"/rva":62300,"/size":556,"/vaddr":4564513628,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
-{"/rva":574880,"/size":0,"/vaddr":4565026208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
-{"/rva":480152,"/size":0,"/vaddr":4564931480,"@id":"__imp_FreeEnvironmentStringsW"}
-{"/rva":480216,"/size":0,"/vaddr":4564931544,"@id":"__imp_GetStdHandle"}
-{"/rva":604432,"/size":0,"/vaddr":4565055760,"@id":"__lc_codepage"}
-{"/rva":176560,"/size":1888,"/vaddr":4564627888,"@id":"_assert"}
-{"/rva":104256,"/size":96,"/vaddr":4564555584,"@id":"_heapchk"}
-{"/rva":119888,"/size":20,"/vaddr":4564571216,"@id":"_mktemp_s"}
-{"/procedure_size":40,"/rva":475758,"/size":40,"/vaddr":4564927086,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$0"}
-{"/procedure_size":25,"/rva":477696,"/size":25,"/vaddr":4564929024,"@id":"flsall$fin$1"}
-{"/rva":105344,"/size":80,"/vaddr":4564556672,"@id":"free"}
-{"/rva":290832,"/size":32,"/vaddr":4564742160,"@id":"putwchar"}
-{"/procedure_size":24,"/rva":478276,"/size":24,"/vaddr":4564929604,"@id":"setvbuf$fin$0"}
-{"/rva":479384,"/size":0,"/vaddr":4564930712,"@id":"api-ms-win-core-datetime-l1-1-1_NULL_THUNK_DATA"}
-{"/rva":480240,"/size":0,"/vaddr":4564931568,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":498416,"/size":0,"/vaddr":4564949744,"@id":"??_C@_04OKOHEJBO@?5?$DP?$DP?5?$AA@"}
+{"/rva":496456,"/size":0,"/vaddr":4564947784,"@id":"??_C@_0BN@IMDCHIKM@?$GAscalar?5deleting?5destructor?8?$AA@"}
+{"/rva":62396,"/size":556,"/vaddr":4564513724,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/rva":578896,"/size":0,"/vaddr":4565030224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
+{"/rva":487960,"/size":0,"/vaddr":4564939288,"@id":"__imp_FreeEnvironmentStringsW"}
+{"/rva":488024,"/size":0,"/vaddr":4564939352,"@id":"__imp_GetStdHandle"}
+{"/rva":608528,"/size":0,"/vaddr":4565059856,"@id":"__lc_codepage"}
+{"/rva":177168,"/size":1888,"/vaddr":4564628496,"@id":"_assert"}
+{"/rva":104784,"/size":96,"/vaddr":4564556112,"@id":"_heapchk"}
+{"/rva":120416,"/size":20,"/vaddr":4564571744,"@id":"_mktemp_s"}
+{"/procedure_size":37,"/rva":476385,"/size":37,"/vaddr":4564927713,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$0"}
+{"/procedure_size":25,"/rva":478395,"/size":25,"/vaddr":4564929723,"@id":"flsall$fin$1"}
+{"/rva":105872,"/size":80,"/vaddr":4564557200,"@id":"free"}
+{"/rva":291840,"/size":32,"/vaddr":4564743168,"@id":"putwchar"}
+{"/procedure_size":24,"/rva":478946,"/size":24,"/vaddr":4564930274,"@id":"setvbuf$fin$0"}
+{"/rva":487192,"/size":0,"/vaddr":4564938520,"@id":"api-ms-win-core-datetime-l1-1-1_NULL_THUNK_DATA"}
+{"/rva":488048,"/size":0,"/vaddr":4564939376,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
