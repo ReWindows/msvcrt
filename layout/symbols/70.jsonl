@@ -1,0 +1,13 @@
+{"/rva":519204,"/size":0,"/vaddr":4564970532,"@id":"??_C@_04KEPJIHGP@fmod?$AA@"}
+{"/procedure_size":60,"/rva":207740,"/size":60,"/vaddr":4564659068,"@id":"LcidFromHexString"}
+{"/rva":385968,"/size":32,"/vaddr":4564837296,"@id":"_Strftime"}
+{"/rva":31040,"/size":128,"/vaddr":4564482368,"@id":"__getmainargs"}
+{"/rva":483936,"/size":0,"/vaddr":4564935264,"@id":"__imp_SetCurrentDirectoryA"}
+{"/rva":483216,"/size":0,"/vaddr":4564934544,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":422336,"/size":144,"/vaddr":4564873664,"@id":"_fpclass"}
+{"/rva":192380,"/size":180,"/vaddr":4564643708,"@id":"_getenv_helper_nolock"}
+{"/rva":292032,"/size":16,"/vaddr":4564743360,"@id":"_getws"}
+{"/rva":297168,"/size":48,"/vaddr":4564748496,"@id":"_snprintf_c_l"}
+{"/rva":392912,"/size":16,"/vaddr":4564844240,"@id":"ctime"}
+{"/procedure_size":24,"/rva":474967,"/size":24,"/vaddr":4564926295,"@id":"fread_s$fin$0"}
+{"/rva":379856,"/size":80,"/vaddr":4564831184,"@id":"wcsncpy"}

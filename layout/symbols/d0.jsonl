@@ -1,0 +1,12 @@
+{"/rva":42368,"/size":48,"/vaddr":4564493696,"@id":"??0bad_typeid@@QEAA@PEBD@Z"}
+{"/rva":494372,"/size":0,"/vaddr":4564945700,"@id":"??_C@_05JIBOFOHK@?$HLfor?5?$AA@"}
+{"/rva":85072,"/size":48,"/vaddr":4564536400,"@id":"?_Get_deleter@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEBAPEAXAEBVtype_info@@@Z"}
+{"/procedure_size":25,"/rva":473936,"/size":25,"/vaddr":4564925264,"@id":"__updatetlocinfo$fin$0"}
+{"/procedure_size":1460,"/rva":380932,"/size":1460,"/vaddr":4564832260,"@id":"_expandtime"}
+{"/rva":288416,"/size":16,"/vaddr":4564739744,"@id":"_flushall"}
+{"/rva":160896,"/size":16,"/vaddr":4564612224,"@id":"_mbstok_s"}
+{"/rva":399936,"/size":16,"/vaddr":4564851264,"@id":"_mktime32"}
+{"/rva":119456,"/size":68,"/vaddr":4564570784,"@id":"_sopen"}
+{"/rva":8416,"/size":48,"/vaddr":4564459744,"@id":"atoi"}
+{"/rva":174048,"/size":656,"/vaddr":4564625376,"@id":"signal"}
+{"/rva":484240,"/size":0,"/vaddr":4564935568,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

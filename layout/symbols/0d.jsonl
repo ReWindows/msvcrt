@@ -1,0 +1,10 @@
+{"/rva":75744,"/size":60,"/vaddr":4564527072,"@id":"?__SetUnwindTryBlock@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/rva":44260,"/size":44,"/vaddr":4564495588,"@id":"?_inconsistency@@YAXXZ"}
+{"/rva":161968,"/size":0,"/vaddr":4564613296,"@id":"_CrtIsMemoryBlock"}
+{"/rva":574684,"/size":0,"/vaddr":4565026012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":581792,"/size":0,"/vaddr":4565033120,"@id":"__initiallocinfo"}
+{"/rva":519176,"/size":0,"/vaddr":4564970504,"@id":"__real@4238aa3b"}
+{"/rva":156032,"/size":16,"/vaddr":4564607360,"@id":"_mbsnicoll"}
+{"/rva":371584,"/size":112,"/vaddr":4564822912,"@id":"_wcsncoll"}
+{"/rva":13520,"/size":16,"/vaddr":4564464848,"@id":"iswlower"}
+{"/rva":380432,"/size":112,"/vaddr":4564831760,"@id":"wcsstr"}

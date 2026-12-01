@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45604,"/size":108,"@id":"_FindAndUnlinkFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5104,"/size":112,"@id":"_iscntrl_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134528,"/size":32,"@id":"_ismbbkalnum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159232,"/size":304,"@id":"_mbsset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226820,"/size":156,"@id":"_safecrt_atoflt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366736,"/size":284,"@id":"_strncoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104576,"/size":224,"@id":"malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457968,"/size":720,"@id":"tanhf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26176,"/size":64,"@id":"wcrtomb"}

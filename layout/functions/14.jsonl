@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85056,"/size":16,"@id":"?_Destroy@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67252,"/size":300,"@id":"?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472558,"/size":134,"@id":"__CxxCallCatchBlock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24064,"/size":526,"@id":"_mbrtowc_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312272,"/size":304,"@id":"fputc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11852,"/size":116,"@id":"x64tow"}

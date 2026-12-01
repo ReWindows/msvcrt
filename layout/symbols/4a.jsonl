@@ -1,0 +1,5 @@
+{"/rva":81808,"/size":108,"/vaddr":4564533136,"@id":"__ExceptionPtrCopyException"}
+{"/rva":526552,"/size":0,"/vaddr":4564977880,"@id":"__real@3f92e29003c692d9"}
+{"/rva":7680,"/size":208,"/vaddr":4564459008,"@id":"_atodbl_l"}
+{"/rva":345932,"/size":488,"/vaddr":4564797260,"@id":"_ftelli64_nolock"}
+{"/rva":297952,"/size":52,"/vaddr":4564749280,"@id":"_snwscanf_s_l"}

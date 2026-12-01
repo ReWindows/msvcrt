@@ -1,0 +1,12 @@
+{"/rva":503640,"/size":0,"/vaddr":4564954968,"@id":"??_C@_0CN@LEKKICBM@R6002?$AN?6?9?5floating?5point?5support?5@"}
+{"/rva":586608,"/size":0,"/vaddr":4565037936,"@id":"??_R0?AVpDNameNode@@@8"}
+{"/procedure_size":635,"/rva":77584,"/size":635,"/vaddr":4564528912,"@id":"FindHandlerForForeignException"}
+{"/rva":244820,"/size":452,"/vaddr":4564696148,"@id":"_NMSG_WRITE"}
+{"/procedure_size":46,"/rva":472714,"/size":46,"/vaddr":4564924042,"@id":"__FrameUnwindToState$fin$1"}
+{"/rva":508488,"/size":0,"/vaddr":4564959816,"@id":"__real@3ff0000000000000"}
+{"/rva":518256,"/size":0,"/vaddr":4564969584,"@id":"__real@40420fd21b95825f"}
+{"/rva":507488,"/size":0,"/vaddr":4564958816,"@id":"__real@7fefffffffffffff"}
+{"/rva":236384,"/size":96,"/vaddr":4564687712,"@id":"_amsg_exit"}
+{"/rva":109504,"/size":52,"/vaddr":4564560832,"@id":"_putwch"}
+{"/rva":407072,"/size":128,"/vaddr":4564858400,"@id":"asctime"}
+{"/rva":483104,"/size":0,"/vaddr":4564934432,"@id":"api-ms-win-core-console-l1-1-0_NULL_THUNK_DATA"}

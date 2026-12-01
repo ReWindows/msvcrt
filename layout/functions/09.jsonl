@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43856,"/size":64,"@id":"?_set_se_translator@@YAP6AXIPEAU_EXCEPTION_POINTERS@@@ZP6AXI0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46112,"/size":16,"@id":"__CxxFrameHandler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130884,"/size":60,"@id":"__initconout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151648,"/size":16,"@id":"_mbsncat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380176,"/size":48,"@id":"wcsnlen"}

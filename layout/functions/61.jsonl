@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":162128,"/size":480,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209544,"/size":1004,"@id":"__crtsetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89472,"/size":256,"@id":"_spawnlpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472802,"/size":37,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$2"}

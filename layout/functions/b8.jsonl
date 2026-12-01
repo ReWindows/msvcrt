@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43748,"/size":108,"@id":"__FrameUnwindFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118320,"/size":256,"@id":"_lseeki64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139696,"/size":176,"@id":"_mbcjistojms_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149856,"/size":16,"@id":"_mbsnbicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399920,"/size":16,"@id":"_mkgmtime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125456,"/size":32,"@id":"_tell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374288,"/size":432,"@id":"_wcsxfrm_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307584,"/size":48,"@id":"_wprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37552,"/size":16,"@id":"_wunlink"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192656,"/size":256,"@id":"getenv_s"}

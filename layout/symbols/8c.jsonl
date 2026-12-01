@@ -1,0 +1,12 @@
+{"/rva":42576,"/size":144,"/vaddr":4564493904,"@id":"??0exception@@QEAA@AEBV0@@Z"}
+{"/rva":494056,"/size":0,"/vaddr":4564945384,"@id":"??_C@_07HDJPLPEK@?5throw?$CI?$AA@"}
+{"/rva":527824,"/size":0,"/vaddr":4564979152,"@id":"??_R3exception@@8"}
+{"/procedure_size":512,"/rva":262260,"/size":512,"/vaddr":4564713588,"@id":"ReadString#3"}
+{"/rva":80200,"/size":596,"/vaddr":4564531528,"@id":"__InternalCxxFrameHandler"}
+{"/rva":484096,"/size":0,"/vaddr":4564935424,"@id":"__imp_TerminateProcess"}
+{"/rva":484208,"/size":0,"/vaddr":4564935536,"@id":"__imp_WaitForSingleObject"}
+{"/rva":527216,"/size":0,"/vaddr":4564978544,"@id":"__real@3fea4e925c00b304"}
+{"/rva":136400,"/size":16,"/vaddr":4564587728,"@id":"_ismbcl0"}
+{"/rva":143424,"/size":256,"/vaddr":4564594752,"@id":"_mbscspn_l"}
+{"/procedure_size":38,"/rva":473052,"/size":38,"/vaddr":4564924380,"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$0"}
+{"/rva":20096,"/size":8,"/vaddr":4564471424,"@id":"wcstod"}

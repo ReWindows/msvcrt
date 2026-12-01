@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":205792,"/size":372,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8496,"/size":32,"@id":"_chvalidator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310248,"/size":152,"@id":"_fclose_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237040,"/size":80,"@id":"_get_winver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240080,"/size":68,"@id":"_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382620,"/size":1401,"@id":"_store_winword"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30008,"/size":324,"@id":"_wfindfirst64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396656,"/size":16,"@id":"gmtime"}

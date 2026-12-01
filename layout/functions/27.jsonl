@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51048,"/size":208,"@id":"??HDName@@QEBA?AV0@W4DNameStatus@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":247920,"/size":8,"@id":"__iob_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32384,"/size":160,"@id":"_access_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473361,"/size":31,"@id":"_dup2$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401724,"/size":677,"@id":"_isindst_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134880,"/size":32,"@id":"_ismbblead_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150176,"/size":16,"@id":"_mbsnbset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294816,"/size":192,"@id":"_putw"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406416,"/size":320,"@id":"_wstrtime_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377696,"/size":176,"@id":"strpbrk"}

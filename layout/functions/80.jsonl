@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":81216,"/size":48,"@id":"??9type_info@@QEBAHAEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":309,"@id":"__CRTDLL_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415032,"/size":72,"@id":"_fassign_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134368,"/size":32,"@id":"_ismbbalnum_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404464,"/size":832,"@id":"_wasctime_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307728,"/size":48,"@id":"_wprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472177,"/size":44,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192560,"/size":96,"@id":"getenv"}

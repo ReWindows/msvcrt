@@ -1,0 +1,8 @@
+{"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
+{"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
+{"@id":"__wgetmainargs","symbol_ids":["__wgetmainargs"]}
+{"@id":"_fullpath_dbg","symbol_ids":["_fullpath_dbg"]}
+{"@id":"_ltoa_s","symbol_ids":["_ltoa_s"]}
+{"@id":"_unlock_fhandle","symbol_ids":["_unlock_fhandle"]}
+{"@id":"strtoul","symbol_ids":["strtoul"]}
+{"@id":"wcschr","symbol_ids":["wcschr"]}

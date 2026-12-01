@@ -1,0 +1,11 @@
+{"/rva":492752,"/size":0,"/vaddr":4564944080,"@id":"??_C@_03KLGMFNMG@?$GAEH?$AA@"}
+{"/rva":172624,"/size":224,"/vaddr":4564623952,"@id":"__dllonexit"}
+{"/rva":483480,"/size":0,"/vaddr":4564934808,"@id":"__imp_CreateFileA"}
+{"/rva":484352,"/size":0,"/vaddr":4564935680,"@id":"__imp_RtlUnwindEx"}
+{"/rva":206164,"/size":252,"/vaddr":4564657492,"@id":"__report_rangecheckfailure"}
+{"/rva":31168,"/size":168,"/vaddr":4564482496,"@id":"__wgetmainargs"}
+{"/rva":33728,"/size":16,"/vaddr":4564485056,"@id":"_fullpath_dbg"}
+{"/rva":10992,"/size":48,"/vaddr":4564462320,"@id":"_ltoa_s"}
+{"/rva":116632,"/size":56,"/vaddr":4564567960,"@id":"_unlock_fhandle"}
+{"/rva":18224,"/size":64,"/vaddr":4564469552,"@id":"strtoul"}
+{"/rva":379072,"/size":48,"/vaddr":4564830400,"@id":"wcschr"}

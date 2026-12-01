@@ -1,0 +1,7 @@
+{"/rva":162000,"/size":16,"/vaddr":4564613328,"@id":"_aligned_malloc_dbg"}
+{"/rva":235868,"/size":340,"/vaddr":4564687196,"@id":"_filbuf_s"}
+{"/rva":173236,"/size":44,"/vaddr":4564624564,"@id":"_initp_misc_winsig"}
+{"/rva":297280,"/size":64,"/vaddr":4564748608,"@id":"_snscanf_l"}
+{"/rva":462680,"/size":116,"/vaddr":4564914008,"@id":"_sptype"}
+{"/rva":23152,"/size":432,"/vaddr":4564474480,"@id":"_wctomb_s_l"}
+{"/procedure_size":24,"/rva":474812,"/size":24,"/vaddr":4564926140,"@id":"fputws$fin$0"}

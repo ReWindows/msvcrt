@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":56068,"/size":432,"@id":"?getArgumentTypes@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471808,"/size":27,"@id":"_chdrive$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33424,"/size":304,"@id":"_fullpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103216,"/size":8,"@id":"_get_heap_handle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134752,"/size":32,"@id":"_ismbbkprint_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117904,"/size":252,"@id":"_lseek"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143008,"/size":400,"@id":"_mbscpy_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295392,"/size":64,"@id":"_scanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19712,"/size":384,"@id":"_wcstod_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405632,"/size":144,"@id":"_wctime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28864,"/size":336,"@id":"_wfindnext64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305200,"/size":240,"@id":"_wfsopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266532,"/size":130,"@id":"write_string#3"}

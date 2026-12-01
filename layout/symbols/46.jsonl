@@ -1,0 +1,11 @@
+{"/rva":51704,"/size":200,"/vaddr":4564503032,"@id":"??YDName@@QEAAAEAV0@W4DNameStatus@@@Z"}
+{"/rva":527104,"/size":0,"/vaddr":4564978432,"@id":"??_C@_04FJHINJAO@tanh?$AA@"}
+{"/rva":514960,"/size":0,"/vaddr":4564966288,"@id":"??_C@_04GFPJNGEK@ceil?$AA@"}
+{"/rva":494364,"/size":0,"/vaddr":4564945692,"@id":"??_C@_06EEGAIFAK@?$HLflat?$HN?$AA@"}
+{"/rva":503312,"/size":0,"/vaddr":4564954640,"@id":"??_C@_0M@CHKKJDAI@MessageBoxA?$AA@"}
+{"/procedure_size":402,"/rva":46284,"/size":402,"/vaddr":4564497612,"@id":"FindMITargetTypeInstance"}
+{"/rva":546336,"/size":0,"/vaddr":4564997664,"@id":"_CTA2?AVbad_cast@@"}
+{"/rva":393264,"/size":64,"/vaddr":4564844592,"@id":"_difftime32"}
+{"/rva":154128,"/size":256,"/vaddr":4564605456,"@id":"_mbsncpy_l"}
+{"/procedure_size":28,"/rva":473706,"/size":28,"/vaddr":4564925034,"@id":"_pipe$fin$0"}
+{"/rva":37952,"/size":48,"/vaddr":4564489280,"@id":"_wrmdir"}

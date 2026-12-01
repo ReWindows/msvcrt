@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":63344,"/size":1124,"@id":"?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212448,"/size":80,"@id":"_FindPESection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390080,"/size":8,"@id":"_W_Getmonths"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165488,"/size":168,"@id":"__removelocaleref"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395008,"/size":528,"@id":"_futime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34256,"/size":16,"@id":"_getpid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134976,"/size":32,"@id":"_ismbbpunct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399960,"/size":700,"@id":"_make__time64_t"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117184,"/size":52,"@id":"_ungetwch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251072,"/size":4288,"@id":"_vcprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406368,"/size":48,"@id":"_wstrtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290784,"/size":160,"@id":"fwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195264,"/size":320,"@id":"rand_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304544,"/size":32,"@id":"vwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":347240,"/size":81,"@id":"write_multi_char#5"}

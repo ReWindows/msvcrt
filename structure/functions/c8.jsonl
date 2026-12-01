@@ -1,0 +1,11 @@
+{"@id":"??0__ExceptionPtr@@AEAA@PEBUEHExceptionRecord@@_N@Z","symbol_ids":["??0__ExceptionPtr@@AEAA@PEBUEHExceptionRecord@@_N@Z"]}
+{"@id":"CatchIt","symbol_ids":["CatchIt"]}
+{"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
+{"@id":"_fwscanf_l","symbol_ids":["_fwscanf_l"]}
+{"@id":"_lsearch_s","symbol_ids":["_lsearch_s"]}
+{"@id":"_store_num","symbol_ids":["_store_num"]}
+{"@id":"_vwprintf_p_l","symbol_ids":["_vwprintf_p_l"]}
+{"@id":"_wcreat","symbol_ids":["_wcreat"]}
+{"@id":"_wcsnicoll","symbol_ids":["_wcsnicoll"]}
+{"@id":"comexecmd","symbol_ids":["comexecmd"]}
+{"@id":"strftime","symbol_ids":["strftime"]}

@@ -1,0 +1,12 @@
+{"/rva":527584,"/size":0,"/vaddr":4564978912,"@id":"??_C@_03JGHBODFD@pow?$AA@"}
+{"/rva":506272,"/size":0,"/vaddr":4564957600,"@id":"??_C@_07BAAGCFCM@Tuesday?$AA@"}
+{"/rva":492736,"/size":0,"/vaddr":4564944064,"@id":"??_C@_0BA@KBCDOMBN@?$GAudt?5returning?8?$AA@"}
+{"/rva":493360,"/size":0,"/vaddr":4564944688,"@id":"??_C@_0BM@LDKODKLH@?5Base?5Class?5Descriptor?5at?5?$CI?$AA@"}
+{"/rva":588032,"/size":0,"/vaddr":4565039360,"@id":"_XcptActTabCount"}
+{"/rva":526464,"/size":0,"/vaddr":4564977792,"@id":"__real@3f2e7517ef6d98f8"}
+{"/rva":15760,"/size":352,"/vaddr":4564467088,"@id":"_mbtowc_l"}
+{"/rva":301344,"/size":24,"/vaddr":4564752672,"@id":"_vscprintf"}
+{"/rva":427456,"/size":232,"/vaddr":4564878784,"@id":"_yn"}
+{"/procedure_size":12,"/rva":473203,"/size":12,"/vaddr":4564924531,"@id":"`__ExceptionPtrCurrentException'::`1'::dtor$0"}
+{"/rva":380544,"/size":176,"/vaddr":4564831872,"@id":"wcstok"}
+{"/procedure_size":639,"/rva":243496,"/size":639,"/vaddr":4564694824,"@id":"wparse_cmdline#1"}

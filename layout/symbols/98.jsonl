@@ -1,0 +1,14 @@
+{"/rva":492208,"/size":0,"/vaddr":4564943536,"@id":"??_C@_02FKMDLLOA@?9?$DN?$AA@"}
+{"/rva":492592,"/size":0,"/vaddr":4564943920,"@id":"??_C@_0CB@JONCMFFK@?$GAeh?5vector?5constructor?5iterator?8@"}
+{"/rva":527968,"/size":0,"/vaddr":4564979296,"@id":"??_R2bad_cast@@8"}
+{"/procedure_size":574,"/rva":206928,"/size":574,"/vaddr":4564658256,"@id":"LangCountryEnumProc"}
+{"/rva":483312,"/size":0,"/vaddr":4564934640,"@id":"__imp_FindNextFileA"}
+{"/rva":527192,"/size":0,"/vaddr":4564978520,"@id":"__real@3fd44d1459bcc5f6"}
+{"/procedure_size":25,"/rva":474463,"/size":25,"/vaddr":4564925791,"@id":"_fcloseall$fin$0"}
+{"/rva":27856,"/size":336,"/vaddr":4564479184,"@id":"_findnext64"}
+{"/rva":161968,"/size":16,"/vaddr":4564613296,"@id":"_get_sbh_threshold"}
+{"/procedure_size":25,"/rva":473582,"/size":25,"/vaddr":4564924910,"@id":"_getwch$fin$0"}
+{"/rva":364144,"/size":0,"/vaddr":4564815472,"@id":"_mbscpy"}
+{"/rva":147200,"/size":320,"/vaddr":4564598528,"@id":"_mbsnbcmp_l"}
+{"/procedure_size":27,"/rva":474639,"/size":27,"/vaddr":4564925967,"@id":"_pclose$fin$0"}
+{"/procedure_size":230,"/rva":288500,"/size":230,"/vaddr":4564739828,"@id":"flsall"}

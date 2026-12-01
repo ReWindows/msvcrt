@@ -1,0 +1,13 @@
+{"/rva":527604,"/size":0,"/vaddr":4564978932,"@id":"??_C@_05CEJMAHNP@ldexp?$AA@"}
+{"/rva":497144,"/size":0,"/vaddr":4564948472,"@id":"??_C@_08EADHIDAD@LC_CTYPE?$AA@"}
+{"/rva":497160,"/size":0,"/vaddr":4564948488,"@id":"??_C@_0M@MIENIKLA@LC_MONETARY?$AA@"}
+{"/rva":480416,"/size":0,"/vaddr":4564931744,"@id":"__lc_category"}
+{"/rva":520328,"/size":0,"/vaddr":4564971656,"@id":"__real@3f80000000000000"}
+{"/rva":527176,"/size":0,"/vaddr":4564978504,"@id":"__real@3fcd28597c5ae288"}
+{"/rva":514928,"/size":0,"/vaddr":4564966256,"@id":"__real@3fd327e3df2cf2aa"}
+{"/rva":527240,"/size":0,"/vaddr":4564978568,"@id":"__real@bf2a387bfaf479c9"}
+{"/rva":105012,"/size":128,"/vaddr":4564556340,"@id":"_calloc_crt"}
+{"/rva":231712,"/size":3604,"/vaddr":4564683040,"@id":"_input_s"}
+{"/rva":134592,"/size":16,"/vaddr":4564585920,"@id":"_ismbbkana"}
+{"/rva":15440,"/size":16,"/vaddr":4564466768,"@id":"_mbstrnlen"}
+{"/rva":191808,"/size":288,"/vaddr":4564643136,"@id":"bsearch_s"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":64468,"/size":124,"@id":"?getLastChar@DName@@QEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464720,"/size":16,"@id":"RtlUnwindEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":28,"@id":"_SetImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390496,"/size":8,"@id":"_W_Gettnames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336708,"/size":56,"@id":"_ftbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178336,"/size":208,"@id":"_lsearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95840,"/size":16,"@id":"_wspawnvp"}

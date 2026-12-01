@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85008,"/size":48,"@id":"?_Destroy@?$_Ref_count@V__ExceptionPtr@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420752,"/size":28,"@id":"__setusermatherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336620,"/size":88,"@id":"_getbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139040,"/size":48,"@id":"_mbccpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188304,"/size":848,"@id":"_wsearchenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94928,"/size":96,"@id":"_wspawnv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222288,"/size":112,"@id":"vsprintf_s"}

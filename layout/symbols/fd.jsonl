@@ -1,0 +1,15 @@
+{"/rva":493560,"/size":0,"/vaddr":4564944888,"@id":"??_C@_02OHHJMEON@?8?8?$AA@"}
+{"/rva":586800,"/size":0,"/vaddr":4565038128,"@id":"??_R0P6AXPEAV__ExceptionPtr@@@Z@8"}
+{"/rva":603728,"/size":0,"/vaddr":4565055056,"@id":"?_pnhHeap@@3P6AH_K@ZEA"}
+{"/rva":81392,"/size":48,"/vaddr":4564532720,"@id":"?before@type_info@@QEBAHAEBV1@@Z"}
+{"/rva":67976,"/size":52,"/vaddr":4564519304,"@id":"?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z"}
+{"/rva":161968,"/size":0,"/vaddr":4564613296,"@id":"_CrtDumpMemoryLeaks"}
+{"/rva":583136,"/size":0,"/vaddr":4565034464,"@id":"_CrtLock_Mbcp"}
+{"/rva":586944,"/size":0,"/vaddr":4565038272,"@id":"_confh"}
+{"/rva":589028,"/size":0,"/vaddr":4565040356,"@id":"_dstbias"}
+{"/rva":10560,"/size":48,"/vaddr":4564461888,"@id":"_ltoa"}
+{"/procedure_size":125,"/rva":239936,"/size":125,"/vaddr":4564691264,"@id":"_threadstartex"}
+{"/rva":461900,"/size":212,"/vaddr":4564913228,"@id":"_umatherr"}
+{"/rva":304208,"/size":64,"/vaddr":4564755536,"@id":"_vswprintf_p_l"}
+{"/rva":125712,"/size":12,"/vaddr":4564577040,"@id":"_wmktemp_s"}
+{"/rva":392336,"/size":32,"/vaddr":4564843664,"@id":"wcsftime"}

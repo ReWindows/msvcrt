@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":247664,"/size":208,"@id":"__initstdio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":240,"@id":"_atof_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165780,"/size":177,"@id":"_copytlocinfo_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367120,"/size":112,"@id":"_strnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10608,"/size":80,"@id":"_ui64toa"}

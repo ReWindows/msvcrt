@@ -1,0 +1,13 @@
+{"/rva":82288,"/size":136,"/vaddr":4564533616,"@id":"??$reset@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z"}
+{"/rva":51256,"/size":140,"/vaddr":4564502584,"@id":"??YDName@@QEAAAEAV0@AEBV0@@Z"}
+{"/rva":507172,"/size":0,"/vaddr":4564958500,"@id":"??_C@_03EBAPMIKO@a?1p?$AA@"}
+{"/rva":528696,"/size":0,"/vaddr":4564980024,"@id":"??_R2pDNameNode@@8"}
+{"/rva":83796,"/size":220,"/vaddr":4564535124,"@id":"?_CallCopyCtor@__ExceptionPtr@@AEBAXPEAX0_KQEBU_s_CatchableType@@@Z"}
+{"/rva":161968,"/size":0,"/vaddr":4564613296,"@id":"_CrtSetDumpClient"}
+{"/rva":483568,"/size":0,"/vaddr":4564934896,"@id":"__imp_DuplicateHandle"}
+{"/rva":483928,"/size":0,"/vaddr":4564935256,"@id":"__imp_SetEnvironmentVariableA"}
+{"/rva":200944,"/size":700,"/vaddr":4564652272,"@id":"__init_numeric"}
+{"/rva":422208,"/size":48,"/vaddr":4564873536,"@id":"_copysignf"}
+{"/rva":161968,"/size":0,"/vaddr":4564613296,"@id":"_crtBreakAlloc"}
+{"/rva":8688,"/size":232,"/vaddr":4564460016,"@id":"_isctype_l"}
+{"/procedure_size":128,"/rva":230472,"/size":128,"/vaddr":4564681800,"@id":"write_string#5"}

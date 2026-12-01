@@ -1,0 +1,15 @@
+{"@id":"_W_Getdays","symbol_ids":["_W_Getdays"]}
+{"@id":"_get_wenviron","symbol_ids":["_get_wenviron"]}
+{"@id":"_ismbbgraph_l","symbol_ids":["_ismbbgraph_l"]}
+{"@id":"_ismbbprint_l","symbol_ids":["_ismbbprint_l"]}
+{"@id":"_mbccpy_l","symbol_ids":["_mbccpy_l"]}
+{"@id":"_mbsncoll_l","symbol_ids":["_mbsncoll_l"]}
+{"@id":"_powf_special","symbol_ids":["_powf_special"]}
+{"@id":"_putenv","symbol_ids":["_putenv"]}
+{"@id":"_sprintf_s_l","symbol_ids":["_sprintf_s_l"]}
+{"@id":"_stbuf","symbol_ids":["_stbuf"]}
+{"@id":"_wcsdup","symbol_ids":["_wcsdup"]}
+{"@id":"_wfreopen_helper$fin$0","symbol_ids":["_wfreopen_helper$fin$0","fputws$fin$0"]}
+{"@id":"ispunct","symbol_ids":["ispunct"]}
+{"@id":"iswctype","symbol_ids":["iswctype"]}
+{"@id":"wcstombs_s","symbol_ids":["wcstombs_s"]}
