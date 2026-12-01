@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":240336,"/size":320,"@id":"_beginthread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423072,"/size":16,"@id":"_controlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132096,"/size":1732,"@id":"_fstat64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5216,"/size":112,"@id":"_isdigit_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12240,"/size":32,"@id":"_ui64tow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301984,"/size":32,"@id":"vprintf_s"}

@@ -1,0 +1,10 @@
+{"/rva":492072,"/size":0,"/vaddr":4564943400,"@id":"??_C@_01NEMOKFLO@?$DN?$AA@"}
+{"/rva":503468,"/size":0,"/vaddr":4564954796,"@id":"??_C@_06OJHGLDPL@?$CInull?$CJ?$AA@"}
+{"/rva":493736,"/size":0,"/vaddr":4564945064,"@id":"??_C@_0DB@ILEFOCIJ@?$GAtemplate?5static?5data?5member?5con@"}
+{"/rva":574948,"/size":0,"/vaddr":4565026276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":508944,"/size":0,"/vaddr":4564960272,"@id":"__real@3ffd372a17cdf5a0"}
+{"/rva":163104,"/size":16,"/vaddr":4564614432,"@id":"_aligned_offset_malloc_dbg"}
+{"/rva":603724,"/size":0,"/vaddr":4565055052,"@id":"_fmode"}
+{"/rva":291392,"/size":48,"/vaddr":4564742720,"@id":"_fwprintf_l"}
+{"/rva":275376,"/size":7328,"/vaddr":4564726704,"@id":"_vcwprintf_s_l"}
+{"/rva":290048,"/size":48,"/vaddr":4564741376,"@id":"fprintf_s"}

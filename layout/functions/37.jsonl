@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":78720,"/size":36,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463424,"/size":32,"@id":"_clrfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28224,"/size":224,"@id":"_getdiskfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317200,"/size":152,"@id":"fwrite"}

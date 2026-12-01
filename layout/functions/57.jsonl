@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":237640,"/size":56,"@id":"__crtdll_callstaticterminators"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366816,"/size":196,"@id":"_stricoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369024,"/size":144,"@id":"_strnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370000,"/size":48,"@id":"_strupr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13808,"/size":16,"@id":"is_wctype"}

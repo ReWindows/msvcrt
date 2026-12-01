@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":246036,"/size":452,"@id":"_NMSG_WRITE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237696,"/size":96,"@id":"_amsg_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":52,"@id":"_putwch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408288,"/size":128,"@id":"asctime"}

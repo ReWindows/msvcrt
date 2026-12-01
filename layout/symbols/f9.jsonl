@@ -1,0 +1,7 @@
+{"/rva":45504,"/size":84,"/vaddr":4564496832,"@id":"_CreateFrameInfo"}
+{"/rva":163072,"/size":16,"/vaddr":4564614400,"@id":"_CrtIsValidPointer"}
+{"/rva":484160,"/size":0,"/vaddr":4564935488,"@id":"__imp_WideCharToMultiByte"}
+{"/rva":4864,"/size":16,"/vaddr":4564456192,"@id":"__toascii"}
+{"/rva":9280,"/size":240,"/vaddr":4564460608,"@id":"_ecvt_s"}
+{"/rva":137328,"/size":96,"/vaddr":4564588656,"@id":"_ismbckata_l"}
+{"/rva":298960,"/size":208,"/vaddr":4564750288,"@id":"sscanf"}

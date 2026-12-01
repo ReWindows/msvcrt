@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83920,"/size":60,"@id":"??_Ebad_alloc@std@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47456,"/size":112,"@id":"__RTCastToVoid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239376,"/size":344,"@id":"_freefls"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466048,"/size":48,"@id":"_frnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296560,"/size":48,"@id":"_snprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303584,"/size":64,"@id":"_vsprintf_p"}

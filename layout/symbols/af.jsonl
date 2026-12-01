@@ -1,0 +1,6 @@
+{"/rva":528976,"/size":0,"/vaddr":4564980304,"@id":"??_R1A@?0A@EA@bad_exception@std@@8"}
+{"/rva":588020,"/size":0,"/vaddr":4565039348,"@id":"_XcptActTabSize"}
+{"/rva":483800,"/size":0,"/vaddr":4564935128,"@id":"__imp_GetCPInfo"}
+{"/rva":157600,"/size":16,"/vaddr":4564608928,"@id":"_mbsnlen"}
+{"/rva":160096,"/size":240,"/vaddr":4564611424,"@id":"_mbsset_l"}
+{"/rva":449024,"/size":256,"/vaddr":4564900352,"@id":"frexp"}

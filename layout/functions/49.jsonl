@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83388,"/size":164,"@id":"??4?$shared_ptr@V__ExceptionPtr@@@std@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188432,"/size":768,"@id":"_wputenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311872,"/size":384,"@id":"fgets"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18112,"/size":52,"@id":"strtol"}

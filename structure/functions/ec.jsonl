@@ -1,0 +1,5 @@
+{"@id":"__guard_ss_verify_failure","symbol_ids":["__guard_ss_verify_failure"]}
+{"@id":"_aligned_malloc","symbol_ids":["_aligned_malloc","_aligned_malloc_dbg"]}
+{"@id":"_localtime32","symbol_ids":["_localtime32"]}
+{"@id":"_strcoll_l","symbol_ids":["_strcoll_l"]}
+{"@id":"_wfdopen","symbol_ids":["_wfdopen"]}

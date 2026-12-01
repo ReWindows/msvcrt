@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44432,"/size":180,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390856,"/size":408,"@id":"_W_Getdays_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103888,"/size":384,"@id":"_heapwalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427104,"/size":400,"@id":"_j1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298832,"/size":64,"@id":"_sscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214480,"/size":192,"@id":"_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356752,"/size":4016,"@id":"_winput_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291280,"/size":112,"@id":"fopen_s"}

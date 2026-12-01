@@ -1,0 +1,6 @@
+{"/rva":574768,"/size":0,"/vaddr":4565026096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-console-l1-1-0"}
+{"/rva":108464,"/size":272,"/vaddr":4564559792,"@id":"_chsize_s"}
+{"/rva":134128,"/size":576,"/vaddr":4564585456,"@id":"_setmbcp"}
+{"/rva":174224,"/size":32,"/vaddr":4564625552,"@id":"atexit"}
+{"/rva":320560,"/size":16,"/vaddr":4564771888,"@id":"tmpfile_s"}
+{"/rva":483552,"/size":0,"/vaddr":4564934880,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

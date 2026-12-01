@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49656,"/size":44,"@id":"??4DName@@QEAAAEAV0@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393672,"/size":72,"@id":"_get_timezone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402844,"/size":740,"@id":"_isindst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143632,"/size":16,"@id":"_mbscoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":305120,"/size":32,"@id":"_vwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472256,"/size":832,"@id":"memcpy"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":69904,"/size":48,"@id":"?getString@pDNameNode@@UEBAPEADPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29224,"/size":144,"@id":"__time64_t_from_ft"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32096,"/size":72,"@id":"_get_errno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12096,"/size":48,"@id":"_i64tow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380512,"/size":80,"@id":"wcscspn"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48952,"/size":140,"@id":"??0DName@@QEAA@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115308,"/size":288,"@id":"_setmode_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301280,"/size":48,"@id":"_vfwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20832,"/size":48,"@id":"_wcstoi64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332272,"/size":4652,"@id":"_woutput_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375968,"/size":224,"@id":"memcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379104,"/size":208,"@id":"strspn"}

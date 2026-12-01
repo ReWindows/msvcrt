@@ -1,0 +1,11 @@
+{"/rva":505120,"/size":0,"/vaddr":4564956448,"@id":"??_C@_04NPFIMJFF@?5?1c?5?$AA@"}
+{"/rva":499512,"/size":0,"/vaddr":4564950840,"@id":"??_C@_09KLGCKDOD@Program?3?5?$AA@"}
+{"/rva":491848,"/size":0,"/vaddr":4564943176,"@id":"??_C@_0CB@EEENAAHH@Bad?5read?5pointer?5?9?5no?5RTTI?5data?$CB@"}
+{"/rva":504040,"/size":0,"/vaddr":4564955368,"@id":"??_C@_0CB@GNHNIELH@R6018?$AN?6?9?5unexpected?5heap?5error?$AN?6@"}
+{"/rva":502048,"/size":0,"/vaddr":4564953376,"@id":"??_C@_0M@OLDPFKHI@english?9can?$AA@"}
+{"/rva":78720,"/size":36,"/vaddr":4564530048,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/rva":574928,"/size":0,"/vaddr":4565026256,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
+{"/rva":484232,"/size":0,"/vaddr":4564935560,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":463424,"/size":32,"/vaddr":4564914752,"@id":"_clrfp"}
+{"/rva":28224,"/size":224,"/vaddr":4564479552,"@id":"_getdiskfree"}
+{"/rva":317200,"/size":152,"/vaddr":4564768528,"@id":"fwrite"}

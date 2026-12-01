@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":102064,"/size":16,"@id":"??3@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75708,"/size":8,"@id":"??_M@YAXPEAX_K1P6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199920,"/size":12,"@id":"__crtInitCritSecAndSpinCount"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173328,"/size":160,"@id":"__crtLCMapStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":240,"@id":"__dtoxmode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241600,"/size":228,"@id":"_mtinitlocknum"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228376,"/size":2516,"@id":"_output_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405504,"/size":128,"@id":"_wasctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449664,"/size":752,"@id":"log"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223824,"/size":48,"@id":"swprintf_s"}

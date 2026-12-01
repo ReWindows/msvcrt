@@ -1,0 +1,9 @@
+{"@id":"__crtExitProcess","symbol_ids":["__crtExitProcess"]}
+{"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}
+{"@id":"_cinit","symbol_ids":["_cinit"]}
+{"@id":"_commit","symbol_ids":["_commit"]}
+{"@id":"_fgetwchar","symbol_ids":["_fgetwchar","getwchar"]}
+{"@id":"_vswprintf_s_l","symbol_ids":["_vswprintf_s_l"]}
+{"@id":"acosf","symbol_ids":["acosf"]}
+{"@id":"modff","symbol_ids":["modff"]}
+{"@id":"vswprintf_s","symbol_ids":["vswprintf_s"]}

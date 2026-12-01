@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76068,"/size":108,"@id":"?__StateFromIp@@YAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133828,"/size":24,"@id":"__initmbctable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237792,"/size":32,"@id":"_c_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423280,"/size":128,"@id":"_controlfp_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429184,"/size":304,"@id":"_logb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148848,"/size":320,"@id":"_mbsnbcoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375312,"/size":48,"@id":"_wcsupr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":16,"@id":"iswspace"}

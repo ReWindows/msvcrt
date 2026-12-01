@@ -1,0 +1,6 @@
+{"@id":"_flush","symbol_ids":["_flush"]}
+{"@id":"_fputwchar","symbol_ids":["_fputwchar","putwchar"]}
+{"@id":"_fseeki64","symbol_ids":["_fseeki64"]}
+{"@id":"_ismbcl0_l","symbol_ids":["_ismbcl0_l"]}
+{"@id":"_stati64","symbol_ids":["_stati64"]}
+{"@id":"_wcslwr_l","symbol_ids":["_wcslwr_l"]}

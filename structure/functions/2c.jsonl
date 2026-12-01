@@ -1,0 +1,9 @@
+{"@id":"_endthreadex","symbol_ids":["_endthreadex"]}
+{"@id":"_gets_helper","symbol_ids":["_gets_helper"]}
+{"@id":"_ismbbtrail","symbol_ids":["_ismbbtrail"]}
+{"@id":"_itoa_s","symbol_ids":["_itoa_s"]}
+{"@id":"_spawnv","symbol_ids":["_spawnv"]}
+{"@id":"_strerror","symbol_ids":["_strerror"]}
+{"@id":"_wexecle","symbol_ids":["_wexecle"]}
+{"@id":"_wfreopen_s","symbol_ids":["_wfreopen_s"]}
+{"@id":"ungetc","symbol_ids":["ungetc"]}

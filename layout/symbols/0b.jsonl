@@ -1,0 +1,13 @@
+{"/rva":503688,"/size":0,"/vaddr":4564955016,"@id":"??_C@_0CK@KMMJOAPP@R6008?$AN?6?9?5not?5enough?5space?5for?5ar@"}
+{"/rva":500304,"/size":0,"/vaddr":4564951632,"@id":"??_C@_0P@NLEIANHE@No?5such?5device?$AA@"}
+{"/rva":546744,"/size":0,"/vaddr":4564998072,"@id":"_CTA2?AVbad_alloc@std@@"}
+{"/rva":574908,"/size":0,"/vaddr":4565026236,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":575128,"/size":0,"/vaddr":4565026456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
+{"/rva":483072,"/size":0,"/vaddr":4564934400,"@id":"__imp_GetNumberOfConsoleInputEvents"}
+{"/rva":527680,"/size":0,"/vaddr":4564979008,"@id":"__real@c000000000000000"}
+{"/rva":32544,"/size":336,"/vaddr":4564483872,"@id":"_chdir"}
+{"/rva":527640,"/size":0,"/vaddr":4564978968,"@id":"_d_inf"}
+{"/rva":113728,"/size":48,"/vaddr":4564565056,"@id":"_ungetch"}
+{"/rva":300656,"/size":48,"/vaddr":4564751984,"@id":"_vfprintf_p_l"}
+{"/rva":30332,"/size":324,"/vaddr":4564481660,"@id":"_wfindnext64i32"}
+{"/rva":473088,"/size":3697,"/vaddr":4564924416,"@id":"memset"}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":163104,"/size":16,"@id":"_aligned_offset_malloc_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291392,"/size":48,"@id":"_fwprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":275376,"/size":7328,"@id":"_vcwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290048,"/size":48,"@id":"fprintf_s"}

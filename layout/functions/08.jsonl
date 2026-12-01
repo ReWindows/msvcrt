@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":238504,"/size":88,"@id":"_init_pointers"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343024,"/size":3712,"@id":"_input_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144832,"/size":176,"@id":"_mbsdec_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145552,"/size":224,"@id":"_mbsicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303856,"/size":32,"@id":"_vsnwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216432,"/size":3784,"@id":"_winput_s"}

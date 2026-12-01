@@ -1,0 +1,13 @@
+{"/rva":494784,"/size":0,"/vaddr":4564946112,"@id":"??_C@_07CFPBBAOO@COMSPEC?$AA@"}
+{"/rva":500224,"/size":0,"/vaddr":4564951552,"@id":"??_C@_0M@LOEHLCJD@Bad?5address?$AA@"}
+{"/rva":528320,"/size":0,"/vaddr":4564979648,"@id":"??_R2DNameNode@@8"}
+{"/rva":58848,"/size":1844,"/vaddr":4564510176,"@id":"?getDataIndirectType@UnDecorator@@CA?AVDName@@AEBV2@D0H@Z"}
+{"/rva":70232,"/size":76,"/vaddr":4564521560,"@id":"?getSymbolName@UnDecorator@@CA?AVDName@@XZ"}
+{"/rva":484080,"/size":0,"/vaddr":4564935408,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":115596,"/size":176,"/vaddr":4564566924,"@id":"__lock_fhandle"}
+{"/rva":238192,"/size":80,"/vaddr":4564689520,"@id":"_get_winmajor"}
+{"/rva":297296,"/size":48,"/vaddr":4564748624,"@id":"_swprintf_p_l"}
+{"/rva":193968,"/size":0,"/vaddr":4564645296,"@id":"div"}
+{"/rva":223456,"/size":96,"/vaddr":4564674784,"@id":"scanf_s"}
+{"/rva":223984,"/size":112,"/vaddr":4564675312,"@id":"swscanf_s"}
+{"/rva":320512,"/size":48,"/vaddr":4564771840,"@id":"tmpfile"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":200076,"/size":508,"@id":"__getlocaleinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415788,"/size":316,"@id":"_cftog_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167356,"/size":580,"@id":"_expandlocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292224,"/size":80,"@id":"_set_output_format"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104688,"/size":80,"@id":"calloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194080,"/size":48,"@id":"longjmp"}

@@ -1,0 +1,9 @@
+{"@id":"__dstbias","symbol_ids":["__dstbias"]}
+{"@id":"_fprintf_s_l","symbol_ids":["_fprintf_s_l"]}
+{"@id":"_getdcwd","symbol_ids":["_getdcwd"]}
+{"@id":"_isalnum_l","symbol_ids":["_isalnum_l"]}
+{"@id":"_ismbcdigit","symbol_ids":["_ismbcdigit"]}
+{"@id":"_pow_special","symbol_ids":["_pow_special"]}
+{"@id":"_setmaxstdio","symbol_ids":["_setmaxstdio"]}
+{"@id":"atof","symbol_ids":["atof"]}
+{"@id":"sprintf_s","symbol_ids":["sprintf_s"]}

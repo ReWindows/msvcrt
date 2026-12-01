@@ -1,0 +1,3 @@
+{"@id":"?_Destroy@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ"]}
+{"@id":"?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z","symbol_ids":["?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z"]}
+{"@id":"fputc","symbol_ids":["fputc","putc"]}

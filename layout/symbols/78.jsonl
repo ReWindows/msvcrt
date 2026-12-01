@@ -1,0 +1,16 @@
+{"/rva":48568,"/size":64,"/vaddr":4564499896,"@id":"??0DName@@QEAA@PEBD@Z"}
+{"/rva":492132,"/size":0,"/vaddr":4564943460,"@id":"??_C@_01JOAMLHOP@?9?$AA@"}
+{"/rva":505040,"/size":0,"/vaddr":4564956368,"@id":"??_C@_02PCIJFNDE@?$AN?6?$AA@"}
+{"/rva":499528,"/size":0,"/vaddr":4564950856,"@id":"??_C@_0BH@DNAGHKFM@?$DMprogram?5name?5unknown?$DO?$AA@"}
+{"/rva":46112,"/size":16,"/vaddr":4564497440,"@id":"__CxxFrameHandler2"}
+{"/rva":202960,"/size":1008,"/vaddr":4564654288,"@id":"__free_lc_time"}
+{"/rva":483736,"/size":0,"/vaddr":4564935064,"@id":"__imp_GetModuleHandleW"}
+{"/rva":512912,"/size":0,"/vaddr":4564964240,"@id":"__real@4010000000000000"}
+{"/rva":198220,"/size":208,"/vaddr":4564649548,"@id":"__security_init_cookie"}
+{"/rva":106944,"/size":144,"/vaddr":4564558272,"@id":"_cgets"}
+{"/rva":163232,"/size":0,"/vaddr":4564614560,"@id":"_crtAssertBusy"}
+{"/rva":292304,"/size":16,"/vaddr":4564743632,"@id":"_getmaxstdio"}
+{"/rva":422044,"/size":68,"/vaddr":4564873372,"@id":"_matherr"}
+{"/rva":141504,"/size":16,"/vaddr":4564592832,"@id":"_mbctolower"}
+{"/rva":402576,"/size":96,"/vaddr":4564853904,"@id":"_time32"}
+{"/rva":193952,"/size":0,"/vaddr":4564645280,"@id":"abs"}

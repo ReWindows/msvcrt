@@ -1,0 +1,6 @@
+{"/rva":82048,"/size":108,"/vaddr":4564533376,"@id":"__ExceptionPtrCopyException"}
+{"/rva":574868,"/size":0,"/vaddr":4565026196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":526560,"/size":0,"/vaddr":4564977888,"@id":"__real@3f92e29003c692d9"}
+{"/rva":7680,"/size":208,"/vaddr":4564459008,"@id":"_atodbl_l"}
+{"/rva":346796,"/size":508,"/vaddr":4564798124,"@id":"_ftelli64_nolock"}
+{"/rva":298624,"/size":208,"/vaddr":4564749952,"@id":"_snwscanf_s_l"}

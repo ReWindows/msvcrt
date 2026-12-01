@@ -1,0 +1,15 @@
+{"/rva":493636,"/size":0,"/vaddr":4564944964,"@id":"??_C@_03OPGICMGF@?$HN?8?5?$AA@"}
+{"/rva":515144,"/size":0,"/vaddr":4564966472,"@id":"??_C@_04LAGPAAHP@sinf?$AA@"}
+{"/rva":492104,"/size":0,"/vaddr":4564943432,"@id":"??_C@_08LHJFAFGD@operator?$AA@"}
+{"/rva":582600,"/size":0,"/vaddr":4565033928,"@id":"_CrtLock_Conio_DEBUG"}
+{"/rva":527552,"/size":0,"/vaddr":4564978880,"@id":"__real@3f666666"}
+{"/rva":508904,"/size":0,"/vaddr":4564960232,"@id":"__real@3fddac670561bb4f"}
+{"/rva":244492,"/size":872,"/vaddr":4564695820,"@id":"__wsetargv"}
+{"/rva":256640,"/size":48,"/vaddr":4564707968,"@id":"_cprintf_s"}
+{"/rva":87216,"/size":96,"/vaddr":4564538544,"@id":"_execv"}
+{"/rva":412880,"/size":0,"/vaddr":4564864208,"@id":"_fpclear"}
+{"/rva":103792,"/size":16,"/vaddr":4564555120,"@id":"_heapset"}
+{"/rva":136144,"/size":32,"/vaddr":4564587472,"@id":"_ismbbpunct_l"}
+{"/rva":397040,"/size":164,"/vaddr":4564848368,"@id":"_setsystime"}
+{"/rva":368416,"/size":240,"/vaddr":4564819744,"@id":"_strnicmp_l"}
+{"/rva":381904,"/size":3312,"/vaddr":4564833232,"@id":"wcstok_s"}

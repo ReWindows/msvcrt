@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":368220,"/size":84,"@id":"__ascii_strnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176704,"/size":32,"@id":"_abs64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178640,"/size":8,"@id":"_invalid_parameter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377008,"/size":176,"@id":"strcspn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308656,"/size":48,"@id":"wprintf_s"}

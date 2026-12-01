@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":552,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176736,"/size":1904,"@id":"_assert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103696,"/size":96,"@id":"_heapchk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119424,"/size":12,"@id":"_mktemp_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104768,"/size":80,"@id":"free"}

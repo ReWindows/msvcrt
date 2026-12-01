@@ -1,0 +1,11 @@
+{"/rva":48952,"/size":140,"/vaddr":4564500280,"@id":"??0DName@@QEAA@_K@Z"}
+{"/rva":492016,"/size":0,"/vaddr":4564943344,"@id":"??_C@_07JOMMBBKO@__ptr64?$AA@"}
+{"/rva":586632,"/size":0,"/vaddr":4565037960,"@id":"??_R0?AVDNameStatusNode@@@8"}
+{"/rva":515032,"/size":0,"/vaddr":4564966360,"@id":"__real@3de5e0b2f9a43bb8"}
+{"/rva":512928,"/size":0,"/vaddr":4564964256,"@id":"__real@8000000000000000"}
+{"/rva":115308,"/size":288,"/vaddr":4564566636,"@id":"_setmode_nolock"}
+{"/rva":301280,"/size":48,"/vaddr":4564752608,"@id":"_vfwprintf_p_l"}
+{"/rva":20832,"/size":48,"/vaddr":4564472160,"@id":"_wcstoi64_l"}
+{"/rva":332272,"/size":4652,"/vaddr":4564783600,"@id":"_woutput_p_l"}
+{"/rva":375968,"/size":224,"/vaddr":4564827296,"@id":"memcmp"}
+{"/rva":379104,"/size":208,"/vaddr":4564830432,"@id":"strspn"}

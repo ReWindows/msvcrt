@@ -1,0 +1,8 @@
+{"@id":"_CallSETranslator","symbol_ids":["_CallSETranslator"]}
+{"@id":"_atoldbl_l","symbol_ids":["_atoldbl_l"]}
+{"@id":"_cwprintf_p","symbol_ids":["_cwprintf_p"]}
+{"@id":"_memicmp_l","symbol_ids":["_memicmp_l"]}
+{"@id":"_seterrormode","symbol_ids":["_seterrormode"]}
+{"@id":"_wprintf_p_l","symbol_ids":["_wprintf_p_l"]}
+{"@id":"feof","symbol_ids":["feof"]}
+{"@id":"ferror","symbol_ids":["ferror"]}

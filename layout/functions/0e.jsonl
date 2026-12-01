@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":78688,"/size":12,"@id":"?_CallMemberFunction1@@YAXQEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43656,"/size":56,"@id":"_IsExceptionObjectToBeDestroyed"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154368,"/size":16,"@id":"_mbsnccnt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":560,"@id":"_mbsncpy_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241460,"/size":140,"@id":"_mtdeletelocks"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423952,"/size":496,"@id":"_nextafter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368688,"/size":304,"@id":"_strnicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302880,"/size":64,"@id":"_vsnprintf_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303648,"/size":64,"@id":"_vsprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455552,"/size":1840,"@id":"tan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19184,"/size":48,"@id":"toupper"}

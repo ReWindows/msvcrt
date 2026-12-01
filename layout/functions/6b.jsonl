@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48144,"/size":252,"@id":"??0DName@@QEAA@AEAPEBDD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64848,"/size":16,"@id":"?getLastChar@DNameStatusNode@@UEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172192,"/size":1136,"@id":"__crtGetStringTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175824,"/size":80,"@id":"__pctype_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288128,"/size":32,"@id":"_fgetchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179264,"/size":48,"@id":"_local_unwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230892,"/size":256,"@id":"_safecrt_cfltcvt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466368,"/size":160,"@id":"_setjmpex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309040,"/size":688,"@id":"_wtempnam"}

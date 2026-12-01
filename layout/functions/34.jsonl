@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":173632,"/size":80,"@id":"__onexitinit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137312,"/size":16,"@id":"_ismbckata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304584,"/size":296,"@id":"_vswprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406624,"/size":176,"@id":"_wctime32_s"}

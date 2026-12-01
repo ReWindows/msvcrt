@@ -1,0 +1,4 @@
+{"@id":"__crtCompareStringA","symbol_ids":["__crtCompareStringA"]}
+{"@id":"_mbslen_l","symbol_ids":["_mbslen_l"]}
+{"@id":"_tempnam","symbol_ids":["_tempnam"]}
+{"@id":"_vswprintf","symbol_ids":["_vswprintf","vswprintf"]}

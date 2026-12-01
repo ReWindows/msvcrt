@@ -1,0 +1,13 @@
+{"/rva":49320,"/size":52,"/vaddr":4564500648,"@id":"??0pDNameNode@@QEAA@PEAVDName@@@Z"}
+{"/rva":501860,"/size":0,"/vaddr":4564953188,"@id":"??_C@_03BMMIADDJ@chh?$AA@"}
+{"/rva":503100,"/size":0,"/vaddr":4564954428,"@id":"??_C@_06FKAPCJLB@slovak?$AA@"}
+{"/rva":528848,"/size":0,"/vaddr":4564980176,"@id":"??_R1A@?0A@EA@DNameStatusNode@@8"}
+{"/rva":163232,"/size":0,"/vaddr":4564614560,"@id":"_CrtDbgReport"}
+{"/rva":583088,"/size":0,"/vaddr":4565034416,"@id":"_CrtLock_Setlocale"}
+{"/rva":174276,"/size":28,"/vaddr":4564625604,"@id":"__get_sigabrt"}
+{"/rva":483328,"/size":0,"/vaddr":4564934656,"@id":"__imp_FindFirstFileW"}
+{"/rva":163152,"/size":16,"/vaddr":4564614480,"@id":"_calloc_dbg"}
+{"/rva":107408,"/size":112,"/vaddr":4564558736,"@id":"_cgetws"}
+{"/rva":249264,"/size":52,"/vaddr":4564700592,"@id":"_lock_file2"}
+{"/rva":371088,"/size":160,"/vaddr":4564822416,"@id":"_wcsicmp"}
+{"/rva":316672,"/size":96,"/vaddr":4564768000,"@id":"ftell"}

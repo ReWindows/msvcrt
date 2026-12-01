@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":110768,"/size":784,"@id":"_dup2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402688,"/size":96,"@id":"_time64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300560,"/size":48,"@id":"_vfprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291248,"/size":32,"@id":"fopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6320,"/size":144,"@id":"iscntrl"}

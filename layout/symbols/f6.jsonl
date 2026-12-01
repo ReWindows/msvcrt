@@ -1,0 +1,16 @@
+{"/rva":494168,"/size":0,"/vaddr":4564945496,"@id":"??_C@_07CLGGIAMF@wchar_t?$AA@"}
+{"/rva":63596,"/size":1124,"/vaddr":4564514924,"@id":"?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/rva":213728,"/size":80,"/vaddr":4564665056,"@id":"_FindPESection"}
+{"/rva":391264,"/size":8,"/vaddr":4564842592,"@id":"_W_Getmonths"}
+{"/rva":527512,"/size":0,"/vaddr":4564978840,"@id":"__real@382089d8"}
+{"/rva":515064,"/size":0,"/vaddr":4564966392,"@id":"__real@3ec71de3796cde01"}
+{"/rva":166608,"/size":168,"/vaddr":4564617936,"@id":"__removelocaleref"}
+{"/rva":396160,"/size":528,"/vaddr":4564847488,"@id":"_futime64"}
+{"/rva":34256,"/size":16,"/vaddr":4564485584,"@id":"_getpid"}
+{"/rva":136112,"/size":32,"/vaddr":4564587440,"@id":"_ismbbpunct"}
+{"/rva":117712,"/size":52,"/vaddr":4564569040,"@id":"_ungetwch"}
+{"/rva":252288,"/size":4352,"/vaddr":4564703616,"@id":"_vcprintf_p_l"}
+{"/rva":407552,"/size":48,"/vaddr":4564858880,"@id":"_wstrtime"}
+{"/rva":291584,"/size":160,"/vaddr":4564742912,"@id":"fwprintf"}
+{"/rva":196576,"/size":320,"/vaddr":4564647904,"@id":"rand_s"}
+{"/rva":305216,"/size":32,"/vaddr":4564756544,"@id":"vwprintf"}

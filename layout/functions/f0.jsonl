@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75904,"/size":40,"@id":"?__GetCurrentState@@YAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69552,"/size":240,"@id":"?getString@DName@@QEBAPEADPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165552,"/size":16,"@id":"___setlc_active_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210288,"/size":540,"@id":"__crtMessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86512,"/size":240,"@id":"_execle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29368,"/size":324,"@id":"_findfirst64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136960,"/size":16,"@id":"_ismbcgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151584,"/size":512,"@id":"_mbsnbset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159584,"/size":16,"@id":"_mbsrchr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161072,"/size":256,"@id":"_mbsspn_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304464,"/size":64,"@id":"_vswprintf_c"}

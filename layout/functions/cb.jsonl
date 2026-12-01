@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":198560,"/size":252,"@id":"__crtGetEnvironmentStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413088,"/size":200,"@id":"_fltout2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39720,"/size":1340,"@id":"_stat64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92160,"/size":224,"@id":"_wexeclp"}

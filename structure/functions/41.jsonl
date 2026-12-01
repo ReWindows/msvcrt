@@ -1,0 +1,10 @@
+{"@id":"__BuildCatchObject","symbol_ids":["__BuildCatchObject"]}
+{"@id":"__termcon","symbol_ids":["__termcon"]}
+{"@id":"_cftoe_l","symbol_ids":["_cftoe_l"]}
+{"@id":"_freebuf","symbol_ids":["_freebuf"]}
+{"@id":"_fwrite_nolock","symbol_ids":["_fwrite_nolock"]}
+{"@id":"_ismbbalpha_l","symbol_ids":["_ismbbalpha_l"]}
+{"@id":"_malloc_crt","symbol_ids":["_malloc_crt"]}
+{"@id":"_mbsset","symbol_ids":["_mbsset"]}
+{"@id":"_splitpath_s","symbol_ids":["_splitpath_s"]}
+{"@id":"_vfwprintf_s_l","symbol_ids":["_vfwprintf_s_l"]}

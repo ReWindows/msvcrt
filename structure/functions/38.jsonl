@@ -1,0 +1,8 @@
+{"@id":"??0bad_exception@std@@QEAA@PEBD@Z","symbol_ids":["??0bad_exception@std@@QEAA@PEBD@Z"]}
+{"@id":"_mbsninc_l","symbol_ids":["_mbsninc_l"]}
+{"@id":"_mbsnlen_l","symbol_ids":["_mbsnlen_l"]}
+{"@id":"_putwch_nolock","symbol_ids":["_putwch_nolock"]}
+{"@id":"_strncoll","symbol_ids":["_strncoll"]}
+{"@id":"fscanf_s","symbol_ids":["fscanf_s"]}
+{"@id":"iswcntrl","symbol_ids":["iswcntrl"]}
+{"@id":"putwc","symbol_ids":["putwc"]}

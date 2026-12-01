@@ -1,0 +1,10 @@
+{"/rva":507040,"/size":0,"/vaddr":4564958368,"@id":"??_C@_1BC@FEMKIFH@?$AAD?$AAe?$AAc?$AAe?$AAm?$AAb?$AAe?$AAr?$AA?$AA@"}
+{"/rva":528592,"/size":0,"/vaddr":4564979920,"@id":"??_R1A@?0A@EA@pcharNode@@8"}
+{"/rva":582424,"/size":0,"/vaddr":4565033752,"@id":"_CrtLock_Signal_DEBUG"}
+{"/rva":483032,"/size":0,"/vaddr":4564934360,"@id":"__imp_ReadConsoleInputW"}
+{"/rva":483384,"/size":0,"/vaddr":4564934712,"@id":"__imp_RemoveDirectoryA"}
+{"/rva":136736,"/size":224,"/vaddr":4564588064,"@id":"_ismbcdigit_l"}
+{"/rva":104272,"/size":80,"/vaddr":4564555600,"@id":"_msize"}
+{"/rva":296288,"/size":64,"/vaddr":4564747616,"@id":"_scanf_s_l"}
+{"/rva":126704,"/size":112,"/vaddr":4564578032,"@id":"_wmktemp"}
+{"/rva":314224,"/size":128,"/vaddr":4564765552,"@id":"fputwc"}

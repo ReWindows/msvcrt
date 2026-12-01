@@ -1,0 +1,9 @@
+{"@id":"??0DName@@QEAA@AEAPEBDD@Z","symbol_ids":["??0DName@@QEAA@AEAPEBDD@Z"]}
+{"@id":"?getLastChar@DNameStatusNode@@UEBADXZ","symbol_ids":["?getLastChar@DNameStatusNode@@UEBADXZ"]}
+{"@id":"__crtGetStringTypeW","symbol_ids":["__crtGetStringTypeW"]}
+{"@id":"__pctype_func","symbol_ids":["__pctype_func"]}
+{"@id":"_fgetchar","symbol_ids":["_fgetchar","getchar"]}
+{"@id":"_local_unwind","symbol_ids":["_local_unwind"]}
+{"@id":"_safecrt_cfltcvt","symbol_ids":["_safecrt_cfltcvt"]}
+{"@id":"_setjmpex","symbol_ids":["_setjmpex"]}
+{"@id":"_wtempnam","symbol_ids":["_wtempnam"]}

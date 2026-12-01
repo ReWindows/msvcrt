@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":112912,"/size":44,"@id":"_getche"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141232,"/size":64,"@id":"_mbclen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463612,"/size":20,"@id":"_statfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129168,"/size":192,"@id":"_wopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432448,"/size":608,"@id":"atan"}

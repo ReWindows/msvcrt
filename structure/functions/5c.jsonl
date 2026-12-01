@@ -1,0 +1,9 @@
+{"@id":"__RTDynamicCast","symbol_ids":["__RTDynamicCast"]}
+{"@id":"_fseek_nolock","symbol_ids":["_fseek_nolock"]}
+{"@id":"_ismbbkana_l","symbol_ids":["_ismbbkana_l"]}
+{"@id":"_kbhit_nolock","symbol_ids":["_kbhit_nolock"]}
+{"@id":"_wscanf_l","symbol_ids":["_wscanf_l"]}
+{"@id":"isspace","symbol_ids":["isspace"]}
+{"@id":"memchr","symbol_ids":["memchr"]}
+{"@id":"strxfrm","symbol_ids":["strxfrm"]}
+{"@id":"tanf","symbol_ids":["tanf"]}

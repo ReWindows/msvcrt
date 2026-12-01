@@ -1,0 +1,17 @@
+{"/rva":42176,"/size":0,"/vaddr":4564493504,"@id":"??0bad_cast@@QAE@ABQBD@Z"}
+{"/rva":494192,"/size":0,"/vaddr":4564945520,"@id":"??_C@_07EDHNAJHC@signed?5?$AA@"}
+{"/rva":493928,"/size":0,"/vaddr":4564945256,"@id":"??_C@_0M@DHNBOJMP@extern?5?$CCC?$CC?5?$AA@"}
+{"/rva":78688,"/size":12,"/vaddr":4564530016,"@id":"?_CallMemberFunction1@@YAXQEAX00@Z"}
+{"/rva":582952,"/size":0,"/vaddr":4565034280,"@id":"_CrtLock_Exit_DEBUG"}
+{"/rva":43656,"/size":56,"/vaddr":4564494984,"@id":"_IsExceptionObjectToBeDestroyed"}
+{"/rva":483592,"/size":0,"/vaddr":4564934920,"@id":"__imp_HeapAlloc"}
+{"/rva":518808,"/size":0,"/vaddr":4564970136,"@id":"__real@3e927e4fb7789f5c"}
+{"/rva":154368,"/size":16,"/vaddr":4564605696,"@id":"_mbsnccnt"}
+{"/rva":155984,"/size":560,"/vaddr":4564607312,"@id":"_mbsncpy_s_l"}
+{"/rva":241460,"/size":140,"/vaddr":4564692788,"@id":"_mtdeletelocks"}
+{"/rva":423952,"/size":496,"/vaddr":4564875280,"@id":"_nextafter"}
+{"/rva":368688,"/size":304,"/vaddr":4564820016,"@id":"_strnicoll_l"}
+{"/rva":302880,"/size":64,"/vaddr":4564754208,"@id":"_vsnprintf_c"}
+{"/rva":303648,"/size":64,"/vaddr":4564754976,"@id":"_vsprintf_p_l"}
+{"/rva":455552,"/size":1840,"/vaddr":4564906880,"@id":"tan"}
+{"/rva":19184,"/size":48,"/vaddr":4564470512,"@id":"toupper"}
