@@ -1,11 +1,11 @@
 {"/rva":511280,"/size":0,"/vaddr":4564962608,"@id":"??_C@_02CLFPBFFP@TZ?$AA@"}
 {"/rva":498176,"/size":0,"/vaddr":4564949504,"@id":"??_C@_07LFCOJCAC@__int64?$AA@"}
-{"/rva":199328,"/size":500,"/vaddr":4564650656,"@id":"__C_specific_handler"}
-{"/rva":164016,"/size":0,"/vaddr":4564615344,"@id":"__CppXcptFilter"}
+{"/rva":199344,"/size":500,"/vaddr":4564650672,"@id":"__C_specific_handler"}
+{"/rva":164032,"/size":0,"/vaddr":4564615360,"@id":"__CppXcptFilter"}
 {"/rva":523160,"/size":0,"/vaddr":4564974488,"@id":"__real@00000000"}
 {"/procedure_size":24,"/rva":478325,"/size":24,"/vaddr":4564929653,"@id":"_ftelli64$fin$0"}
 {"/rva":5456,"/size":112,"/vaddr":4564456784,"@id":"_islower_l"}
 {"/rva":156896,"/size":144,"/vaddr":4564608224,"@id":"_mbsnextc_l"}
 {"/procedure_size":12,"/rva":476798,"/size":12,"/vaddr":4564928126,"@id":"`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0"}
-{"/rva":323984,"/size":124,"/vaddr":4564775312,"@id":"ungetwc"}
-{"/procedure_size":481,"/rva":245016,"/size":481,"/vaddr":4564696344,"@id":"wparse_cmdline"}
+{"/rva":324000,"/size":124,"/vaddr":4564775328,"@id":"ungetwc"}
+{"/procedure_size":481,"/rva":245032,"/size":481,"/vaddr":4564696360,"@id":"wparse_cmdline"}

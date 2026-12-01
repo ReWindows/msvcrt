@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43152,"/size":32,"@id":"??1__non_rtti_object@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43136,"/size":32,"@id":"??1__non_rtti_object@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10464,"/size":64,"@id":"_i64toa"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11696,"/size":64,"@id":"_i64tow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":308720,"/size":1856,"@id":"_wpopen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38816,"/size":1040,"@id":"_wstat64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308736,"/size":1856,"@id":"_wpopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38800,"/size":1040,"@id":"_wstat64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476508,"/size":41,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$4"}

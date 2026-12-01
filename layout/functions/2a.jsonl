@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52512,"/size":527,"@id":"FindVITargetTypeInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":68,"@id":"_CRTDLL_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367104,"/size":64,"@id":"__wcsncnt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":68,"@id":"_CRTDLL_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":367120,"/size":64,"@id":"__wcsncnt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116772,"/size":528,"@id":"_alloc_osfhnd"}
 {"/cfg_edges":[],"/instructions":[],"/rva":106940,"/size":200,"@id":"_calloc_impl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24756,"/size":348,"@id":"_mbsrtowcs_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24744,"/size":344,"@id":"_mbsrtowcs_helper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6624,"/size":160,"@id":"isgraph"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13632,"/size":16,"@id":"iswpunct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":297280,"/size":176,"@id":"printf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380288,"/size":368,"@id":"strncpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297296,"/size":176,"@id":"printf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380304,"/size":368,"@id":"strncpy"}
