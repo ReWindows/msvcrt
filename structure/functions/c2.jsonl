@@ -1,6 +1,7 @@
 {"@id":"??_Ebad_cast@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_cast@@UEAAPEAXI@Z"]}
 {"@id":"?doPchar@DName@@AEAAXPEBDH@Z","symbol_ids":["?doPchar@DName@@AEAAXPEBDH@Z"]}
 {"@id":"?getDecoratedName@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getDecoratedName@UnDecorator@@CA?AVDName@@XZ"]}
+{"@id":"_CrtDbgReportWV","symbol_ids":["_CrtDbgReportWV"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
 {"@id":"_get_lc_time","symbol_ids":["_get_lc_time"]}
 {"@id":"_mbsupr_s_l","symbol_ids":["_mbsupr_s_l"]}

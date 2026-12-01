@@ -1,4 +1,6 @@
 {"@id":"?_set_new_handler@@YAP6AH_K@ZP6AH0@Z@Z","symbol_ids":["?_set_new_handler@@YAP6AH_K@ZP6AH0@Z@Z"]}
+{"@id":"__init_collate","symbol_ids":["__init_collate","__init_dummy"]}
+{"@id":"_atol_l","symbol_ids":["_atol_l"]}
 {"@id":"_cwait","symbol_ids":["_cwait"]}
 {"@id":"_cwprintf_p_l","symbol_ids":["_cwprintf_p_l"]}
 {"@id":"_handle_error","symbol_ids":["_handle_error"]}

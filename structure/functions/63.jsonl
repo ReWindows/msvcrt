@@ -1,4 +1,5 @@
 {"@id":"?length@DNameStatusNode@@UEBAHXZ","symbol_ids":["?length@DNameStatusNode@@UEBAHXZ"]}
+{"@id":"_CrtReportBlockType","symbol_ids":["_CrtReportBlockType"]}
 {"@id":"__chkstk","symbol_ids":["__chkstk","_alloca_probe"]}
 {"@id":"__getgmtimebuf","symbol_ids":["__getgmtimebuf"]}
 {"@id":"_get_osver","symbol_ids":["_get_osver"]}

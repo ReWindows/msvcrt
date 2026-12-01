@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":76508,"/size":68,"@id":"?__SetUnwindTryBlock@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44492,"/size":52,"@id":"?_inconsistency@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157184,"/size":16,"@id":"_mbsnicoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377088,"/size":112,"@id":"_wcsncoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":16,"@id":"iswlower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":386176,"/size":112,"@id":"wcsstr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84940,"/size":68,"@id":"?__SetUnwindTryBlock@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45120,"/size":64,"@id":"?_inconsistency@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85144,"/size":630,"@id":"BuildCatchObjectHelperInternal<__FrameHandler4>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174256,"/size":16,"@id":"_CrtIsMemoryBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168224,"/size":16,"@id":"_mbsnicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391184,"/size":112,"@id":"_wcsncoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13952,"/size":32,"@id":"iswlower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400368,"/size":112,"@id":"wcsstr"}

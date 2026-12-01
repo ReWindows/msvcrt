@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":397648,"/size":36,"@id":"_Wcsftime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176416,"/size":16,"@id":"__pwctype_func"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140016,"/size":160,"@id":"_mbbtype_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153168,"/size":560,"@id":"_mbsncat_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299200,"/size":48,"@id":"_sprintf_p_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":408368,"/size":1130,"@id":"_tzset_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184704,"/size":48,"@id":"_umask"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192992,"/size":160,"@id":"abort"}
+{"/cfg_edges":[],"/instructions":[],"/rva":484816,"/size":96,"@id":"_CallSettingFrameEncoded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411824,"/size":36,"@id":"_Wcsftime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188208,"/size":16,"@id":"__pwctype_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150928,"/size":160,"@id":"_mbbtype_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164176,"/size":576,"@id":"_mbsncat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312064,"/size":48,"@id":"_sprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":422576,"/size":1130,"@id":"_tzset_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196640,"/size":48,"@id":"_umask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204976,"/size":160,"@id":"abort"}

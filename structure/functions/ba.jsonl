@@ -5,4 +5,3 @@
 {"@id":"_vsnprintf_s_l","symbol_ids":["_vsnprintf_s_l"]}
 {"@id":"_wgetenv_helper_nolock","symbol_ids":["_wgetenv_helper_nolock"]}
 {"@id":"_y0","symbol_ids":["_y0"]}
-{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$6","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$6"]}

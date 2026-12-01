@@ -6,3 +6,4 @@
 {"@id":"_onexit","symbol_ids":["_onexit"]}
 {"@id":"_rmtmp","symbol_ids":["_rmtmp"]}
 {"@id":"_strtoul_l","symbol_ids":["_strtoul_l"]}
+{"@id":"`__FrameHandler4::CxxCallCatchBlock'::`1'::filt$0","symbol_ids":["`__FrameHandler4::CxxCallCatchBlock'::`1'::filt$0"]}

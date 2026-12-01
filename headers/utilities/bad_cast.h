@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from msvcrt.dll by Windissect. 10 member(s).
+// Reconstructed from msvcrt.dll by Windissect. 11 member(s).
 class bad_cast {
 public:
     // Category: Ctor | Source: PE Export
@@ -16,6 +16,10 @@ public:
     // Category: Dtor | Source: PE Export
     // Symbol: ??1bad_cast@@UEAA@XZ
     virtual ~bad_cast();
+protected:
+    // Category: Method | Source: PE Export
+    // Symbol: ?_Doraise@bad_cast@@MEBAXXZ
+    virtual void _Doraise() const;
 private:
     // Category: Ctor | Source: PE Export
     // Symbol: ??0bad_cast@@AAE@PBQBD@Z

@@ -1,6 +1,6 @@
-{"@id":"??$reset@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z","symbol_ids":["??$reset@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z"]}
 {"@id":"??YDName@@QEAAAEAV0@AEBV0@@Z","symbol_ids":["??YDName@@QEAAAEAV0@AEBV0@@Z"]}
 {"@id":"?_CallCopyCtor@__ExceptionPtr@@AEBAXPEAX0_KQEBU_s_CatchableType@@@Z","symbol_ids":["?_CallCopyCtor@__ExceptionPtr@@AEBAXPEAX0_KQEBU_s_CatchableType@@@Z"]}
+{"@id":"_CrtSetDumpClient","symbol_ids":["_CrtSetDumpClient"]}
 {"@id":"__init_numeric","symbol_ids":["__init_numeric"]}
 {"@id":"_copysignf","symbol_ids":["_copysignf"]}
 {"@id":"_isctype_l","symbol_ids":["_isctype_l"]}

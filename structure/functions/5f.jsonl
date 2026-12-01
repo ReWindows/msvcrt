@@ -15,3 +15,4 @@
 {"@id":"_strnset","symbol_ids":["_strnset"]}
 {"@id":"_vsprintf_s_l","symbol_ids":["_vsprintf_s_l"]}
 {"@id":"memmove_s","symbol_ids":["memmove_s"]}
+{"@id":"utime","symbol_ids":["utime"]}

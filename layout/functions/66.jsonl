@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":145040,"/size":512,"@id":"_mbsicmp_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250288,"/size":2640,"@id":"_vcprintf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248192,"/size":244,"@id":"_wcwild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478357,"/size":41,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385152,"/size":32,"@id":"wcslen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155984,"/size":512,"@id":"_mbsicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262688,"/size":2668,"@id":"_vcprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260592,"/size":244,"@id":"_wcwild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493905,"/size":41,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399296,"/size":48,"@id":"wcslen"}

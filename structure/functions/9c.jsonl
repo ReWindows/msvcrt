@@ -1,5 +1,6 @@
 {"@id":"??1type_info@@UEAA@XZ","symbol_ids":["??1type_info@@UEAA@XZ"]}
 {"@id":"?__ExceptionPtrCreate@@YAXPEAX@Z","symbol_ids":["?__ExceptionPtrCreate@@YAXPEAX@Z","__ExceptionPtrCreate"]}
+{"@id":"_CrtSetDbgBlockType","symbol_ids":["_CrtSetDbgBlockType"]}
 {"@id":"_ismbcprint_l","symbol_ids":["_ismbcprint_l"]}
 {"@id":"_ld12tod","symbol_ids":["_ld12tod"]}
 {"@id":"_wsplitpath_s","symbol_ids":["_wsplitpath_s"]}

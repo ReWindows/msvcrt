@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45788,"/size":84,"@id":"_CreateFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53912,"/size":84,"@id":"_CreateFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174288,"/size":32,"@id":"_CrtIsValidPointer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":16,"@id":"__toascii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9312,"/size":240,"@id":"_ecvt_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137328,"/size":96,"@id":"_ismbckata_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301504,"/size":60,"@id":"sscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9376,"/size":240,"@id":"_ecvt_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485536,"/size":32,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148240,"/size":96,"@id":"_ismbckata_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314416,"/size":60,"@id":"sscanf"}

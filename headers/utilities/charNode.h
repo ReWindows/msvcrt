@@ -10,7 +10,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?getString@charNode@@UEBAPEADPEADH@Z
     virtual char * getString(char *, int) const;
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?length@charNode@@UEBAHXZ
     virtual int length() const;
 };

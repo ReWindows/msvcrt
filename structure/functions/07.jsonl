@@ -1,4 +1,5 @@
 {"@id":"??$_Resetp@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z","symbol_ids":["??$_Resetp@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z"]}
+{"@id":"_CrtDbgReportW","symbol_ids":["_CrtDbgReportW"]}
 {"@id":"_cscanf_s","symbol_ids":["_cscanf_s"]}
 {"@id":"_findfirsti64","symbol_ids":["_findfirsti64"]}
 {"@id":"_stdin_input_s","symbol_ids":["_stdin_input_s"]}

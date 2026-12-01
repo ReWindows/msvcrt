@@ -1,4 +1,6 @@
+{"@id":"?ExecutionInCatch@__FrameHandler4@@SA_NPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@@Z","symbol_ids":["?ExecutionInCatch@__FrameHandler4@@SA_NPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@@Z"]}
 {"@id":"?getEnumType@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getEnumType@UnDecorator@@CA?AVDName@@XZ"]}
+{"@id":"__std_terminate","symbol_ids":["__std_terminate"]}
 {"@id":"__strgtold12_decimal_point","symbol_ids":["__strgtold12_decimal_point"]}
 {"@id":"_cgets_s$fin$0","symbol_ids":["_cgets_s$fin$0","_cputs$fin$0","_cputws$fin$0"]}
 {"@id":"_fscanf_l","symbol_ids":["_fscanf_l"]}

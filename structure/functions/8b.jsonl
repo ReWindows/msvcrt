@@ -6,4 +6,5 @@
 {"@id":"_strnicoll","symbol_ids":["_strnicoll"]}
 {"@id":"_woutput_s_l","symbol_ids":["_woutput_s_l"]}
 {"@id":"_wtof","symbol_ids":["_wtof"]}
+{"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$7","symbol_ids":["`__ExceptionPtr::_CurrentException'::`1'::catch$7"]}
 {"@id":"strcpy_s","symbol_ids":["strcpy_s"]}

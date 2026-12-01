@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":79248,"/size":44,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207884,"/size":169,"@id":"GetLcidFromLangCountry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":467488,"/size":36,"@id":"_clrfp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28336,"/size":224,"@id":"_getdiskfree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":373540,"/size":527,"@id":"_strupr_s_l_stat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479777,"/size":27,"@id":"_wperror$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478143,"/size":37,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319840,"/size":156,"@id":"fwrite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48656,"/size":48,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219996,"/size":169,"@id":"GetLcidFromLangCountry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481828,"/size":36,"@id":"_clrfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29008,"/size":224,"@id":"_getdiskfree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387588,"/size":534,"@id":"_strupr_s_l_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495343,"/size":27,"@id":"_wperror$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493681,"/size":47,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333808,"/size":156,"@id":"fwrite"}

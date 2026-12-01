@@ -17,6 +17,21 @@ pub struct DebugMallocator_int { _opaque: [u8; 0] }
 pub struct ExceptionPtr { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct FH4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FH4_HandlerMap4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FH4_TryBlockMap4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FH4_UWMap4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct FrameHandler4 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct HeapManager { _opaque: [u8; 0] }
 
 #[repr(C)]

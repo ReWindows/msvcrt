@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":200,"@id":"_CxxThrowException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395488,"/size":416,"@id":"_W_Getdays_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104720,"/size":400,"@id":"_heapwalk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":431472,"/size":416,"@id":"_j1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":301376,"/size":64,"@id":"_sscanf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214288,"/size":192,"@id":"_vsnprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360480,"/size":3904,"@id":"_winput_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":293568,"/size":112,"@id":"fopen_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51880,"/size":364,"@id":"?GetRangeOfTrysToCheck@__FrameHandler4@@SA?AU?$pair@Viterator@TryBlockMap4@FH4@@V123@@std@@AEAVTryBlockMap4@FH4@@HPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@5@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45824,"/size":208,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409664,"/size":416,"@id":"_W_Getdays_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115472,"/size":400,"@id":"_heapwalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445760,"/size":416,"@id":"_j1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314288,"/size":64,"@id":"_sscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226544,"/size":192,"@id":"_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374464,"/size":3904,"@id":"_winput_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306384,"/size":112,"@id":"fopen_s"}

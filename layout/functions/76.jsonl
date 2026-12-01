@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65016,"/size":120,"@id":"?getLastChar@DName@@QEBADXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470016,"/size":12,"@id":"RtlUnwindEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46036,"/size":36,"@id":"_SetImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396336,"/size":16,"@id":"_W_Gettnames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":341172,"/size":64,"@id":"_ftbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179936,"/size":208,"@id":"_lsearch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96880,"/size":16,"@id":"_wspawnvp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91784,"/size":128,"@id":"?GetHandlerSearchState@__FrameHandler4@@SAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91912,"/size":164,"@id":"?ReadEntry@UWMap4@FH4@@AEAAXPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93056,"/size":48,"@id":"?_Doraise@bad_typeid@@MEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73176,"/size":152,"@id":"?getLastChar@DName@@QEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54160,"/size":36,"@id":"_SetImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410512,"/size":16,"@id":"_W_Gettnames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355140,"/size":64,"@id":"_ftbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191856,"/size":208,"@id":"_lsearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107456,"/size":16,"@id":"_wspawnvp"}

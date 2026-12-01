@@ -2,7 +2,7 @@
 {"@id":"?getArgumentList@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getArgumentList@UnDecorator@@CA?AVDName@@XZ"]}
 {"@id":"_decode_pointer","symbol_ids":["_decode_pointer"]}
 {"@id":"_ismbbkprint","symbol_ids":["_ismbbkprint"]}
-{"@id":"_itow","symbol_ids":["_itow","_ltow"]}
+{"@id":"_itow","symbol_ids":["_itow"]}
 {"@id":"_mbctombb_l","symbol_ids":["_mbctombb_l"]}
 {"@id":"_mbsbtype_l","symbol_ids":["_mbsbtype_l"]}
 {"@id":"_set_sbh_threshold","symbol_ids":["_set_sbh_threshold"]}

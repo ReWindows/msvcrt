@@ -1,8 +1,10 @@
 {"@id":"??0pDNameNode@@QEAA@PEAVDName@@@Z","symbol_ids":["??0pDNameNode@@QEAA@PEAVDName@@@Z"]}
+{"@id":"_CrtDbgReport","symbol_ids":["_CrtDbgReport"]}
 {"@id":"__get_sigabrt","symbol_ids":["__get_sigabrt"]}
 {"@id":"_calloc_dbg","symbol_ids":["_calloc_dbg"]}
 {"@id":"_cftof2_l","symbol_ids":["_cftof2_l"]}
 {"@id":"_cgetws","symbol_ids":["_cgetws"]}
 {"@id":"_lock_file2","symbol_ids":["_lock_file2"]}
 {"@id":"_wcsicmp","symbol_ids":["_wcsicmp"]}
+{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$13","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$13"]}
 {"@id":"ftell","symbol_ids":["ftell"]}

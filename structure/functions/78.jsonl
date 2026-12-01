@@ -4,9 +4,10 @@
 {"@id":"__free_lc_time","symbol_ids":["__free_lc_time"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
 {"@id":"_cgets","symbol_ids":["_cgets"]}
+{"@id":"_crtAssertBusy","symbol_ids":["_crtAssertBusy","_crtBreakAlloc"]}
 {"@id":"_getmaxstdio","symbol_ids":["_getmaxstdio"]}
 {"@id":"_matherr","symbol_ids":["_matherr"]}
 {"@id":"_mbctolower","symbol_ids":["_mbctolower"]}
 {"@id":"_time32","symbol_ids":["_time32"]}
-{"@id":"abs","symbol_ids":["abs","labs"]}
+{"@id":"abs","symbol_ids":["abs"]}
 {"@id":"getSystemCP","symbol_ids":["getSystemCP"]}

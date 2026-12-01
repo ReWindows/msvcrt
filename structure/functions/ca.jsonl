@@ -2,3 +2,4 @@
 {"@id":"_tsopen_nolock","symbol_ids":["_tsopen_nolock"]}
 {"@id":"_wfltin2","symbol_ids":["_wfltin2"]}
 {"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$1","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::dtor$1"]}
+{"@id":"`__FrameHandler4::CxxCallCatchBlock'::`1'::fin$1","symbol_ids":["`__FrameHandler4::CxxCallCatchBlock'::`1'::fin$1"]}

@@ -1,8 +1,9 @@
+{"@id":"?GetEstablisherFrame@__FrameHandler4@@SAPEA_KPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@0@Z","symbol_ids":["?GetEstablisherFrame@__FrameHandler4@@SAPEA_KPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@0@Z"]}
 {"@id":"LanguageEnumProc","symbol_ids":["LanguageEnumProc"]}
 {"@id":"__isascii","symbol_ids":["__isascii"]}
 {"@id":"__mtold12","symbol_ids":["__mtold12"]}
 {"@id":"_freeptd","symbol_ids":["_freeptd"]}
 {"@id":"_get_current_locale$fin$0","symbol_ids":["_get_current_locale$fin$0"]}
 {"@id":"_mbsnicoll_l","symbol_ids":["_mbsnicoll_l"]}
-{"@id":"_wtoi_l","symbol_ids":["_wtoi_l","_wtol_l"]}
+{"@id":"_wtoi_l","symbol_ids":["_wtoi_l"]}
 {"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$2","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::dtor$2"]}

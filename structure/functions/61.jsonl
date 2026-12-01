@@ -1,3 +1,4 @@
+{"@id":"_CrtIsValidHeapPointer","symbol_ids":["_CrtIsValidHeapPointer"]}
 {"@id":"_XcptFilter","symbol_ids":["_XcptFilter"]}
 {"@id":"__crtsetenv","symbol_ids":["__crtsetenv"]}
 {"@id":"_spawnlpe","symbol_ids":["_spawnlpe"]}
