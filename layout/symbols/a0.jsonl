@@ -3,7 +3,7 @@
 {"/rva":545152,"/size":0,"/vaddr":6442996096,"@id":"??_C@_0L@PLDJKEIL@english?9us@"}
 {"/rva":636532,"/size":0,"/vaddr":6443087476,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l1-1-0"}
 {"/rva":525392,"/size":0,"/vaddr":6442976336,"@id":"__imp_VirtualAlloc"}
-{"/rva":646592,"/size":0,"/vaddr":6443097536,"@id":"__lc_time_curr"}
+{"/rva":647296,"/size":0,"/vaddr":6443098240,"@id":"__lc_time_curr"}
 {"/rva":562028,"/size":0,"/vaddr":6443012972,"@id":"__real@3d2aaaab"}
 {"/procedure_size":3856,"/rva":305256,"/size":3856,"/vaddr":6442756200,"@id":"_cprinput_s_l#1"}
 {"/rva":9952,"/size":256,"/vaddr":6442460896,"@id":"_fcvt_s"}
