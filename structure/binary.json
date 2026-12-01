@@ -6,8 +6,8 @@
   "file": "msvcrt.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "DB24AA25FE8A74573848B529DB066374",
+  "pdb_guid": "9369C8AACB858059617532C7B288AFD0",
   "pdb_name": "msvcrt.pdb",
-  "sha256": "8c23355b8e55b60c5edd7629841893a9248208903782696636b29d4ff63f0dee",
-  "timestamp": "3375674334"
+  "sha256": "a50e7e2c548226e4de1dd801578920db40c8662c724c23b7a9b0adc72561d419",
+  "timestamp": "76080718"
 }
