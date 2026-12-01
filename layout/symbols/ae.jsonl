@@ -8,6 +8,6 @@
 {"/rva":516872,"/size":0,"/vaddr":4564968200,"@id":"__real@3fb70c3192d751c2"}
 {"/rva":7904,"/size":208,"/vaddr":4564459232,"@id":"_atoflt_l"}
 {"/rva":474336,"/size":96,"/vaddr":4564925664,"@id":"_get_fpsr"}
-{"/rva":157056,"/size":432,"/vaddr":4564608384,"@id":"_mbsnicmp_l"}
+{"/rva":157088,"/size":432,"/vaddr":4564608416,"@id":"_mbsnicmp_l"}
 {"/rva":404480,"/size":304,"/vaddr":4564855808,"@id":"_strtime_s"}
 {"/rva":28672,"/size":16,"/vaddr":4564480000,"@id":"_wfindfirst"}

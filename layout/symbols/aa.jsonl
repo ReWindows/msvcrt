@@ -4,9 +4,9 @@
 {"/rva":505816,"/size":0,"/vaddr":4564957144,"@id":"??_C@_0BB@MEIMBEDG@american?9english?$AA@"}
 {"/rva":503776,"/size":0,"/vaddr":4564955104,"@id":"??_C@_0CF@GOGNBNAK@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Lib@"}
 {"/rva":530520,"/size":0,"/vaddr":4564981848,"@id":"__real@3f9ab0f4f80a0acf"}
-{"/procedure_size":23,"/rva":477110,"/size":23,"/vaddr":4564928438,"@id":"_filelength$fin$0"}
+{"/procedure_size":23,"/rva":477378,"/size":23,"/vaddr":4564928706,"@id":"_filelength$fin$0"}
 {"/rva":395824,"/size":80,"/vaddr":4564847152,"@id":"_get_timezone"}
 {"/rva":405064,"/size":56,"/vaddr":4564856392,"@id":"_isindst"}
-{"/rva":143952,"/size":16,"/vaddr":4564595280,"@id":"_mbscoll"}
-{"/rva":306528,"/size":32,"/vaddr":4564757856,"@id":"_vwprintf_p"}
+{"/rva":143984,"/size":16,"/vaddr":4564595312,"@id":"_mbscoll"}
+{"/rva":307008,"/size":32,"/vaddr":4564758336,"@id":"_vwprintf_p"}
 {"/rva":474432,"/size":0,"/vaddr":4564925760,"@id":"memcpy"}

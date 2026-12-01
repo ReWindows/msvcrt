@@ -4,11 +4,11 @@
 {"/rva":508056,"/size":0,"/vaddr":4564959384,"@id":"??_C@_0CB@GNHNIELH@R6018?$AN?6?9?5unexpected?5heap?5error?$AN?6@"}
 {"/rva":506064,"/size":0,"/vaddr":4564957392,"@id":"??_C@_0M@OLDPFKHI@english?9can?$AA@"}
 {"/rva":46576,"/size":48,"/vaddr":4564497904,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
-{"/procedure_size":172,"/rva":208640,"/size":172,"/vaddr":4564659968,"@id":"GetLcidFromLangCountry"}
+{"/procedure_size":172,"/rva":208656,"/size":172,"/vaddr":4564659984,"@id":"GetLcidFromLangCountry"}
 {"/rva":578816,"/size":0,"/vaddr":4565030144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
 {"/rva":488288,"/size":0,"/vaddr":4564939616,"@id":"__imp_GetSystemTimeAsFileTime"}
 {"/rva":465648,"/size":36,"/vaddr":4564916976,"@id":"_clrfp"}
 {"/rva":28416,"/size":224,"/vaddr":4564479744,"@id":"_getdiskfree"}
 {"/procedure_size":526,"/rva":371380,"/size":526,"/vaddr":4564822708,"@id":"_strupr_s_l_stat"}
-{"/procedure_size":27,"/rva":477992,"/size":27,"/vaddr":4564929320,"@id":"_wperror$fin$0"}
-{"/rva":318960,"/size":168,"/vaddr":4564770288,"@id":"fwrite"}
+{"/procedure_size":27,"/rva":478038,"/size":27,"/vaddr":4564929366,"@id":"_wperror$fin$0"}
+{"/rva":319088,"/size":168,"/vaddr":4564770416,"@id":"fwrite"}

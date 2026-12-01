@@ -4,5 +4,5 @@
 {"/rva":550208,"/size":0,"/vaddr":4565001536,"@id":"_CTA2?AVbad_exception@std@@"}
 {"/rva":487520,"/size":0,"/vaddr":4564938848,"@id":"__imp_GetDriveTypeW"}
 {"/rva":531144,"/size":0,"/vaddr":4564982472,"@id":"__real@3e48cc5a847e6cec"}
-{"/procedure_size":25,"/rva":476254,"/size":25,"/vaddr":4564927582,"@id":"__unDNameEx$fin$0"}
-{"/rva":124192,"/size":52,"/vaddr":4564575520,"@id":"_putch"}
+{"/procedure_size":25,"/rva":476262,"/size":25,"/vaddr":4564927590,"@id":"__unDNameEx$fin$0"}
+{"/rva":124224,"/size":52,"/vaddr":4564575552,"@id":"_putch"}
