@@ -6,7 +6,7 @@
 {"/rva":70352,"/size":80,"/vaddr":4564521680,"@id":"?getString@DNameStatusNode@@UEBAPEADPEADH@Z"}
 {"/rva":587536,"/size":0,"/vaddr":4565038864,"@id":"_CrtLock_Stdout"}
 {"/procedure_size":272,"/rva":479209,"/size":272,"/vaddr":4564930537,"@id":"__CxxCallCatchBlock$filt$0"}
-{"/rva":613216,"/size":0,"/vaddr":4565064544,"@id":"_bufin"}
+{"/rva":613248,"/size":0,"/vaddr":4565064576,"@id":"_bufin"}
 {"/procedure_size":40,"/rva":481700,"/size":40,"/vaddr":4564933028,"@id":"_rmtmp$fin$0"}
 {"/rva":18080,"/size":48,"/vaddr":4564469408,"@id":"_strtol_l"}
 {"/rva":378048,"/size":16,"/vaddr":4564829376,"@id":"_wcslwr_s"}

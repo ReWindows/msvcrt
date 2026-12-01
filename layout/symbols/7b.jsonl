@@ -4,7 +4,7 @@
 {"/rva":238624,"/size":80,"/vaddr":4564689952,"@id":"_get_osplatform"}
 {"/rva":157952,"/size":368,"/vaddr":4564609280,"@id":"_mbsnset_l"}
 {"/rva":161744,"/size":288,"/vaddr":4564613072,"@id":"_mbsstr_l"}
-{"/rva":612256,"/size":0,"/vaddr":4565063584,"@id":"_stdbuf"}
+{"/rva":612272,"/size":0,"/vaddr":4565063600,"@id":"_stdbuf"}
 {"/procedure_size":25,"/rva":481346,"/size":25,"/vaddr":4564932674,"@id":"_wgetenv_s$fin$0"}
 {"/rva":313072,"/size":56,"/vaddr":4564764400,"@id":"_wtmpnam"}
 {"/rva":18236,"/size":68,"/vaddr":4564469564,"@id":"strtolX"}
