@@ -6,6 +6,6 @@
 {"@id":"_safecrt_fassign","symbol_ids":["_safecrt_fassign"]}
 {"@id":"_strlwr_s","symbol_ids":["_strlwr_s"]}
 {"@id":"_write","symbol_ids":["_write"]}
-{"@id":"fgets$fin$0","symbol_ids":["fgets$fin$0","fgetws$fin$0"]}
+{"@id":"fgets$fin$0","symbol_ids":["fgets$fin$0"]}
 {"@id":"rewind","symbol_ids":["rewind"]}
 {"@id":"vscan_fn#1","symbol_ids":["vscan_fn"]}

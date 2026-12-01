@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":267584,"/size":208,"@id":"__initstdio"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4512,"/size":256,"@id":"_atof_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184012,"/size":177,"@id":"_copytlocinfo_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394400,"/size":112,"@id":"_strnicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10816,"/size":32,"@id":"_ui64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":264640,"/size":208,"@id":"__initstdio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":256,"@id":"_atof_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181260,"/size":177,"@id":"_copytlocinfo_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391744,"/size":112,"@id":"_strnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10592,"/size":32,"@id":"_ui64toa"}

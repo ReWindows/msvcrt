@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":16,"@id":"?length@charNode@@UEBAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501392,"/size":144,"@id":"_ctrlfp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115064,"/size":936,"@id":"_dospawn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392784,"/size":16,"@id":"strcoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85680,"/size":16,"@id":"?length@charNode@@UEBAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498880,"/size":144,"@id":"_ctrlfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113392,"/size":972,"@id":"_dospawn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390192,"/size":16,"@id":"strcoll"}

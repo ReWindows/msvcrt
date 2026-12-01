@@ -5,6 +5,5 @@
 {"@id":"_mbsnbcat_s","symbol_ids":["_mbsnbcat_s"]}
 {"@id":"_spawnve","symbol_ids":["_spawnve"]}
 {"@id":"_wsetlocale","symbol_ids":["_wsetlocale"]}
-{"@id":"atol","symbol_ids":["atol"]}
 {"@id":"cosf","symbol_ids":["cosf"]}
 {"@id":"strlen","symbol_ids":["strlen"]}

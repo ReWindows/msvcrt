@@ -3,6 +3,5 @@
 {"@id":"_mbsncat_l","symbol_ids":["_mbsncat_l"]}
 {"@id":"_popen","symbol_ids":["_popen"]}
 {"@id":"_snprintf_l","symbol_ids":["_snprintf_l"]}
-{"@id":"_wtol","symbol_ids":["_wtol"]}
 {"@id":"clearerr","symbol_ids":["clearerr"]}
 {"@id":"fread","symbol_ids":["fread"]}

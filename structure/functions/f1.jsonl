@@ -7,4 +7,3 @@
 {"@id":"_tzset_nolock$fin$0","symbol_ids":["_tzset_nolock$fin$0"]}
 {"@id":"_wexecl","symbol_ids":["_wexecl"]}
 {"@id":"_wgetenv_s","symbol_ids":["_wgetenv_s"]}
-{"@id":"write_multi_char#2","symbol_ids":["write_multi_char"]}

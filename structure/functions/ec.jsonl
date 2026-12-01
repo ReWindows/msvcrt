@@ -4,4 +4,3 @@
 {"@id":"_strcoll_l","symbol_ids":["_strcoll_l"]}
 {"@id":"_wfdopen","symbol_ids":["_wfdopen"]}
 {"@id":"vprintf_helper$fin$0","symbol_ids":["vprintf_helper$fin$0","vwprintf_helper$fin$0"]}
-{"@id":"write_multi_char#3","symbol_ids":["write_multi_char"]}
