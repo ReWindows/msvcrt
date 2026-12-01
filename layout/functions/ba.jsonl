@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":416276,"/size":36,"@id":"_cftoe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417100,"/size":28,"@id":"_cftof"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137808,"/size":96,"@id":"_ismbcsymbol_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106696,"/size":136,"@id":"_realloc_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":305056,"/size":368,"@id":"_vsnprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137792,"/size":96,"@id":"_ismbcsymbol_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106680,"/size":136,"@id":"_realloc_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304944,"/size":368,"@id":"_vsnprintf_s_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187576,"/size":216,"@id":"_wgetenv_helper_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429616,"/size":400,"@id":"_y0"}

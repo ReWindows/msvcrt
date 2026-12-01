@@ -6,7 +6,7 @@
 {"/rva":83008,"/size":64,"/vaddr":4564534336,"@id":"__ExceptionPtrCopy"}
 {"/rva":487752,"/size":0,"/vaddr":4564939080,"@id":"__imp_LoadLibraryExW"}
 {"/rva":166452,"/size":156,"/vaddr":4564617780,"@id":"__lc_lctostr"}
-{"/procedure_size":2018,"/rva":121416,"/size":2018,"/vaddr":4564572744,"@id":"_tsopen_nolock"}
+{"/procedure_size":2018,"/rva":121400,"/size":2018,"/vaddr":4564572728,"@id":"_tsopen_nolock"}
 {"/rva":418464,"/size":220,"/vaddr":4564869792,"@id":"_wfltin2"}
-{"/procedure_size":12,"/rva":476542,"/size":12,"/vaddr":4564927870,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$1"}
+{"/procedure_size":12,"/rva":476496,"/size":12,"/vaddr":4564927824,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$1"}
 {"/rva":487920,"/size":0,"/vaddr":4564939248,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

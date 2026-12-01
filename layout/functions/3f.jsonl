@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":370240,"/size":80,"@id":"__ascii_strnicmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177168,"/size":32,"@id":"_abs64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179088,"/size":12,"@id":"_invalid_parameter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240072,"/size":370,"@id":"doexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239976,"/size":370,"@id":"doexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379056,"/size":176,"@id":"strcspn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310576,"/size":48,"@id":"wprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310464,"/size":48,"@id":"wprintf_s"}

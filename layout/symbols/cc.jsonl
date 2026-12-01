@@ -5,12 +5,12 @@
 {"/rva":85056,"/size":0,"/vaddr":4564536384,"@id":"??_E?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z"}
 {"/rva":607592,"/size":0,"/vaddr":4565058920,"@id":"__onexitbegin"}
 {"/rva":523164,"/size":0,"/vaddr":4564974492,"@id":"__real@3585fdf4"}
-{"/rva":240528,"/size":16,"/vaddr":4564691856,"@id":"_encode_pointer"}
-{"/rva":114944,"/size":16,"/vaddr":4564566272,"@id":"_fstati64"}
-{"/rva":136848,"/size":16,"/vaddr":4564588176,"@id":"_ismbcalpha"}
-{"/procedure_size":25,"/rva":478007,"/size":25,"/vaddr":4564929335,"@id":"_wgetenv$fin$0"}
+{"/rva":240448,"/size":16,"/vaddr":4564691776,"@id":"_encode_pointer"}
+{"/rva":114928,"/size":16,"/vaddr":4564566256,"@id":"_fstati64"}
+{"/rva":136832,"/size":16,"/vaddr":4564588160,"@id":"_ismbcalpha"}
+{"/procedure_size":25,"/rva":477994,"/size":25,"/vaddr":4564929322,"@id":"_wgetenv$fin$0"}
 {"/procedure_size":81,"/rva":479216,"/size":81,"/vaddr":4564930544,"@id":"`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''"}
 {"/procedure_size":731,"/rva":406988,"/size":731,"/vaddr":4564858316,"@id":"cvtdate"}
 {"/rva":440176,"/size":1096,"/vaddr":4564891504,"@id":"sin"}
-{"/rva":303548,"/size":196,"/vaddr":4564754876,"@id":"vwprintf_helper"}
-{"/procedure_size":85,"/rva":248912,"/size":85,"/vaddr":4564700240,"@id":"wadd"}
+{"/rva":303468,"/size":196,"/vaddr":4564754796,"@id":"vwprintf_helper"}
+{"/procedure_size":85,"/rva":248832,"/size":85,"/vaddr":4564700160,"@id":"wadd"}

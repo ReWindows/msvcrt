@@ -4,8 +4,8 @@
 {"/rva":508240,"/size":0,"/vaddr":4564959568,"@id":"??_C@_0DF@IBLNNAIG@R6026?$AN?6?9?5not?5enough?5space?5for?5st@"}
 {"/rva":506208,"/size":0,"/vaddr":4564957536,"@id":"??_C@_0L@HJCCDMNC@english?9uk?$AA@"}
 {"/rva":550272,"/size":0,"/vaddr":4565001600,"@id":"_CT??_R0?AVexception@@@8??0exception@@QEAA@AEBV0@@Z24"}
-{"/rva":589520,"/size":0,"/vaddr":4565040848,"@id":"_CrtLock_Iobscan_DEBUG"}
+{"/rva":588272,"/size":0,"/vaddr":4565039600,"@id":"_CrtLock_Iobscan_DEBUG"}
 {"/rva":10720,"/size":32,"/vaddr":4564462048,"@id":"_ultoa"}
-{"/rva":268944,"/size":2716,"/vaddr":4564720272,"@id":"_vcwprintf_l"}
+{"/rva":268864,"/size":2716,"/vaddr":4564720192,"@id":"_vcwprintf_l"}
 {"/rva":193648,"/size":32,"/vaddr":4564644976,"@id":"ldiv"}
-{"/rva":301280,"/size":60,"/vaddr":4564752608,"@id":"swscanf"}
+{"/rva":301200,"/size":60,"/vaddr":4564752528,"@id":"swscanf"}

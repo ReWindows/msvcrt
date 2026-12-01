@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75020,"/size":276,"@id":"?getScopedName@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75036,"/size":276,"@id":"?getScopedName@UnDecorator@@CA?AVDName@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8112,"/size":16,"@id":"_atoldbl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89600,"/size":768,"@id":"_execvpe"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117520,"/size":224,"@id":"_get_osfhandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139760,"/size":16,"@id":"_ismbstrail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117504,"/size":224,"@id":"_get_osfhandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139744,"/size":16,"@id":"_ismbstrail"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180760,"/size":650,"@id":"_putenv_helper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314752,"/size":224,"@id":"fgetws"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477830,"/size":27,"@id":"setlocale$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314640,"/size":224,"@id":"fgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477784,"/size":27,"@id":"setlocale$fin$1"}

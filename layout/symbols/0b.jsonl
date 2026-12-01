@@ -5,9 +5,9 @@
 {"/rva":579016,"/size":0,"/vaddr":4565030344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-util-l1-1-0"}
 {"/rva":487128,"/size":0,"/vaddr":4564938456,"@id":"__imp_GetNumberOfConsoleInputEvents"}
 {"/rva":531712,"/size":0,"/vaddr":4564983040,"@id":"__real@c000000000000000"}
-{"/rva":32784,"/size":336,"/vaddr":4564484112,"@id":"_chdir"}
+{"/rva":32800,"/size":336,"/vaddr":4564484128,"@id":"_chdir"}
 {"/rva":531672,"/size":0,"/vaddr":4564983000,"@id":"_d_inf"}
-{"/rva":114832,"/size":52,"/vaddr":4564566160,"@id":"_ungetch"}
-{"/rva":302352,"/size":48,"/vaddr":4564753680,"@id":"_vfprintf_p_l"}
-{"/rva":30548,"/size":332,"/vaddr":4564481876,"@id":"_wfindnext64i32"}
+{"/rva":114816,"/size":52,"/vaddr":4564566144,"@id":"_ungetch"}
+{"/rva":302272,"/size":48,"/vaddr":4564753600,"@id":"_vfprintf_p_l"}
+{"/rva":30564,"/size":332,"/vaddr":4564481892,"@id":"_wfindnext64i32"}
 {"/rva":475264,"/size":262,"/vaddr":4564926592,"@id":"memset"}

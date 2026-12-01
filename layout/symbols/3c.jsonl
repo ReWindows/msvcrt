@@ -2,7 +2,7 @@
 {"/rva":511032,"/size":0,"/vaddr":4564962360,"@id":"??_C@_1BC@BGLIFPF@?$AAN?$AAo?$AAv?$AAe?$AAm?$AAb?$AAe?$AAr?$AA?$AA@"}
 {"/rva":590552,"/size":0,"/vaddr":4565041880,"@id":"??_R0?AV__non_rtti_object@@@8"}
 {"/rva":487120,"/size":0,"/vaddr":4564938448,"@id":"__imp_WriteConsoleW"}
-{"/rva":249920,"/size":224,"/vaddr":4564701248,"@id":"__initstdio"}
+{"/rva":249840,"/size":224,"/vaddr":4564701168,"@id":"__initstdio"}
 {"/rva":586688,"/size":0,"/vaddr":4565038016,"@id":"__ptmbcinfo"}
 {"/rva":4496,"/size":240,"/vaddr":4564455824,"@id":"_atof_l"}
 {"/procedure_size":177,"/rva":167272,"/size":177,"/vaddr":4564618600,"@id":"_copytlocinfo_nolock"}

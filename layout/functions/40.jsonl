@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":86688,"/size":48,"@id":"?_Destroy@?$_Ref_count@V__ExceptionPtr@@@std@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423744,"/size":36,"@id":"__setusermatherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339488,"/size":92,"@id":"_getbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140544,"/size":48,"@id":"_mbccpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339408,"/size":92,"@id":"_getbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140528,"/size":48,"@id":"_mbccpy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189840,"/size":864,"@id":"_wsearchenv_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96672,"/size":96,"@id":"_wspawnv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224560,"/size":112,"@id":"vsprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224464,"/size":112,"@id":"vsprintf_s"}

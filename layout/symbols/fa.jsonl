@@ -1,10 +1,10 @@
-{"/rva":44192,"/size":32,"/vaddr":4564495520,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":57684,"/size":272,"/vaddr":4564509012,"@id":"??YReplicator@@QEAAAEAV0@AEBVDName@@@Z"}
+{"/rva":44208,"/size":32,"/vaddr":4564495536,"@id":"??1bad_exception@std@@UEAA@XZ"}
+{"/rva":57700,"/size":272,"/vaddr":4564509028,"@id":"??YReplicator@@QEAAAEAV0@AEBVDName@@@Z"}
 {"/rva":495920,"/size":0,"/vaddr":4564947248,"@id":"??_C@_0BC@JNJNLHBP@Bad?5dynamic_cast?$CB?$AA@"}
 {"/rva":498824,"/size":0,"/vaddr":4564950152,"@id":"??_C@_0L@NKOGAPMJ@SystemRoot?$AA@"}
 {"/rva":590696,"/size":0,"/vaddr":4565042024,"@id":"??_R0?AVpcharNode@@@8"}
-{"/rva":588496,"/size":0,"/vaddr":4565039824,"@id":"_CrtLock_Typeinfo_DEBUG"}
+{"/rva":589064,"/size":0,"/vaddr":4565040392,"@id":"_CrtLock_Typeinfo_DEBUG"}
 {"/rva":7680,"/size":16,"/vaddr":4564459008,"@id":"_atodbl"}
-{"/procedure_size":25,"/rva":477774,"/size":25,"/vaddr":4564929102,"@id":"_get_current_locale$fin$1"}
+{"/procedure_size":25,"/rva":477728,"/size":25,"/vaddr":4564929056,"@id":"_get_current_locale$fin$1"}
 {"/rva":373280,"/size":256,"/vaddr":4564824608,"@id":"_wcsicmp_l"}
-{"/procedure_size":133,"/rva":224268,"/size":133,"/vaddr":4564675596,"@id":"write_string#2"}
+{"/procedure_size":133,"/rva":224172,"/size":133,"/vaddr":4564675500,"@id":"write_string#2"}

@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":81516,"/size":20,"@id":"?status@DName@@QEBA?AW4DNameStatus@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216552,"/size":415,"@id":"ReadStringDelimited"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388016,"/size":16,"@id":"_Gettnames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200544,"/size":156,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200540,"/size":156,"@id":"__GSHandlerCheck_SEH"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397152,"/size":16,"@id":"_ftime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399008,"/size":192,"@id":"_getsystime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118848,"/size":128,"@id":"_isatty"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143696,"/size":16,"@id":"_mbscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118832,"/size":128,"@id":"_isatty"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143680,"/size":16,"@id":"_mbscmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381712,"/size":304,"@id":"strtok_s"}
