@@ -1,7 +1,7 @@
 {"/rva":46336,"/size":0,"/vaddr":4564497664,"@id":"??_Ebad_exception@std@@UEAAPEAXI@Z"}
 {"/rva":517056,"/size":0,"/vaddr":4564968384,"@id":"__imp_FreeLibrary"}
 {"/rva":516368,"/size":0,"/vaddr":4564967696,"@id":"__imp_GetConsoleMode"}
-{"/rva":541992,"/size":0,"/vaddr":4564993320,"@id":"_days"}
+{"/rva":541976,"/size":0,"/vaddr":4564993304,"@id":"_days"}
 {"/rva":335820,"/size":500,"/vaddr":4564787148,"@id":"_ftell_nolock"}
 {"/rva":101184,"/size":80,"/vaddr":4564552512,"@id":"_get_fileinfo"}
 {"/rva":150352,"/size":16,"/vaddr":4564601680,"@id":"_ismbcprint"}

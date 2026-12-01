@@ -1,7 +1,7 @@
 {"/rva":59744,"/size":220,"/vaddr":4564511072,"@id":"??HDName@@QEBA?AV0@D@Z"}
-{"/rva":525232,"/size":0,"/vaddr":4564976560,"@id":"??_C@_04PNGHFIJN@?4com@"}
-{"/rva":535040,"/size":0,"/vaddr":4564986368,"@id":"??_C@_0BA@CJBACOOL@Not?5a?5directory@"}
-{"/rva":541576,"/size":0,"/vaddr":4564992904,"@id":"??_C@_1BC@JGDDFFAM@?$AAF?$AAe?$AAb?$AAr?$AAu?$AAa?$AAr?$AAy@"}
+{"/rva":525216,"/size":0,"/vaddr":4564976544,"@id":"??_C@_04PNGHFIJN@?4com@"}
+{"/rva":535024,"/size":0,"/vaddr":4564986352,"@id":"??_C@_0BA@CJBACOOL@Not?5a?5directory@"}
+{"/rva":541560,"/size":0,"/vaddr":4564992888,"@id":"??_C@_1BC@JGDDFFAM@?$AAF?$AAe?$AAb?$AAr?$AAu?$AAa?$AAr?$AAy@"}
 {"/rva":623344,"/size":0,"/vaddr":4565074672,"@id":"_CrtLock_Signal"}
 {"/rva":490604,"/size":20,"/vaddr":4564941932,"@id":"__crtInitCritSecAndSpinCountEx"}
 {"/rva":437608,"/size":12,"/vaddr":4564888936,"@id":"_fpmath"}

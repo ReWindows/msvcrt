@@ -1,8 +1,8 @@
-{"/rva":535208,"/size":0,"/vaddr":4564986536,"@id":"??_C@_0BI@FEALHKLD@No?5space?5left?5on?5device@"}
+{"/rva":535192,"/size":0,"/vaddr":4564986520,"@id":"??_C@_0BI@FEALHKLD@No?5space?5left?5on?5device@"}
 {"/rva":114656,"/size":16,"/vaddr":4564565984,"@id":"??_U@YAPEAX_K@Z"}
 {"/procedure_size":197,"/rva":275928,"/size":197,"/vaddr":4564727256,"@id":"__check_float_string#3"}
-{"/rva":551680,"/size":0,"/vaddr":4565003008,"@id":"__real@3d6b4125921ea08b"}
-{"/rva":549904,"/size":0,"/vaddr":4565001232,"@id":"__real@3f2a013a88a37196"}
+{"/rva":551664,"/size":0,"/vaddr":4565002992,"@id":"__real@3d6b4125921ea08b"}
+{"/rva":549888,"/size":0,"/vaddr":4565001216,"@id":"__real@3f2a013a88a37196"}
 {"/rva":32992,"/size":80,"/vaddr":4564484320,"@id":"_get_doserrno"}
 {"/rva":254256,"/size":224,"/vaddr":4564705584,"@id":"_initptd"}
 {"/rva":389344,"/size":0,"/vaddr":4564840672,"@id":"_mbsdup"}

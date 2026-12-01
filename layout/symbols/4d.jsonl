@@ -3,7 +3,7 @@
 {"/rva":175584,"/size":16,"/vaddr":4564626912,"@id":"_CrtMemCheckpoint"}
 {"/rva":215328,"/size":128,"/vaddr":4564666656,"@id":"__free_lconv_num"}
 {"/rva":517672,"/size":0,"/vaddr":4564969000,"@id":"__imp_Beep"}
-{"/rva":543520,"/size":0,"/vaddr":4564994848,"@id":"__real@bfc90fdb"}
+{"/rva":543504,"/size":0,"/vaddr":4564994832,"@id":"__real@bfc90fdb"}
 {"/rva":517928,"/size":0,"/vaddr":4564969256,"@id":"__xt_z"}
 {"/rva":114816,"/size":76,"/vaddr":4564566144,"@id":"_callnewh"}
 {"/procedure_size":23,"/rva":502953,"/size":23,"/vaddr":4564954281,"@id":"_commit$fin$0"}

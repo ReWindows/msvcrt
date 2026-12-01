@@ -1,5 +1,5 @@
-{"/rva":525512,"/size":0,"/vaddr":4564976840,"@id":"??_C@_08EPJLHIJG@bad?5cast@"}
-{"/rva":536000,"/size":0,"/vaddr":4564987328,"@id":"??_C@_1HK@POCJMFGK@?$AA?$CI?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAR?$AAe?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAo@"}
+{"/rva":525496,"/size":0,"/vaddr":4564976824,"@id":"??_C@_08EPJLHIJG@bad?5cast@"}
+{"/rva":535984,"/size":0,"/vaddr":4564987312,"@id":"??_C@_1HK@POCJMFGK@?$AA?$CI?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAR?$AAe?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAo@"}
 {"/rva":48880,"/size":48,"/vaddr":4564500208,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
 {"/rva":644144,"/size":0,"/vaddr":4565095472,"@id":"?__WinRTOutOfMemoryExceptionCallback@@3P6APEAXXZEA"}
 {"/procedure_size":169,"/rva":221212,"/size":169,"/vaddr":4564672540,"@id":"GetLcidFromLangCountry"}
