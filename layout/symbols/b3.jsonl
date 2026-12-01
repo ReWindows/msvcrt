@@ -7,7 +7,7 @@
 {"/rva":514832,"/size":0,"/vaddr":4564966160,"@id":"__real@3fa5555555555555"}
 {"/rva":502592,"/size":0,"/vaddr":4564953920,"@id":"__rglangidNotDefault"}
 {"/rva":32544,"/size":48,"/vaddr":4564483872,"@id":"_set_errno"}
-{"/rva":409952,"/size":784,"/vaddr":4564861280,"@id":"asctime_s"}
-{"/rva":313056,"/size":96,"/vaddr":4564764384,"@id":"fgetpos"}
-{"/rva":302784,"/size":32,"/vaddr":4564754112,"@id":"vprintf"}
+{"/rva":409984,"/size":784,"/vaddr":4564861312,"@id":"asctime_s"}
+{"/rva":313200,"/size":96,"/vaddr":4564764528,"@id":"fgetpos"}
+{"/rva":302896,"/size":32,"/vaddr":4564754224,"@id":"vprintf"}
 {"/rva":479992,"/size":0,"/vaddr":4564931320,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
