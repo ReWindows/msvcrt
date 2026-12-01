@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38580,"/size":252,"@id":"__wdtoxmode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118672,"/size":16,"@id":"_aligned_realloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425728,"/size":80,"@id":"_localtime64"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186612,"/size":98,"@id":"_updatetlocinfoEx_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256288,"/size":16,"@id":"exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19664,"/size":16,"@id":"towlower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39108,"/size":252,"@id":"__wdtoxmode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119424,"/size":16,"@id":"_aligned_realloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426832,"/size":80,"@id":"_localtime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187384,"/size":98,"@id":"_updatetlocinfoEx_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257664,"/size":16,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20048,"/size":16,"@id":"towlower"}

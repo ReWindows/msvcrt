@@ -3,5 +3,6 @@
 {"@id":"_encoded_null","symbol_ids":["_encoded_null"]}
 {"@id":"_sleep","symbol_ids":["_sleep"]}
 {"@id":"_wspawnve","symbol_ids":["_wspawnve"]}
+{"@id":"extend_ioinfo_arrays","symbol_ids":["extend_ioinfo_arrays"]}
 {"@id":"fseek","symbol_ids":["fseek"]}
 {"@id":"scanf","symbol_ids":["scanf"]}

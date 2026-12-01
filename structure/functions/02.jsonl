@@ -8,5 +8,4 @@
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
 {"@id":"_isatty","symbol_ids":["_isatty"]}
 {"@id":"_mbscmp","symbol_ids":["_mbscmp"]}
-{"@id":"fprintf$fin$0","symbol_ids":["fprintf$fin$0"]}
 {"@id":"strtok_s","symbol_ids":["strtok_s"]}

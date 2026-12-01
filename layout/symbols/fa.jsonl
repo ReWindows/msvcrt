@@ -1,10 +1,10 @@
-{"/rva":47016,"/size":24,"/vaddr":6442497960,"@id":"??1bad_exception@std@@UEAA@XZ"}
-{"/rva":62324,"/size":268,"/vaddr":6442513268,"@id":"??YReplicator@@QEAAAEAV0@AEBVDName@@@Z"}
-{"/rva":549244,"/size":0,"/vaddr":6443000188,"@id":"??_C@_03GGCAPAJC@Sep@"}
-{"/rva":549108,"/size":0,"/vaddr":6443000052,"@id":"??_C@_03PDAGKDH@Mon@"}
+{"/rva":47560,"/size":24,"/vaddr":6442498504,"@id":"??1bad_exception@std@@UEAA@XZ"}
+{"/rva":63084,"/size":268,"/vaddr":6442514028,"@id":"??YReplicator@@QEAAAEAV0@AEBVDName@@@Z"}
+{"/rva":549324,"/size":0,"/vaddr":6443000268,"@id":"??_C@_03GGCAPAJC@Sep@"}
+{"/rva":549188,"/size":0,"/vaddr":6443000132,"@id":"??_C@_03PDAGKDH@Mon@"}
 {"/rva":647664,"/size":0,"/vaddr":6443098608,"@id":"??_R0?AVpcharNode@@@8"}
 {"/rva":644744,"/size":0,"/vaddr":6443095688,"@id":"_CrtLock_Typeinfo_DEBUG"}
 {"/rva":7712,"/size":16,"/vaddr":6442458656,"@id":"_atodbl"}
-{"/procedure_size":25,"/rva":512342,"/size":25,"/vaddr":6442963286,"@id":"_get_current_locale$fin$1"}
-{"/rva":395968,"/size":272,"/vaddr":6442846912,"@id":"_wcsicmp_l"}
-{"/procedure_size":128,"/rva":343548,"/size":128,"/vaddr":6442794492,"@id":"write_string#2"}
+{"/procedure_size":25,"/rva":514201,"/size":25,"/vaddr":6442965145,"@id":"_get_current_locale$fin$1"}
+{"/rva":397376,"/size":272,"/vaddr":6442848320,"@id":"_wcsicmp_l"}
+{"/procedure_size":128,"/rva":345404,"/size":128,"/vaddr":6442796348,"@id":"write_string#2"}
