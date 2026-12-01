@@ -1,0 +1,14 @@
+{"/rva":504848,"/size":0,"/vaddr":4564956176,"@id":"??_C@_04NPFIMJFF@?5?1c?5?$AA@"}
+{"/rva":497080,"/size":0,"/vaddr":4564948408,"@id":"??_C@_09KLGCKDOD@Program?3?5?$AA@"}
+{"/rva":488232,"/size":0,"/vaddr":4564939560,"@id":"??_C@_0CB@EEENAAHH@Bad?5read?5pointer?5?9?5no?5RTTI?5data?$CB@"}
+{"/rva":503768,"/size":0,"/vaddr":4564955096,"@id":"??_C@_0CB@GNHNIELH@R6018?$AN?6?9?5unexpected?5heap?5error?$AN?6@"}
+{"/rva":501040,"/size":0,"/vaddr":4564952368,"@id":"??_C@_0M@OLDPFKHI@english?9can?$AA@"}
+{"/rva":46432,"/size":48,"/vaddr":4564497760,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/procedure_size":172,"/rva":207888,"/size":172,"/vaddr":4564659216,"@id":"GetLcidFromLangCountry"}
+{"/rva":574800,"/size":0,"/vaddr":4565026128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
+{"/rva":480480,"/size":0,"/vaddr":4564931808,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":464980,"/size":36,"/vaddr":4564916308,"@id":"_clrfp"}
+{"/rva":28416,"/size":224,"/vaddr":4564479744,"@id":"_getdiskfree"}
+{"/procedure_size":526,"/rva":370740,"/size":526,"/vaddr":4564822068,"@id":"_strupr_s_l_stat"}
+{"/procedure_size":27,"/rva":477393,"/size":27,"/vaddr":4564928721,"@id":"_wperror$fin$0"}
+{"/rva":318352,"/size":168,"/vaddr":4564769680,"@id":"fwrite"}

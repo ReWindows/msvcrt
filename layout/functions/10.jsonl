@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":212980,"/size":580,"@id":"__crtMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8336,"/size":32,"@id":"_atoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26932,"/size":216,"@id":"_fptostr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465528,"/size":64,"@id":"_set_exp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398208,"/size":160,"@id":"_utime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302956,"/size":164,"@id":"_vscprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408512,"/size":192,"@id":"_wctime64_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430148,"/size":145,"@id":"evaluate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":402656,"/size":12,"@id":"mktime"}

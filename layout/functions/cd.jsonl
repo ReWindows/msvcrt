@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":64420,"/size":1856,"@id":"?getDataIndirectType@UnDecorator@@CA?AVDName@@AEBV2@D0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76052,"/size":80,"@id":"?getSymbolName@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116068,"/size":176,"@id":"__lock_fhandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238704,"/size":80,"@id":"_get_winmajor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297984,"/size":48,"@id":"_swprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475639,"/size":65,"@id":"`__ArrayUnwind'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193856,"/size":32,"@id":"div"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223664,"/size":96,"@id":"scanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224192,"/size":112,"@id":"swscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321936,"/size":48,"@id":"tmpfile"}

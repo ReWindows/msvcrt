@@ -1,0 +1,12 @@
+{"/rva":55332,"/size":172,"/vaddr":4564506660,"@id":"??4DName@@QEAAAEAV0@W4DNameStatus@@@Z"}
+{"/rva":491352,"/size":0,"/vaddr":4564942680,"@id":"??_C@_07NFANNNEC@UNKNOWN?$AA@"}
+{"/rva":491320,"/size":0,"/vaddr":4564942648,"@id":"??_C@_08GAHOLHEO@__int128?$AA@"}
+{"/rva":500968,"/size":0,"/vaddr":4564952296,"@id":"??_C@_0O@KIDLNNBA@dutch?9belgian?$AA@"}
+{"/rva":574620,"/size":0,"/vaddr":4565025948,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":575040,"/size":0,"/vaddr":4565026368,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":214432,"/size":128,"/vaddr":4564665760,"@id":"__crtGetLocaleInfoA"}
+{"/rva":479968,"/size":0,"/vaddr":4564931296,"@id":"__imp_GetModuleFileNameA"}
+{"/procedure_size":25,"/rva":476455,"/size":25,"/vaddr":4564927783,"@id":"_fstat64i32$fin$0"}
+{"/rva":141248,"/size":48,"/vaddr":4564592576,"@id":"_mbctokata_l"}
+{"/rva":34560,"/size":64,"/vaddr":4564485888,"@id":"_mkdir"}
+{"/rva":432992,"/size":608,"/vaddr":4564884320,"@id":"asinf"}

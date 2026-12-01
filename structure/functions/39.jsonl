@@ -1,0 +1,11 @@
+{"@id":"_fltin2","symbol_ids":["_fltin2"]}
+{"@id":"_getch","symbol_ids":["_getch"]}
+{"@id":"_getptd_noexit","symbol_ids":["_getptd_noexit"]}
+{"@id":"_initp_heap_handler","symbol_ids":["_initp_heap_handler"]}
+{"@id":"_ismbblead","symbol_ids":["_ismbblead"]}
+{"@id":"_swscanf_s_l","symbol_ids":["_swscanf_s_l"]}
+{"@id":"_vscwprintf_p_l","symbol_ids":["_vscwprintf_p_l"]}
+{"@id":"_wcsnset","symbol_ids":["_wcsnset"]}
+{"@id":"_wmkdir","symbol_ids":["_wmkdir"]}
+{"@id":"fgetwc","symbol_ids":["fgetwc"]}
+{"@id":"powf","symbol_ids":["powf"]}

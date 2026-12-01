@@ -1,0 +1,9 @@
+{"/rva":49824,"/size":188,"/vaddr":4564501152,"@id":"_CxxThrowException"}
+{"/rva":392304,"/size":416,"/vaddr":4564843632,"@id":"_W_Getdays_l"}
+{"/rva":104448,"/size":416,"/vaddr":4564555776,"@id":"_heapwalk"}
+{"/rva":428208,"/size":400,"/vaddr":4564879536,"@id":"_j1"}
+{"/rva":299552,"/size":64,"/vaddr":4564750880,"@id":"_sscanf_l"}
+{"/rva":214608,"/size":192,"/vaddr":4564665936,"@id":"_vsnprintf_s"}
+{"/rva":357904,"/size":3892,"/vaddr":4564809232,"@id":"_winput_s_l"}
+{"/rva":292016,"/size":112,"/vaddr":4564743344,"@id":"fopen_s"}
+{"/procedure_size":34,"/rva":478016,"/size":34,"/vaddr":4564929344,"@id":"wprintf$fin$0"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":102640,"/size":16,"@id":"??_V@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51304,"/size":36,"@id":"_SetThrowImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211884,"/size":952,"@id":"__crtwsetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175744,"/size":32,"@id":"__set_app_type"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32192,"/size":48,"@id":"_errno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376768,"/size":16,"@id":"_wcsupr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223316,"/size":102,"@id":"write_char"}

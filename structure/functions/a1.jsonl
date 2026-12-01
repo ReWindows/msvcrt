@@ -1,0 +1,11 @@
+{"@id":"ProcessCodePage","symbol_ids":["ProcessCodePage"]}
+{"@id":"__STRINGTOLD","symbol_ids":["__STRINGTOLD"]}
+{"@id":"__pxcptinfoptrs","symbol_ids":["__pxcptinfoptrs"]}
+{"@id":"_errcode","symbol_ids":["_errcode"]}
+{"@id":"_handle_exc","symbol_ids":["_handle_exc"]}
+{"@id":"_ismbbkpunct","symbol_ids":["_ismbbkpunct"]}
+{"@id":"_mbstok_l","symbol_ids":["_mbstok_l"]}
+{"@id":"_snwprintf_s_l","symbol_ids":["_snwprintf_s_l"]}
+{"@id":"_stat64","symbol_ids":["_stat64"]}
+{"@id":"_wcsrev","symbol_ids":["_wcsrev"]}
+{"@id":"_wtof_l","symbol_ids":["_wtof_l"]}

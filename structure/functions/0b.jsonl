@@ -1,0 +1,5 @@
+{"@id":"_chdir","symbol_ids":["_chdir"]}
+{"@id":"_ungetch","symbol_ids":["_ungetch"]}
+{"@id":"_vfprintf_p_l","symbol_ids":["_vfprintf_p_l"]}
+{"@id":"_wfindnext64i32","symbol_ids":["_wfindnext64i32"]}
+{"@id":"memset","symbol_ids":["memset"]}

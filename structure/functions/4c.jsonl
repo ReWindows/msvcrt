@@ -1,0 +1,9 @@
+{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
+{"@id":"_chvalidator","symbol_ids":["_chvalidator"]}
+{"@id":"_fclose_nolock","symbol_ids":["_fclose_nolock"]}
+{"@id":"_get_winver","symbol_ids":["_get_winver"]}
+{"@id":"_lock","symbol_ids":["_lock"]}
+{"@id":"_store_winword","symbol_ids":["_store_winword"]}
+{"@id":"_wfindfirst64i32","symbol_ids":["_wfindfirst64i32"]}
+{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$1","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$1"]}
+{"@id":"gmtime","symbol_ids":["gmtime"]}

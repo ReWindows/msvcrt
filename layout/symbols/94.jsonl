@@ -1,0 +1,8 @@
+{"/rva":490584,"/size":0,"/vaddr":4564941912,"@id":"??_C@_0BN@MECKDCOJ@?5Class?5Hierarchy?5Descriptor?8?$AA@"}
+{"/rva":506488,"/size":0,"/vaddr":4564957816,"@id":"??_C@_17DKNBKCHM@?$AAJ?$AAa?$AAn?$AA?$AA@"}
+{"/rva":528208,"/size":0,"/vaddr":4564979536,"@id":"??_R4bad_exception@std@@6B@"}
+{"/rva":546184,"/size":0,"/vaddr":4564997512,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":479712,"/size":0,"/vaddr":4564931040,"@id":"__imp_GetDriveTypeW"}
+{"/rva":526856,"/size":0,"/vaddr":4564978184,"@id":"__real@3e48cc5a847e6cec"}
+{"/procedure_size":25,"/rva":475558,"/size":25,"/vaddr":4564926886,"@id":"__unDNameEx$fin$0"}
+{"/rva":123664,"/size":52,"/vaddr":4564574992,"@id":"_putch"}

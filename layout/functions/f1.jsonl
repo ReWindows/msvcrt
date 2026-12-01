@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75680,"/size":32,"@id":"?getString@charNode@@UEBAPEADPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467552,"/size":16,"@id":"GetDateFormatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465212,"/size":316,"@id":"_decomp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178672,"/size":192,"@id":"_lfind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179120,"/size":16,"@id":"_lrotl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478417,"/size":27,"@id":"_tzset_nolock$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92640,"/size":224,"@id":"_wexecl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187152,"/size":272,"@id":"_wgetenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":257028,"/size":73,"@id":"write_multi_char#2"}

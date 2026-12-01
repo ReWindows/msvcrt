@@ -1,0 +1,10 @@
+{"/procedure_size":415,"/rva":283896,"/size":415,"/vaddr":4564735224,"@id":"ReadStringDelimited#1"}
+{"/rva":414656,"/size":968,"/vaddr":4564865984,"@id":"_cftoa_l"}
+{"/rva":110240,"/size":192,"/vaddr":4564561568,"@id":"_cputws"}
+{"/rva":238624,"/size":80,"/vaddr":4564689952,"@id":"_get_pgmptr"}
+{"/rva":323236,"/size":44,"/vaddr":4564774564,"@id":"_get_printf_count_output"}
+{"/rva":137616,"/size":112,"/vaddr":4564588944,"@id":"_ismbcl2_l"}
+{"/rva":122880,"/size":784,"/vaddr":4564574208,"@id":"_pipe"}
+{"/rva":307136,"/size":56,"/vaddr":4564758464,"@id":"_wfreopen"}
+{"/rva":604108,"/size":0,"/vaddr":4565055436,"@id":"_winminor"}
+{"/procedure_size":34,"/rva":478016,"/size":34,"/vaddr":4564929344,"@id":"printf$fin$0"}

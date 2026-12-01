@@ -1,0 +1,13 @@
+{"/rva":56652,"/size":212,"/vaddr":4564507980,"@id":"??HDName@@QEBA?AV0@W4DNameStatus@@@Z"}
+{"/rva":506064,"/size":0,"/vaddr":4564957392,"@id":"??_C@_03HJBDCHOM@Feb?$AA@"}
+{"/rva":502536,"/size":0,"/vaddr":4564953864,"@id":"??_C@_0BC@HHDADLGF@trinidad?5?$CG?5tobago?$AA@"}
+{"/rva":480200,"/size":0,"/vaddr":4564931528,"@id":"__imp_SetCurrentDirectoryW"}
+{"/rva":249632,"/size":16,"/vaddr":4564700960,"@id":"__iob_func"}
+{"/rva":32624,"/size":160,"/vaddr":4564483952,"@id":"_access_s"}
+{"/procedure_size":31,"/rva":476418,"/size":31,"/vaddr":4564927746,"@id":"_dup2$fin$0"}
+{"/procedure_size":677,"/rva":404480,"/size":677,"/vaddr":4564855808,"@id":"_isindst_nolock"}
+{"/rva":135824,"/size":32,"/vaddr":4564587152,"@id":"_ismbblead_l"}
+{"/rva":151040,"/size":16,"/vaddr":4564602368,"@id":"_mbsnbset"}
+{"/rva":296496,"/size":208,"/vaddr":4564747824,"@id":"_putw"}
+{"/rva":409168,"/size":352,"/vaddr":4564860496,"@id":"_wstrtime_s"}
+{"/rva":380288,"/size":176,"/vaddr":4564831616,"@id":"strpbrk"}

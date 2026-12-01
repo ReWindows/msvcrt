@@ -1,0 +1,24 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498820-32501CCF4A34462A8A9A6F1AD7494E7E-1",
+      "sha256": "628ae302e49726fc73f929a128fa929059e72407ad56b11bab133b0cc59949a2"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19235",
+      "key": "1646202535-1BBEAD3B7FEB4777AFC43C0B84E94651-1",
+      "sha256": "32af0a9a5a6a490fdbcd0dcfe674706b976edfd61abca798f16bdc6d549f6a86"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10586.0",
+      "key": "1446172574-3AEEACDC9BF0459494C96F68D96236B2-1",
+      "sha256": "3639161ce9c5f1bbef664c3bfc943d7d8e43cabdd47e08480d08cc54e95507bb"
+    }
+  ],
+  "format": 2,
+  "module": "msvcrt"
+}
