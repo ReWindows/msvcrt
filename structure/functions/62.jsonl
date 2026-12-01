@@ -1,6 +1,3 @@
-{"@id":"?__ExceptionPtrToBool@@YA_NPEBX@Z","symbol_ids":["?__ExceptionPtrToBool@@YA_NPEBX@Z","__ExceptionPtrToBool"]}
-{"@id":"_mtinit","symbol_ids":["_mtinit"]}
-{"@id":"_recalloc_crt","symbol_ids":["_recalloc_crt"]}
 {"@id":"_strdate_s","symbol_ids":["_strdate_s"]}
 {"@id":"_swprintf_c","symbol_ids":["_swprintf_c"]}
 {"@id":"atanf","symbol_ids":["atanf"]}

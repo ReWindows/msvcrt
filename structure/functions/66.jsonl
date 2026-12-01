@@ -1,5 +1,6 @@
 {"@id":"_mbsicmp_l","symbol_ids":["_mbsicmp_l"]}
 {"@id":"_vcprintf_l","symbol_ids":["_vcprintf_l"]}
-{"@id":"_wcwild","symbol_ids":["_wcwild"]}
-{"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$3","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::dtor$3"]}
+{"@id":"sub_00018494","symbol_ids":["sub_00018494"]}
+{"@id":"sub_0002D86C","symbol_ids":["sub_0002D86C"]}
+{"@id":"sub_0005BF88","symbol_ids":["sub_0005BF88"]}
 {"@id":"wcslen","symbol_ids":["wcslen"]}

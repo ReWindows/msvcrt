@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":135780,"/size":364,"@id":"_mktemp_s_X"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":48,"@id":"_strtoi64_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233704,"/size":80,"@id":"_whiteout"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":6,"@id":"_CrtCheckMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17744,"/size":37,"@id":"_strtoi64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54780,"/size":308,"@id":"sub_0000D5FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56008,"/size":86,"@id":"sub_0000DAC8"}

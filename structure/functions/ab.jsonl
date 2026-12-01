@@ -1,7 +1,11 @@
-{"@id":"__check_float_string","symbol_ids":["__check_float_string"]}
-{"@id":"__setargv","symbol_ids":["__setargv"]}
 {"@id":"__unDNameEx","symbol_ids":["__unDNameEx"]}
-{"@id":"_getws_helper","symbol_ids":["_getws_helper"]}
 {"@id":"_mbsspnp_l","symbol_ids":["_mbsspnp_l"]}
 {"@id":"_putenv_s","symbol_ids":["_putenv_s"]}
 {"@id":"_snscanf","symbol_ids":["_snscanf"]}
+{"@id":"sub_00002AFC","symbol_ids":["sub_00002AFC"]}
+{"@id":"sub_00024360","symbol_ids":["sub_00024360"]}
+{"@id":"sub_0003423C","symbol_ids":["sub_0003423C"]}
+{"@id":"sub_0003480C","symbol_ids":["sub_0003480C"]}
+{"@id":"sub_0003F14C","symbol_ids":["sub_0003F14C"]}
+{"@id":"sub_00064C00","symbol_ids":["sub_00064C00"]}
+{"@id":"sub_0007CF8D","symbol_ids":["sub_0007CF8D"]}

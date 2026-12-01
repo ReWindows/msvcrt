@@ -1,6 +1,7 @@
-{"@id":"__except_validate_jump_buffer","symbol_ids":["__except_validate_jump_buffer"]}
 {"@id":"_cprintf_l","symbol_ids":["_cprintf_l"]}
 {"@id":"_ltow_s","symbol_ids":["_ltow_s"]}
-{"@id":"_ungetwc_nolock","symbol_ids":["_ungetwc_nolock"]}
+{"@id":"sub_0000ED20","symbol_ids":["sub_0000ED20"]}
+{"@id":"sub_0001E998","symbol_ids":["sub_0001E998"]}
+{"@id":"sub_0007BDC0","symbol_ids":["sub_0007BDC0"]}
 {"@id":"time","symbol_ids":["time"]}
 {"@id":"wcscpy_s","symbol_ids":["wcscpy_s"]}

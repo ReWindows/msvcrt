@@ -1,9 +1,7 @@
-{"/rva":584320,"/size":0,"/vaddr":6443035264,"@id":"??_R4bad_exception@std@@6B@"}
-{"/rva":661344,"/size":0,"/vaddr":6443112288,"@id":"HotPatchSpareGlobals"}
-{"/rva":607568,"/size":0,"/vaddr":6443058512,"@id":"_CTA2?AVbad_exception@std@@"}
-{"/rva":525024,"/size":0,"/vaddr":6442975968,"@id":"__imp_GetDriveTypeW"}
-{"/rva":583016,"/size":0,"/vaddr":6443033960,"@id":"__real@3e48cc5a847e6cec"}
-{"/rva":551136,"/size":0,"/vaddr":6443002080,"@id":"__real@41c14553e408f827"}
-{"/procedure_size":25,"/rva":512113,"/size":25,"/vaddr":6442963057,"@id":"__unDNameEx$fin$0"}
-{"/rva":139552,"/size":52,"/vaddr":6442590496,"@id":"_putch"}
-{"/rva":525792,"/size":0,"/vaddr":6442976736,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/procedure_size":46,"/rva":139552,"/size":46,"/vaddr":6442590496,"@id":"_putch"}
+{"/procedure_size":591,"/rva":21636,"/size":591,"/vaddr":6442472580,"@id":"sub_00005484"}
+{"/procedure_size":178,"/rva":60764,"/size":178,"/vaddr":6442511708,"@id":"sub_0000ED5C"}
+{"/procedure_size":36,"/rva":100880,"/size":36,"/vaddr":6442551824,"@id":"sub_00018A10"}
+{"/procedure_size":98,"/rva":187384,"/size":98,"/vaddr":6442638328,"@id":"sub_0002DBF8"}
+{"/procedure_size":140,"/rva":259932,"/size":140,"/vaddr":6442710876,"@id":"sub_0003F75C"}
+{"/procedure_size":457,"/rva":372196,"/size":457,"/vaddr":6442823140,"@id":"sub_0005ADE4"}

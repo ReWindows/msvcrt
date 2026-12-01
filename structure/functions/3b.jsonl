@@ -1,6 +1,8 @@
-{"@id":"FindHandlerForForeignException<__FrameHandler4>","symbol_ids":["FindHandlerForForeignException<__FrameHandler4>"]}
 {"@id":"_mbtowc_l","symbol_ids":["_mbtowc_l"]}
 {"@id":"_vscprintf","symbol_ids":["_vscprintf"]}
 {"@id":"_yn","symbol_ids":["_yn"]}
+{"@id":"sub_00006C90","symbol_ids":["sub_00006C90"]}
+{"@id":"sub_00014ED4","symbol_ids":["sub_00014ED4"]}
+{"@id":"sub_0001EE9C","symbol_ids":["sub_0001EE9C"]}
+{"@id":"sub_000795C0","symbol_ids":["sub_000795C0"]}
 {"@id":"wcstok","symbol_ids":["wcstok"]}
-{"@id":"wparse_cmdline#1","symbol_ids":["wparse_cmdline"]}

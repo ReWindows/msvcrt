@@ -2,4 +2,5 @@
 {"@id":"_malloc_dbg","symbol_ids":["_malloc_dbg"]}
 {"@id":"pow","symbol_ids":["pow"]}
 {"@id":"strerror","symbol_ids":["strerror"]}
+{"@id":"sub_0000B6A8","symbol_ids":["sub_0000B6A8"]}
 {"@id":"wctob","symbol_ids":["wctob"]}

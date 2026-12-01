@@ -1,7 +1,11 @@
-{"@id":"_init_pointers","symbol_ids":["_init_pointers"]}
-{"@id":"_input_s_l","symbol_ids":["_input_s_l"]}
-{"@id":"_locking_nolock","symbol_ids":["_locking_nolock"]}
 {"@id":"_mbsdec_l","symbol_ids":["_mbsdec_l"]}
 {"@id":"_mbsicoll_l","symbol_ids":["_mbsicoll_l"]}
 {"@id":"_vsnwprintf","symbol_ids":["_vsnwprintf"]}
 {"@id":"_winput_s","symbol_ids":["_winput_s"]}
+{"@id":"sub_00012480","symbol_ids":["sub_00012480"]}
+{"@id":"sub_00017F68","symbol_ids":["sub_00017F68"]}
+{"@id":"sub_00031E00","symbol_ids":["sub_00031E00"]}
+{"@id":"sub_000359E8","symbol_ids":["sub_000359E8"]}
+{"@id":"sub_000443B4","symbol_ids":["sub_000443B4"]}
+{"@id":"sub_0005B3F0","symbol_ids":["sub_0005B3F0"]}
+{"@id":"sub_00060438","symbol_ids":["sub_00060438"]}

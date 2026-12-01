@@ -1,9 +1,6 @@
 {"@id":"?_is_exception_typeof@@YAHAEBVtype_info@@PEAU_EXCEPTION_POINTERS@@@Z","symbol_ids":["?_is_exception_typeof@@YAHAEBVtype_info@@PEAU_EXCEPTION_POINTERS@@@Z"]}
-{"@id":"ReadStringDelimited#1","symbol_ids":["ReadStringDelimited"]}
-{"@id":"_cftoa_l","symbol_ids":["_cftoa_l"]}
 {"@id":"_cputws","symbol_ids":["_cputws"]}
 {"@id":"_get_pgmptr","symbol_ids":["_get_pgmptr"]}
-{"@id":"_get_printf_count_output","symbol_ids":["_get_printf_count_output"]}
 {"@id":"_ismbcl2_l","symbol_ids":["_ismbcl2_l"]}
 {"@id":"_pipe","symbol_ids":["_pipe"]}
 {"@id":"_wfreopen","symbol_ids":["_wfreopen"]}

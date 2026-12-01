@@ -1,7 +1,6 @@
-{"@id":"_cftoe","symbol_ids":["_cftoe"]}
-{"@id":"_cftof","symbol_ids":["_cftof"]}
 {"@id":"_ismbcsymbol_l","symbol_ids":["_ismbcsymbol_l"]}
-{"@id":"_realloc_crt","symbol_ids":["_realloc_crt"]}
 {"@id":"_vsnprintf_s_l","symbol_ids":["_vsnprintf_s_l"]}
-{"@id":"_wgetenv_helper_nolock","symbol_ids":["_wgetenv_helper_nolock"]}
 {"@id":"_y0","symbol_ids":["_y0"]}
+{"@id":"sub_0000C400","symbol_ids":["sub_0000C400"]}
+{"@id":"sub_000410A4","symbol_ids":["sub_000410A4"]}
+{"@id":"sub_0005FF4C","symbol_ids":["sub_0005FF4C"]}

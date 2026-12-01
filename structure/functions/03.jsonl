@@ -1,8 +1,10 @@
 {"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
-{"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
 {"@id":"__wgetmainargs","symbol_ids":["__wgetmainargs"]}
 {"@id":"_fullpath_dbg","symbol_ids":["_fullpath_dbg"]}
 {"@id":"_ltoa_s","symbol_ids":["_ltoa_s"]}
-{"@id":"_unlock_fhandle","symbol_ids":["_unlock_fhandle"]}
 {"@id":"strtoul","symbol_ids":["strtoul"]}
+{"@id":"sub_00037F44","symbol_ids":["sub_00037F44"]}
+{"@id":"sub_0005298C","symbol_ids":["sub_0005298C"]}
+{"@id":"sub_0005F5E4","symbol_ids":["sub_0005F5E4"]}
+{"@id":"sub_0007D0C2","symbol_ids":["sub_0007D0C2"]}
 {"@id":"wcschr","symbol_ids":["wcschr"]}

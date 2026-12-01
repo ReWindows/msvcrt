@@ -1,9 +1,8 @@
-{"@id":"__check_float_string#3","symbol_ids":["__check_float_string"]}
 {"@id":"_get_doserrno","symbol_ids":["_get_doserrno"]}
-{"@id":"_initptd","symbol_ids":["_initptd"]}
 {"@id":"_mbsdup","symbol_ids":["_mbsdup","_strdup"]}
 {"@id":"_mbsinc","symbol_ids":["_mbsinc"]}
 {"@id":"_towupper_l","symbol_ids":["_towupper_l"]}
 {"@id":"_unlink","symbol_ids":["_unlink"]}
 {"@id":"fmod","symbol_ids":["fmod"]}
 {"@id":"strncat_s","symbol_ids":["strncat_s"]}
+{"@id":"sub_0000A32C","symbol_ids":["sub_0000A32C"]}

@@ -1,8 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":224240,"/size":424,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8640,"/size":32,"@id":"_chvalidator"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334796,"/size":164,"@id":"_fclose_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256736,"/size":96,"@id":"_get_winver"}
-{"/cfg_edges":[],"/instructions":[],"/rva":259840,"/size":76,"@id":"_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411252,"/size":1370,"@id":"_store_winword"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31048,"/size":352,"@id":"_wfindfirst64i32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425136,"/size":16,"@id":"gmtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8640,"/size":12,"@id":"_chvalidator"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256752,"/size":75,"@id":"_get_winver"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259856,"/size":68,"@id":"_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425152,"/size":5,"@id":"gmtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98008,"/size":136,"@id":"sub_00017ED8"}
