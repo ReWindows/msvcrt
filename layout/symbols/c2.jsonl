@@ -6,7 +6,7 @@
 {"/rva":32208,"/size":0,"/vaddr":4564483536,"@id":"_CrtDbgReportWV"}
 {"/rva":222968,"/size":72,"/vaddr":4564674296,"@id":"__raise_securityfailure"}
 {"/rva":550664,"/size":0,"/vaddr":4565001992,"@id":"__real@4075f2cd95877ea5"}
-{"/rva":649968,"/size":0,"/vaddr":4565101296,"@id":"_daylight"}
+{"/rva":649952,"/size":0,"/vaddr":4565101280,"@id":"_daylight"}
 {"/procedure_size":2927,"/rva":220032,"/size":2927,"/vaddr":4564671360,"@id":"_get_lc_time"}
 {"/rva":178512,"/size":368,"/vaddr":4564629840,"@id":"_mbsupr_s_l"}
 {"/rva":499680,"/size":48,"/vaddr":4564951008,"@id":"_set_statfp"}

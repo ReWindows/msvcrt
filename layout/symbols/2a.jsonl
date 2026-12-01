@@ -7,7 +7,7 @@
 {"/rva":131244,"/size":520,"/vaddr":4564582572,"@id":"_alloc_osfhnd"}
 {"/rva":121332,"/size":200,"/vaddr":4564572660,"@id":"_calloc_impl"}
 {"/procedure_size":25,"/rva":511396,"/size":25,"/vaddr":4564962724,"@id":"_getche$fin$0"}
-{"/rva":650168,"/size":0,"/vaddr":4565101496,"@id":"_matherr_flag"}
+{"/rva":650152,"/size":0,"/vaddr":4565101480,"@id":"_matherr_flag"}
 {"/rva":24872,"/size":392,"/vaddr":4564476200,"@id":"_mbsrtowcs_helper"}
 {"/procedure_size":27,"/rva":513297,"/size":27,"/vaddr":4564964625,"@id":"_wpopen$fin$0"}
 {"/procedure_size":24,"/rva":513467,"/size":24,"/vaddr":4564964795,"@id":"fgetwc$fin$0"}

@@ -2,7 +2,7 @@
 {"/rva":546208,"/size":0,"/vaddr":4564997536,"@id":"??_C@_0BD@HHGDFDBJ@GetLastActivePopup@"}
 {"/rva":545056,"/size":0,"/vaddr":4564996384,"@id":"??_C@_0L@HJCCDMNC@english?9uk@"}
 {"/procedure_size":494,"/rva":39260,"/size":494,"/vaddr":4564490588,"@id":"StatByPath64#1"}
-{"/rva":653560,"/size":0,"/vaddr":4565104888,"@id":"__argv"}
+{"/rva":653496,"/size":0,"/vaddr":4565104824,"@id":"__argv"}
 {"/rva":524912,"/size":0,"/vaddr":4564976240,"@id":"__imp_GetDriveTypeA"}
 {"/rva":524584,"/size":0,"/vaddr":4564975912,"@id":"__imp_ReadConsoleW"}
 {"/rva":86752,"/size":272,"/vaddr":4564538080,"@id":"__unDName"}

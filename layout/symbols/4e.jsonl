@@ -4,7 +4,7 @@
 {"/procedure_size":230,"/rva":56880,"/size":230,"/vaddr":4564508208,"@id":"FindSITargetTypeInstance"}
 {"/procedure_size":516,"/rva":302968,"/size":516,"/vaddr":4564754296,"@id":"ReadString#7"}
 {"/rva":524944,"/size":0,"/vaddr":4564976272,"@id":"__imp_GetFileAttributesW"}
-{"/rva":652000,"/size":0,"/vaddr":4565103328,"@id":"__lc_handle"}
+{"/rva":651936,"/size":0,"/vaddr":4565103264,"@id":"__lc_handle"}
 {"/rva":551104,"/size":0,"/vaddr":4565002432,"@id":"__real@424e6b8af5480dd7"}
 {"/rva":551248,"/size":0,"/vaddr":4565002576,"@id":"__real@bd3ff58a9769fb2d"}
 {"/procedure_size":25,"/rva":512224,"/size":25,"/vaddr":4564963552,"@id":"__updatetmbcinfo$fin$0"}

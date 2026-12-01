@@ -10,7 +10,7 @@
 {"/rva":525888,"/size":0,"/vaddr":4564977216,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":544480,"/size":0,"/vaddr":4564995808,"@id":"__lconv_static_decimal"}
 {"/rva":583336,"/size":0,"/vaddr":4565034664,"@id":"__real@3e7679b1"}
-{"/rva":653536,"/size":0,"/vaddr":4565104864,"@id":"__winitenv"}
+{"/rva":653472,"/size":0,"/vaddr":4565104800,"@id":"__winitenv"}
 {"/procedure_size":25,"/rva":511274,"/size":25,"/vaddr":4564962602,"@id":"_cputws$fin$0"}
 {"/rva":171280,"/size":480,"/vaddr":4564622608,"@id":"_mbsncpy_s"}
 {"/rva":498240,"/size":784,"/vaddr":4564949568,"@id":"_raise_exc_ex"}

@@ -8,5 +8,5 @@
 {"/rva":153376,"/size":112,"/vaddr":4564604704,"@id":"_ismbcl2_l"}
 {"/rva":137984,"/size":800,"/vaddr":4564589312,"@id":"_pipe"}
 {"/rva":327904,"/size":56,"/vaddr":4564779232,"@id":"_wfreopen"}
-{"/rva":653624,"/size":0,"/vaddr":4565104952,"@id":"_winminor"}
+{"/rva":653560,"/size":0,"/vaddr":4565104888,"@id":"_winminor"}
 {"/procedure_size":34,"/rva":513330,"/size":34,"/vaddr":4564964658,"@id":"printf$fin$0"}

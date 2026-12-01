@@ -13,5 +13,5 @@
 {"/rva":316672,"/size":176,"/vaddr":4564768000,"@id":"_rmtmp"}
 {"/rva":18256,"/size":48,"/vaddr":4564469584,"@id":"_strtoul_l"}
 {"/rva":521520,"/size":0,"/vaddr":4564972848,"@id":"_sys_errlist"}
-{"/rva":653600,"/size":0,"/vaddr":4565104928,"@id":"_wpgmptr"}
+{"/rva":653536,"/size":0,"/vaddr":4565104864,"@id":"_wpgmptr"}
 {"/procedure_size":44,"/rva":510416,"/size":44,"/vaddr":4564961744,"@id":"`__FrameHandler4::CxxCallCatchBlock'::`1'::filt$0"}

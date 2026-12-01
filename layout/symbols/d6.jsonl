@@ -4,7 +4,7 @@
 {"/rva":550008,"/size":0,"/vaddr":4565001336,"@id":"??_C@_1BC@GDGBMEMK@?$AAH?$AAH?$AA?3?$AAm?$AAm?$AA?3?$AAs?$AAs@"}
 {"/rva":98528,"/size":0,"/vaddr":4564549856,"@id":"??_G?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z"}
 {"/rva":96736,"/size":0,"/vaddr":4564548064,"@id":"?__ExceptionPtrRethrow@@YAXPEBX@Z"}
-{"/rva":651872,"/size":0,"/vaddr":4565103200,"@id":"?m_badAllocExceptionPtr@__ExceptionPtr@@0V?$shared_ptr@V__ExceptionPtr@@@std@@A"}
+{"/rva":651808,"/size":0,"/vaddr":4565103136,"@id":"?m_badAllocExceptionPtr@__ExceptionPtr@@0V?$shared_ptr@V__ExceptionPtr@@@std@@A"}
 {"/rva":96560,"/size":48,"/vaddr":4564547888,"@id":"__ExceptionPtrSwap"}
 {"/rva":502384,"/size":160,"/vaddr":4564953712,"@id":"__cpu_features_init"}
 {"/rva":524936,"/size":0,"/vaddr":4564976264,"@id":"__imp_DeleteFileA"}

@@ -4,7 +4,7 @@
 {"/rva":96416,"/size":0,"/vaddr":4564547744,"@id":"?__ExceptionPtrCreate@@YAXPEAX@Z"}
 {"/procedure_size":8,"/rva":318692,"/size":8,"/vaddr":4564770020,"@id":"GetTInputFnL#1"}
 {"/rva":97920,"/size":0,"/vaddr":4564549248,"@id":"_CrtSetDbgBlockType"}
-{"/rva":656688,"/size":0,"/vaddr":4565108016,"@id":"__console_wchar_buffer"}
+{"/rva":656624,"/size":0,"/vaddr":4565107952,"@id":"__console_wchar_buffer"}
 {"/rva":153840,"/size":224,"/vaddr":4564605168,"@id":"_ismbcprint_l"}
 {"/rva":241160,"/size":1556,"/vaddr":4564692488,"@id":"_ld12tod"}
 {"/rva":208240,"/size":720,"/vaddr":4564659568,"@id":"_wsplitpath_s"}

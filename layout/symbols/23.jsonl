@@ -1,5 +1,5 @@
 {"/rva":644440,"/size":0,"/vaddr":4565095768,"@id":"_CrtLock_Locktab"}
-{"/rva":651716,"/size":0,"/vaddr":4565103044,"@id":"__app_type"}
+{"/rva":651652,"/size":0,"/vaddr":4565102980,"@id":"__app_type"}
 {"/procedure_size":901,"/rva":187244,"/size":901,"/vaddr":4564638572,"@id":"__crtCompareStringA_stat"}
 {"/rva":254644,"/size":28,"/vaddr":4564705972,"@id":"__crtExitProcess"}
 {"/rva":559880,"/size":0,"/vaddr":4565011208,"@id":"__real@40471547652b82fe"}
