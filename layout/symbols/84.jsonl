@@ -2,7 +2,7 @@
 {"/rva":510784,"/size":0,"/vaddr":4564962112,"@id":"??_C@_03HJBDCHOM@Feb@"}
 {"/rva":495772,"/size":0,"/vaddr":4564947100,"@id":"??_C@_15HEJOKEHO@?$AA?$DP?$AA?$CK@"}
 {"/rva":495728,"/size":0,"/vaddr":4564947056,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
-{"/rva":617368,"/size":0,"/vaddr":4565068696,"@id":"HotPatchSpareGlobal12"}
+{"/rva":617376,"/size":0,"/vaddr":4565068704,"@id":"HotPatchSpareGlobal12"}
 {"/rva":487808,"/size":0,"/vaddr":4564939136,"@id":"__imp_HeapSetInformation"}
 {"/rva":88896,"/size":16,"/vaddr":4564540224,"@id":"_execvp"}
 {"/rva":157552,"/size":48,"/vaddr":4564608880,"@id":"_mbsninc"}

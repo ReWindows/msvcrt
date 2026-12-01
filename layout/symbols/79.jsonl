@@ -1,7 +1,7 @@
 {"/rva":83008,"/size":132,"/vaddr":4564534336,"@id":"??$reset@V__ExceptionPtr@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@@Z"}
 {"/rva":4152,"/size":232,"/vaddr":4564455480,"@id":"??0_LocaleUpdate@@QEAA@PEAUlocaleinfo_struct@@@Z"}
 {"/rva":84608,"/size":64,"/vaddr":4564535936,"@id":"??_Gbad_alloc@std@@UEAAPEAXI@Z"}
-{"/rva":617440,"/size":0,"/vaddr":4565068768,"@id":"HotPatchSpareGlobal5"}
+{"/rva":617448,"/size":0,"/vaddr":4565068776,"@id":"HotPatchSpareGlobal5"}
 {"/rva":82384,"/size":16,"/vaddr":4564533712,"@id":"__ExceptionPtrAssign"}
 {"/procedure_size":3091,"/rva":261544,"/size":3091,"/vaddr":4564712872,"@id":"_cprinput_l#1"}
 {"/procedure_size":23,"/rva":478667,"/size":23,"/vaddr":4564929995,"@id":"_eof$fin$0"}

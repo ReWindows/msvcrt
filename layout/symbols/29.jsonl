@@ -1,6 +1,6 @@
 {"/rva":507464,"/size":0,"/vaddr":4564958792,"@id":"??_C@_0O@LEHGMHAG@great?5britain@"}
 {"/rva":590480,"/size":0,"/vaddr":4565041808,"@id":"??_R0?AVbad_cast@@@8"}
-{"/rva":617408,"/size":0,"/vaddr":4565068736,"@id":"HotPatchSpareGlobal9"}
+{"/rva":617416,"/size":0,"/vaddr":4565068744,"@id":"HotPatchSpareGlobal9"}
 {"/rva":199360,"/size":8,"/vaddr":4564650688,"@id":"__NLG_Return2"}
 {"/rva":513208,"/size":0,"/vaddr":4564964536,"@id":"__real@bc5b3fe1"}
 {"/rva":239616,"/size":16,"/vaddr":4564690944,"@id":"__threadid"}

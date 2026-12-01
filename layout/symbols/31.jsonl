@@ -3,7 +3,7 @@
 {"/rva":501592,"/size":0,"/vaddr":4564952920,"@id":"??_C@_0L@KFJHEKIK@LC_COLLATE@"}
 {"/rva":507776,"/size":0,"/vaddr":4564959104,"@id":"??_C@_0M@CHKKJDAI@MessageBoxA@"}
 {"/rva":607704,"/size":0,"/vaddr":4565059032,"@id":"?pArgList@UnDecorator@@0PEAVReplicator@@EA"}
-{"/rva":617416,"/size":0,"/vaddr":4565068744,"@id":"HotPatchSpareGlobal6"}
+{"/rva":617424,"/size":0,"/vaddr":4565068752,"@id":"HotPatchSpareGlobal6"}
 {"/procedure_size":233,"/rva":208784,"/size":233,"/vaddr":4564660112,"@id":"LanguageEnumProc"}
 {"/rva":612064,"/size":0,"/vaddr":4565063392,"@id":"__idtabsiz"}
 {"/rva":4768,"/size":32,"/vaddr":4564456096,"@id":"__isascii"}
