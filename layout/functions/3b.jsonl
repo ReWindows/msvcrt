@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":15808,"/size":352,"@id":"_mbtowc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304992,"/size":28,"@id":"_vscprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433824,"/size":240,"@id":"_yn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386816,"/size":208,"@id":"wcstok"}
+{"/cfg_edges":[],"/instructions":[],"/rva":245480,"/size":644,"@id":"wparse_cmdline#1"}

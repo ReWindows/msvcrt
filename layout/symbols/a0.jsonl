@@ -1,0 +1,11 @@
+{"/rva":507388,"/size":0,"/vaddr":4564958716,"@id":"??_C@_06FKAPCJLB@slovak@"}
+{"/rva":504640,"/size":0,"/vaddr":4564955968,"@id":"??_C@_0BB@HMGGCEBG@Invalid?5argument@"}
+{"/rva":506496,"/size":0,"/vaddr":4564957824,"@id":"??_C@_0L@PLDJKEIL@english?9us@"}
+{"/rva":579240,"/size":0,"/vaddr":4565030568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-fibers-l1-1-0"}
+{"/rva":488000,"/size":0,"/vaddr":4564939328,"@id":"__imp_VirtualAlloc"}
+{"/rva":589248,"/size":0,"/vaddr":4565040576,"@id":"__lc_time_curr"}
+{"/rva":523456,"/size":0,"/vaddr":4564974784,"@id":"__real@3d2aaaab"}
+{"/procedure_size":3383,"/rva":266112,"/size":3383,"/vaddr":4564717440,"@id":"_cprinput_s_l#1"}
+{"/rva":9776,"/size":240,"/vaddr":4564461104,"@id":"_fcvt_s"}
+{"/rva":612644,"/size":0,"/vaddr":4565063972,"@id":"_nhandle"}
+{"/procedure_size":25,"/rva":480355,"/size":25,"/vaddr":4564931683,"@id":"_setmbcp$fin$0"}

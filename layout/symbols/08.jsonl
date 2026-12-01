@@ -1,0 +1,12 @@
+{"/rva":510648,"/size":0,"/vaddr":4564961976,"@id":"??_C@_03IFJFEIGA@Aug@"}
+{"/rva":497892,"/size":0,"/vaddr":4564949220,"@id":"??_C@_03OPGICMGF@?$HN?8?5@"}
+{"/rva":517120,"/size":0,"/vaddr":4564968448,"@id":"__real@3e45798ee2308c3a"}
+{"/rva":531960,"/size":0,"/vaddr":4564983288,"@id":"_d_max"}
+{"/rva":239020,"/size":84,"/vaddr":4564690348,"@id":"_init_pointers"}
+{"/rva":347184,"/size":3728,"/vaddr":4564798512,"@id":"_input_s_l"}
+{"/procedure_size":219,"/rva":118948,"/size":219,"/vaddr":4564570276,"@id":"_locking_nolock"}
+{"/rva":144928,"/size":176,"/vaddr":4564596256,"@id":"_mbsdec_l"}
+{"/rva":145648,"/size":224,"/vaddr":4564596976,"@id":"_mbsicoll_l"}
+{"/rva":306832,"/size":32,"/vaddr":4564758160,"@id":"_vsnwprintf"}
+{"/rva":216656,"/size":3784,"/vaddr":4564667984,"@id":"_winput_s"}
+{"/procedure_size":26,"/rva":481193,"/size":26,"/vaddr":4564932521,"@id":"fwprintf$fin$0"}

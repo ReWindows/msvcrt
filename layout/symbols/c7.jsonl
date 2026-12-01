@@ -1,0 +1,9 @@
+{"/rva":42976,"/size":0,"/vaddr":4564494304,"@id":"??1__non_rtti_object@@UEAA@XZ"}
+{"/rva":497856,"/size":0,"/vaddr":4564949184,"@id":"??_C@_04GKJNKENE@void@"}
+{"/rva":488184,"/size":0,"/vaddr":4564939512,"@id":"__imp_GetExitCodeProcess"}
+{"/rva":585872,"/size":0,"/vaddr":4565037200,"@id":"__ptlocinfo"}
+{"/rva":10464,"/size":64,"/vaddr":4564461792,"@id":"_i64toa"}
+{"/rva":11648,"/size":64,"/vaddr":4564462976,"@id":"_i64tow"}
+{"/rva":309472,"/size":1888,"/vaddr":4564760800,"@id":"_wpopen"}
+{"/rva":38688,"/size":1024,"/vaddr":4564490016,"@id":"_wstat64"}
+{"/procedure_size":12,"/rva":479364,"/size":12,"/vaddr":4564930692,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$4"}

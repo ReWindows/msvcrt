@@ -1,0 +1,11 @@
+{"/rva":42352,"/size":48,"/vaddr":4564493680,"@id":"??0__non_rtti_object@@QEAA@PEBD@Z"}
+{"/rva":511720,"/size":0,"/vaddr":4564963048,"@id":"??_C@_0L@KDOEJCKC@_nextafter@"}
+{"/rva":371660,"/size":548,"/vaddr":4564822988,"@id":"?_strlwr_s_l_stat@@YAHPEAD_KPEAUlocaleinfo_struct@@@Z"}
+{"/procedure_size":426,"/rva":281088,"/size":426,"/vaddr":4564732416,"@id":"ReadStringDelimited#7"}
+{"/rva":607864,"/size":0,"/vaddr":4565059192,"@id":"__console_wchar_buffer_used"}
+{"/rva":487504,"/size":0,"/vaddr":4564938832,"@id":"__imp_SetFileAttributesA"}
+{"/rva":299552,"/size":48,"/vaddr":4564750880,"@id":"_sprintf_l"}
+{"/rva":428224,"/size":112,"/vaddr":4564879552,"@id":"_statusfp"}
+{"/rva":306012,"/size":244,"/vaddr":4564757340,"@id":"_vsnprintf_helper"}
+{"/rva":454160,"/size":384,"/vaddr":4564905488,"@id":"ldexp"}
+{"/rva":488032,"/size":0,"/vaddr":4564939360,"@id":"api-ms-win-core-namedpipe-l1-1-0_NULL_THUNK_DATA"}

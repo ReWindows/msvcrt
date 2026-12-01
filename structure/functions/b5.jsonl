@@ -1,0 +1,5 @@
+{"@id":"_aligned_offset_malloc_dbg","symbol_ids":["_aligned_offset_malloc_dbg"]}
+{"@id":"_callthreadstart$filt$0","symbol_ids":["_callthreadstart$filt$0","_callthreadstartex$filt$0"]}
+{"@id":"_fwprintf_l","symbol_ids":["_fwprintf_l"]}
+{"@id":"_vcwprintf_s_l","symbol_ids":["_vcwprintf_s_l"]}
+{"@id":"fprintf_s","symbol_ids":["fprintf_s"]}

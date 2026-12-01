@@ -1,0 +1,11 @@
+{"/rva":495752,"/size":0,"/vaddr":4564947080,"@id":"??_C@_08EPJLHIJG@bad?5cast@"}
+{"/rva":505568,"/size":0,"/vaddr":4564956896,"@id":"??_C@_1HK@POCJMFGK@?$AA?$CI?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAR?$AAe?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAo@"}
+{"/rva":79376,"/size":44,"/vaddr":4564530704,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/procedure_size":169,"/rva":208108,"/size":169,"/vaddr":4564659436,"@id":"GetLcidFromLangCountry"}
+{"/rva":488424,"/size":0,"/vaddr":4564939752,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":468352,"/size":36,"/vaddr":4564919680,"@id":"_clrfp"}
+{"/rva":28400,"/size":224,"/vaddr":4564479728,"@id":"_getdiskfree"}
+{"/procedure_size":527,"/rva":374068,"/size":527,"/vaddr":4564825396,"@id":"_strupr_s_l_stat"}
+{"/procedure_size":27,"/rva":480737,"/size":27,"/vaddr":4564932065,"@id":"_wperror$fin$0"}
+{"/procedure_size":37,"/rva":479103,"/size":37,"/vaddr":4564930431,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1"}
+{"/rva":320272,"/size":156,"/vaddr":4564771600,"@id":"fwrite"}

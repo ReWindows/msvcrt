@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42352,"/size":48,"@id":"??0__non_rtti_object@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371660,"/size":548,"@id":"?_strlwr_s_l_stat@@YAHPEAD_KPEAUlocaleinfo_struct@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346748,"/size":415,"@id":"ReadStringDelimited#7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299552,"/size":48,"@id":"_sprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428224,"/size":112,"@id":"_statusfp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306012,"/size":244,"@id":"_vsnprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454160,"/size":384,"@id":"ldexp"}

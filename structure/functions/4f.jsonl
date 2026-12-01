@@ -1,0 +1,6 @@
+{"@id":"ReadStringDelimited#5","symbol_ids":["ReadStringDelimited"]}
+{"@id":"__crtCompareStringA","symbol_ids":["__crtCompareStringA"]}
+{"@id":"_gets_helper$fin$0","symbol_ids":["_gets_helper$fin$0","_getws_helper$fin$0","vscanf$fin$0","vwscanf$fin$0"]}
+{"@id":"_mbslen_l","symbol_ids":["_mbslen_l"]}
+{"@id":"_tempnam","symbol_ids":["_tempnam"]}
+{"@id":"_vswprintf","symbol_ids":["_vswprintf","vswprintf"]}

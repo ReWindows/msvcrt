@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":65356,"/size":176,"@id":"?getMemory@HeapManager@@QEAAPEAX_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29880,"/size":324,"@id":"_findnext64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143968,"/size":272,"@id":"_mbscpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145968,"/size":48,"@id":"_mbsinc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148736,"/size":16,"@id":"_mbsnbcnt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":16,"@id":"_mbsnicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295888,"/size":240,"@id":"_pclose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17216,"/size":64,"@id":"_strtoi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17392,"/size":44,"@id":"_strtoui64_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480278,"/size":71,"@id":"_wopen$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313184,"/size":88,"@id":"_wtmpnam_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321056,"/size":384,"@id":"puts"}

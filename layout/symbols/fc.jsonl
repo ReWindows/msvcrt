@@ -1,0 +1,10 @@
+{"/rva":49260,"/size":176,"/vaddr":4564500588,"@id":"??0DName@@QEAA@_J@Z"}
+{"/rva":587488,"/size":0,"/vaddr":4565038816,"@id":"_CrtLock_Stdin_DEBUG"}
+{"/rva":417900,"/size":212,"/vaddr":4564869228,"@id":"__dtold"}
+{"/rva":239824,"/size":16,"/vaddr":4564691152,"@id":"__get_flsindex"}
+{"/rva":227972,"/size":256,"/vaddr":4564679300,"@id":"_ld12told"}
+{"/rva":592960,"/size":0,"/vaddr":4565044288,"@id":"_nstream"}
+{"/rva":467200,"/size":48,"/vaddr":4564918528,"@id":"_raise_exc"}
+{"/procedure_size":16,"/rva":480834,"/size":16,"/vaddr":4564932162,"@id":"_stdin_winput_s$fin$0"}
+{"/rva":29376,"/size":16,"/vaddr":4564480704,"@id":"_wfindfirsti64"}
+{"/procedure_size":22,"/rva":480642,"/size":22,"/vaddr":4564931970,"@id":"ctrlevent_capture$fin$0"}

@@ -1,0 +1,12 @@
+{"/procedure_size":1616,"/rva":392832,"/size":1616,"/vaddr":4564844160,"@id":"_W_expandtime"}
+{"/rva":48000,"/size":400,"/vaddr":4564499328,"@id":"__RTDynamicCast"}
+{"/rva":488408,"/size":0,"/vaddr":4564939736,"@id":"__imp_GetVersionExW"}
+{"/rva":318828,"/size":180,"/vaddr":4564770156,"@id":"_fseek_nolock"}
+{"/rva":135840,"/size":112,"/vaddr":4564587168,"@id":"_ismbbkana_l"}
+{"/rva":114128,"/size":432,"/vaddr":4564565456,"@id":"_kbhit_nolock"}
+{"/procedure_size":20,"/rva":480616,"/size":20,"/vaddr":4564931944,"@id":"_onexit$fin$0"}
+{"/rva":311776,"/size":64,"/vaddr":4564763104,"@id":"_wscanf_l"}
+{"/rva":7248,"/size":144,"/vaddr":4564458576,"@id":"isspace"}
+{"/rva":380880,"/size":48,"/vaddr":4564832208,"@id":"memchr"}
+{"/rva":375296,"/size":16,"/vaddr":4564826624,"@id":"strxfrm"}
+{"/rva":462192,"/size":876,"/vaddr":4564913520,"@id":"tanf"}

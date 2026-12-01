@@ -1,0 +1,5 @@
+{"/rva":86096,"/size":48,"/vaddr":4564537424,"@id":"?_Delete_this@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ"}
+{"/rva":166244,"/size":384,"/vaddr":4564617572,"@id":"__freetlocinfo"}
+{"/rva":524592,"/size":0,"/vaddr":4564975920,"@id":"__real@3f3c8034c85dfff0"}
+{"/rva":381440,"/size":160,"/vaddr":4564832768,"@id":"strcat_s"}
+{"/procedure_size":27,"/rva":481494,"/size":27,"/vaddr":4564932822,"@id":"vwprintf_helper$fin$0"}

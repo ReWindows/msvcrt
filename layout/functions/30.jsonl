@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":200160,"/size":516,"@id":"__getlocaleinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420932,"/size":324,"@id":"_cftog_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167924,"/size":572,"@id":"_expandlocale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479979,"/size":65,"@id":"_open_osfhandle$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294880,"/size":80,"@id":"_set_output_format"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105616,"/size":80,"@id":"calloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194768,"/size":48,"@id":"longjmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302604,"/size":175,"@id":"vscan_fn#3"}

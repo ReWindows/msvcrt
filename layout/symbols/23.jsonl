@@ -1,0 +1,14 @@
+{"/rva":587096,"/size":0,"/vaddr":4565038424,"@id":"_CrtLock_Locktab"}
+{"/rva":607684,"/size":0,"/vaddr":4565059012,"@id":"__app_type"}
+{"/procedure_size":866,"/rva":171492,"/size":866,"/vaddr":4564622820,"@id":"__crtCompareStringA_stat"}
+{"/rva":238128,"/size":28,"/vaddr":4564689456,"@id":"__crtExitProcess"}
+{"/rva":521400,"/size":0,"/vaddr":4564972728,"@id":"__real@40471547652b82fe"}
+{"/rva":238356,"/size":108,"/vaddr":4564689684,"@id":"_cinit"}
+{"/rva":110176,"/size":256,"/vaddr":4564561504,"@id":"_commit"}
+{"/procedure_size":24,"/rva":481000,"/size":24,"/vaddr":4564932328,"@id":"_fdopen$fin$0"}
+{"/rva":290800,"/size":0,"/vaddr":4564742128,"@id":"_fgetwchar"}
+{"/rva":179984,"/size":16,"/vaddr":4564631312,"@id":"_rotl"}
+{"/rva":307888,"/size":144,"/vaddr":4564759216,"@id":"_vswprintf_s_l"}
+{"/rva":435552,"/size":640,"/vaddr":4564886880,"@id":"acosf"}
+{"/rva":457360,"/size":160,"/vaddr":4564908688,"@id":"modff"}
+{"/rva":224160,"/size":112,"/vaddr":4564675488,"@id":"vswprintf_s"}

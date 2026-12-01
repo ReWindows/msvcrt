@@ -1,0 +1,17 @@
+{"/rva":498384,"/size":0,"/vaddr":4564949712,"@id":"??_C@_07ICFHOGAF@__int16@"}
+{"/rva":506832,"/size":0,"/vaddr":4564958160,"@id":"??_C@_0BA@BEFEIGJJ@spanish?9bolivia@"}
+{"/rva":507976,"/size":0,"/vaddr":4564959304,"@id":"??_C@_0CK@KMMJOAPP@R6008?$AN?6?9?5not?5enough?5space?5for?5a@"}
+{"/rva":507400,"/size":0,"/vaddr":4564958728,"@id":"??_C@_0N@MDEOEPFI@south?5africa@"}
+{"/rva":511056,"/size":0,"/vaddr":4564962384,"@id":"??_C@_17LMDJEKJN@?$AAF?$AAe?$AAb@"}
+{"/rva":510928,"/size":0,"/vaddr":4564962256,"@id":"??_C@_1O@MMNBFLIA@?$AAM?$AAo?$AAn?$AAd?$AAa?$AAy@"}
+{"/rva":590688,"/size":0,"/vaddr":4565042016,"@id":"??_R0?AVpDNameNode@@@8"}
+{"/procedure_size":616,"/rva":78496,"/size":616,"/vaddr":4564529824,"@id":"FindHandlerForForeignException"}
+{"/rva":246868,"/size":460,"/vaddr":4564698196,"@id":"_NMSG_WRITE"}
+{"/procedure_size":46,"/rva":479003,"/size":46,"/vaddr":4564930331,"@id":"__FrameUnwindToState$fin$1"}
+{"/rva":512776,"/size":0,"/vaddr":4564964104,"@id":"__real@3ff0000000000000"}
+{"/rva":522544,"/size":0,"/vaddr":4564973872,"@id":"__real@40420fd21b95825f"}
+{"/rva":511776,"/size":0,"/vaddr":4564963104,"@id":"__real@7fefffffffffffff"}
+{"/rva":238208,"/size":96,"/vaddr":4564689536,"@id":"_amsg_exit"}
+{"/rva":110768,"/size":56,"/vaddr":4564562096,"@id":"_putwch"}
+{"/rva":413536,"/size":144,"/vaddr":4564864864,"@id":"asctime"}
+{"/rva":487224,"/size":0,"/vaddr":4564938552,"@id":"api-ms-win-core-console-l1-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,8 @@
+{"@id":"?_Doraise@bad_exception@std@@MEBAXXZ","symbol_ids":["?_Doraise@bad_exception@std@@MEBAXXZ"]}
+{"@id":"GetLcidFromLangCountry","symbol_ids":["GetLcidFromLangCountry"]}
+{"@id":"_clrfp","symbol_ids":["_clrfp"]}
+{"@id":"_getdiskfree","symbol_ids":["_getdiskfree"]}
+{"@id":"_strupr_s_l_stat","symbol_ids":["_strupr_s_l_stat"]}
+{"@id":"_wperror$fin$0","symbol_ids":["_wperror$fin$0"]}
+{"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1","symbol_ids":["`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1"]}
+{"@id":"fwrite","symbol_ids":["fwrite"]}
