@@ -3,4 +3,4 @@
 {"/rva":487856,"/size":0,"/vaddr":4564939184,"@id":"__imp_GetCPInfo"}
 {"/rva":157952,"/size":16,"/vaddr":4564609280,"@id":"_mbsnlen"}
 {"/rva":160416,"/size":240,"/vaddr":4564611744,"@id":"_mbsset_l"}
-{"/rva":450976,"/size":256,"/vaddr":4564902304,"@id":"frexp"}
+{"/rva":450992,"/size":256,"/vaddr":4564902320,"@id":"frexp"}

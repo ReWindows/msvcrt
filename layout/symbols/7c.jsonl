@@ -1,5 +1,5 @@
-{"/rva":85328,"/size":68,"/vaddr":4564536656,"@id":"?_BadAllocException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/rva":85344,"/size":68,"/vaddr":4564536672,"@id":"?_BadAllocException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
 {"/rva":519016,"/size":0,"/vaddr":4564970344,"@id":"__real@3ba3198a2e037073"}
-{"/rva":197776,"/size":36,"/vaddr":4564649104,"@id":"__security_check_cookie"}
-{"/rva":397152,"/size":432,"/vaddr":4564848480,"@id":"_ftime64_s"}
+{"/rva":197792,"/size":36,"/vaddr":4564649120,"@id":"__security_check_cookie"}
+{"/rva":397168,"/size":432,"/vaddr":4564848496,"@id":"_ftime64_s"}
 {"/rva":487736,"/size":0,"/vaddr":4564939064,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

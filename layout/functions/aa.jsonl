@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":55332,"/size":52,"@id":"??4DName@@QEAAAEAV0@D@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477050,"/size":23,"@id":"_filelength$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":395808,"/size":80,"@id":"_get_timezone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405048,"/size":56,"@id":"_isindst"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395824,"/size":80,"@id":"_get_timezone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405064,"/size":56,"@id":"_isindst"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143952,"/size":16,"@id":"_mbscoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307376,"/size":32,"@id":"_vwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307392,"/size":32,"@id":"_vwprintf_p"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474432,"/size":832,"@id":"memcpy"}

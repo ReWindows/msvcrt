@@ -5,8 +5,8 @@
 {"/rva":503776,"/size":0,"/vaddr":4564955104,"@id":"??_C@_0CF@GOGNBNAK@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Lib@"}
 {"/rva":530520,"/size":0,"/vaddr":4564981848,"@id":"__real@3f9ab0f4f80a0acf"}
 {"/procedure_size":23,"/rva":477050,"/size":23,"/vaddr":4564928378,"@id":"_filelength$fin$0"}
-{"/rva":395808,"/size":80,"/vaddr":4564847136,"@id":"_get_timezone"}
-{"/rva":405048,"/size":56,"/vaddr":4564856376,"@id":"_isindst"}
+{"/rva":395824,"/size":80,"/vaddr":4564847152,"@id":"_get_timezone"}
+{"/rva":405064,"/size":56,"/vaddr":4564856392,"@id":"_isindst"}
 {"/rva":143952,"/size":16,"/vaddr":4564595280,"@id":"_mbscoll"}
-{"/rva":307376,"/size":32,"/vaddr":4564758704,"@id":"_vwprintf_p"}
+{"/rva":307392,"/size":32,"/vaddr":4564758720,"@id":"_vwprintf_p"}
 {"/rva":474432,"/size":0,"/vaddr":4564925760,"@id":"memcpy"}
