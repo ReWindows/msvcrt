@@ -1,7 +1,10 @@
-{"/rva":103392,"/size":16,"/vaddr":4564554720,"@id":"_aligned_malloc_dbg"}
-{"/rva":237832,"/size":344,"/vaddr":4564689160,"@id":"_filbuf_s"}
-{"/rva":175020,"/size":36,"/vaddr":4564626348,"@id":"_initp_misc_winsig"}
-{"/rva":301296,"/size":64,"/vaddr":4564752624,"@id":"_snscanf_l"}
-{"/rva":469576,"/size":124,"/vaddr":4564920904,"@id":"_sptype"}
-{"/rva":23264,"/size":432,"/vaddr":4564474592,"@id":"_wctomb_s_l"}
-{"/procedure_size":24,"/rva":481640,"/size":24,"/vaddr":4564932968,"@id":"fputws$fin$0"}
+{"/rva":498356,"/size":0,"/vaddr":4564949684,"@id":"??_C@_06BNJCAIGJ@double@"}
+{"/rva":506784,"/size":0,"/vaddr":4564958112,"@id":"??_C@_0BF@EALFLENP@portuguese?9brazilian@"}
+{"/rva":508280,"/size":0,"/vaddr":4564959608,"@id":"??_C@_0CN@FOLDKNG@R6017?$AN?6?9?5unexpected?5multithread@"}
+{"/rva":103408,"/size":16,"/vaddr":4564554736,"@id":"_aligned_malloc_dbg"}
+{"/rva":237676,"/size":340,"/vaddr":4564689004,"@id":"_filbuf_s"}
+{"/rva":174988,"/size":36,"/vaddr":4564626316,"@id":"_initp_misc_winsig"}
+{"/rva":300896,"/size":64,"/vaddr":4564752224,"@id":"_snscanf_l"}
+{"/rva":468956,"/size":124,"/vaddr":4564920284,"@id":"_sptype"}
+{"/rva":23248,"/size":432,"/vaddr":4564474576,"@id":"_wctomb_s_l"}
+{"/procedure_size":24,"/rva":481000,"/size":24,"/vaddr":4564932328,"@id":"fputws$fin$0"}

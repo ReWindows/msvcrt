@@ -1,8 +1,8 @@
-{"/rva":496484,"/size":0,"/vaddr":4564947812,"@id":"??_C@_02FGJGFEAB@?$CG?$DN?$AA@"}
-{"/rva":498196,"/size":0,"/vaddr":4564949524,"@id":"??_C@_02KCKGHPCA@?$CJ?5?$AA@"}
+{"/rva":504872,"/size":0,"/vaddr":4564956200,"@id":"??_C@_0N@MMJPGLJK@Domain?5error@"}
+{"/rva":511096,"/size":0,"/vaddr":4564962424,"@id":"??_C@_17IJPCKHK@?$AAJ?$AAu?$AAl@"}
 {"/rva":488208,"/size":0,"/vaddr":4564939536,"@id":"__imp_SetThreadStackGuarantee"}
-{"/rva":87888,"/size":240,"/vaddr":4564539216,"@id":"_execlpe"}
-{"/rva":146336,"/size":368,"/vaddr":4564597664,"@id":"_mbslwr_s_l"}
-{"/procedure_size":149,"/rva":88864,"/size":149,"/vaddr":4564540192,"@id":"comexecmd#1"}
-{"/rva":450016,"/size":700,"/vaddr":4564901344,"@id":"exp"}
-{"/rva":405280,"/size":16,"/vaddr":4564856608,"@id":"localtime"}
+{"/rva":87904,"/size":240,"/vaddr":4564539232,"@id":"_execlpe"}
+{"/rva":146304,"/size":368,"/vaddr":4564597632,"@id":"_mbslwr_s_l"}
+{"/procedure_size":149,"/rva":88880,"/size":149,"/vaddr":4564540208,"@id":"comexecmd#1"}
+{"/rva":449424,"/size":700,"/vaddr":4564900752,"@id":"exp"}
+{"/rva":404736,"/size":16,"/vaddr":4564856064,"@id":"localtime"}
