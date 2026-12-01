@@ -3,6 +3,5 @@
 {"@id":"_mbbtype_l","symbol_ids":["_mbbtype_l"]}
 {"@id":"_mbsncat_s","symbol_ids":["_mbsncat_s"]}
 {"@id":"_sprintf_p_l","symbol_ids":["_sprintf_p_l"]}
-{"@id":"_tzset_nolock","symbol_ids":["_tzset_nolock"]}
 {"@id":"_umask","symbol_ids":["_umask"]}
 {"@id":"abort","symbol_ids":["abort"]}

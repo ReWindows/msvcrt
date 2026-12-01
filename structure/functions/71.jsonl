@@ -1,6 +1,5 @@
 {"@id":"??0bad_cast@@AAE@PBQBD@Z","symbol_ids":["??0bad_cast@@AAE@PBQBD@Z","??0bad_cast@@AEAA@PEBQEBD@Z","??0bad_cast@@QAE@ABQBD@Z","??0bad_cast@@QEAA@AEBQEBD@Z"]}
 {"@id":"?_CopyException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@PEBXPEBU_s_ThrowInfo@@_N@Z","symbol_ids":["?_CopyException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@PEBXPEBU_s_ThrowInfo@@_N@Z"]}
 {"@id":"_get_current_locale","symbol_ids":["_get_current_locale"]}
-{"@id":"_inc","symbol_ids":["_inc"]}
 {"@id":"_output_l","symbol_ids":["_output_l"]}
 {"@id":"_vfwprintf_l","symbol_ids":["_vfwprintf_l"]}

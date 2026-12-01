@@ -3,10 +3,8 @@
 {"@id":"__endstdio","symbol_ids":["__endstdio"]}
 {"@id":"__initconin","symbol_ids":["__initconin"]}
 {"@id":"_get_errno_from_oserr","symbol_ids":["_get_errno_from_oserr"]}
-{"@id":"_getcwd$fin$0","symbol_ids":["_getcwd$fin$0","_getdcwd$fin$0","_putenv$fin$0","_wgetcwd$fin$0","_wgetdcwd$fin$0","_wputenv$fin$0"]}
 {"@id":"_getwch","symbol_ids":["_getwch"]}
 {"@id":"_mbscat_s","symbol_ids":["_mbscat_s"]}
 {"@id":"_strtoui64","symbol_ids":["_strtoui64"]}
 {"@id":"mbsrtowcs_s","symbol_ids":["mbsrtowcs_s"]}
 {"@id":"strcmp","symbol_ids":["strcmp"]}
-{"@id":"wcomexecmd","symbol_ids":["wcomexecmd"]}

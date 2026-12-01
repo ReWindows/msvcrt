@@ -4,5 +4,4 @@
 {"@id":"_ctime32_s","symbol_ids":["_ctime32_s"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
 {"@id":"_iswalnum_l","symbol_ids":["_iswalnum_l"]}
-{"@id":"_wcslwr_s_l_stat","symbol_ids":["_wcslwr_s_l_stat"]}
 {"@id":"wcsrtombs_s","symbol_ids":["wcsrtombs_s"]}

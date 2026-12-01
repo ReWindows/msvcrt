@@ -2,6 +2,5 @@
 {"@id":"_cwprintf","symbol_ids":["_cwprintf"]}
 {"@id":"_ismbcgraph_l","symbol_ids":["_ismbcgraph_l"]}
 {"@id":"_ungetc_nolock","symbol_ids":["_ungetc_nolock"]}
-{"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$1","symbol_ids":["`__ExceptionPtr::_CurrentException'::`1'::dtor$1"]}
 {"@id":"iswalnum","symbol_ids":["iswalnum"]}
 {"@id":"iswgraph","symbol_ids":["iswgraph"]}

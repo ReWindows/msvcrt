@@ -3,5 +3,4 @@
 {"@id":"_fprintf_l","symbol_ids":["_fprintf_l"]}
 {"@id":"_isprint_l","symbol_ids":["_isprint_l"]}
 {"@id":"_stdin_winput_s","symbol_ids":["_stdin_winput_s"]}
-{"@id":"ctrlevent_capture","symbol_ids":["ctrlevent_capture"]}
 {"@id":"fflush","symbol_ids":["fflush"]}

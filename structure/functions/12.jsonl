@@ -3,5 +3,3 @@
 {"@id":"_mbsnbcpy","symbol_ids":["_mbsnbcpy"]}
 {"@id":"_vwprintf_l","symbol_ids":["_vwprintf_l"]}
 {"@id":"wcsncmp","symbol_ids":["wcsncmp"]}
-{"@id":"winit_namebuf","symbol_ids":["winit_namebuf"]}
-{"@id":"write_string","symbol_ids":["write_string"]}

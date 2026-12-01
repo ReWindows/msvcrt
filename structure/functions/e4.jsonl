@@ -1,8 +1,5 @@
 {"@id":"_Getmonths_l","symbol_ids":["_Getmonths_l"]}
 {"@id":"__CxxCallCatchBlock","symbol_ids":["__CxxCallCatchBlock"]}
-{"@id":"__lock_fhandle$fin$0","symbol_ids":["__lock_fhandle$fin$0"]}
 {"@id":"_fcvt","symbol_ids":["_fcvt"]}
 {"@id":"_scalb","symbol_ids":["_scalb"]}
 {"@id":"raise","symbol_ids":["raise"]}
-{"@id":"shortsort","symbol_ids":["shortsort"]}
-{"@id":"x64toa_s","symbol_ids":["x64toa_s"]}

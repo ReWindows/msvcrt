@@ -4,5 +4,4 @@
 {"@id":"_ioterm","symbol_ids":["_ioterm"]}
 {"@id":"_spawnlp","symbol_ids":["_spawnlp"]}
 {"@id":"localeconv","symbol_ids":["localeconv"]}
-{"@id":"parse_cmdline","symbol_ids":["parse_cmdline"]}
 {"@id":"wcstombs","symbol_ids":["wcstombs"]}

@@ -6,6 +6,4 @@
 {"@id":"_tmpfile_helper","symbol_ids":["_tmpfile_helper"]}
 {"@id":"_toupper","symbol_ids":["_toupper"]}
 {"@id":"_wfopen","symbol_ids":["_wfopen"]}
-{"@id":"_wsetlocale$fin$0","symbol_ids":["_wsetlocale$fin$0"]}
 {"@id":"iswprint","symbol_ids":["iswprint"]}
-{"@id":"shortsort_s","symbol_ids":["shortsort_s"]}

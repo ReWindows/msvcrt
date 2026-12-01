@@ -1,4 +1,3 @@
-{"@id":"LcidFromHexString","symbol_ids":["LcidFromHexString"]}
 {"@id":"_Strftime","symbol_ids":["_Strftime"]}
 {"@id":"__getmainargs","symbol_ids":["__getmainargs"]}
 {"@id":"_fpclass","symbol_ids":["_fpclass"]}
@@ -6,5 +5,4 @@
 {"@id":"_getws","symbol_ids":["_getws"]}
 {"@id":"_snprintf_c_l","symbol_ids":["_snprintf_c_l"]}
 {"@id":"ctime","symbol_ids":["ctime"]}
-{"@id":"fread_s$fin$0","symbol_ids":["fread_s$fin$0"]}
 {"@id":"wcsncpy","symbol_ids":["wcsncpy"]}

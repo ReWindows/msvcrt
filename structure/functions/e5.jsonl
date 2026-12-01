@@ -1,6 +1,5 @@
 {"@id":"__wdtoxmode","symbol_ids":["__wdtoxmode"]}
 {"@id":"_aligned_realloc","symbol_ids":["_aligned_realloc","_aligned_realloc_dbg"]}
 {"@id":"_localtime64","symbol_ids":["_localtime64"]}
-{"@id":"_updatetlocinfoEx_nolock","symbol_ids":["_updatetlocinfoEx_nolock"]}
 {"@id":"exit","symbol_ids":["exit"]}
 {"@id":"towlower","symbol_ids":["towlower"]}

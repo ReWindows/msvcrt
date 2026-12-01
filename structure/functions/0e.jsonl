@@ -1,3 +1,4 @@
+{"@id":"?_CallMemberFunction1@@YAXQEAX00@Z","symbol_ids":["?_CallMemberFunction1@@YAXQEAX00@Z"]}
 {"@id":"_IsExceptionObjectToBeDestroyed","symbol_ids":["_IsExceptionObjectToBeDestroyed"]}
 {"@id":"_mbsnccnt","symbol_ids":["_mbsnccnt"]}
 {"@id":"_mbsncpy_s_l","symbol_ids":["_mbsncpy_s_l"]}
@@ -8,4 +9,3 @@
 {"@id":"_vsprintf_p_l","symbol_ids":["_vsprintf_p_l"]}
 {"@id":"tan","symbol_ids":["tan"]}
 {"@id":"toupper","symbol_ids":["toupper"]}
-{"@id":"write_char#3","symbol_ids":["write_char"]}

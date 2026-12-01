@@ -2,7 +2,4 @@
 {"@id":"_encode_pointer","symbol_ids":["_encode_pointer"]}
 {"@id":"_fstati64","symbol_ids":["_fstati64"]}
 {"@id":"_ismbcalpha","symbol_ids":["_ismbcalpha"]}
-{"@id":"`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''","symbol_ids":["`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''"]}
-{"@id":"cvtdate","symbol_ids":["cvtdate"]}
 {"@id":"sin","symbol_ids":["sin"]}
-{"@id":"wadd","symbol_ids":["wadd"]}

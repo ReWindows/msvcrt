@@ -6,5 +6,4 @@
 {"@id":"_strerror","symbol_ids":["_strerror"]}
 {"@id":"_wexecle","symbol_ids":["_wexecle"]}
 {"@id":"_wfreopen_s","symbol_ids":["_wfreopen_s"]}
-{"@id":"splitexp#5","symbol_ids":["splitexp"]}
 {"@id":"ungetc","symbol_ids":["ungetc"]}

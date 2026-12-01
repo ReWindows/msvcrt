@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62412,"/size":556,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177200,"/size":1888,"@id":"_assert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104800,"/size":96,"@id":"_heapchk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120432,"/size":20,"@id":"_mktemp_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476416,"/size":37,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105888,"/size":80,"@id":"free"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478976,"/size":24,"@id":"setvbuf$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":552,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176736,"/size":1904,"@id":"_assert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103696,"/size":96,"@id":"_heapchk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119424,"/size":12,"@id":"_mktemp_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104768,"/size":80,"@id":"free"}

@@ -1,7 +1,5 @@
 {"@id":"??1bad_alloc@std@@UEAA@XZ","symbol_ids":["??1bad_alloc@std@@UEAA@XZ"]}
-{"@id":"__RTDynamicCast$filt$0","symbol_ids":["__RTDynamicCast$filt$0","_heapwalk$filt$0"]}
 {"@id":"_mbsnbset_l","symbol_ids":["_mbsnbset_l"]}
 {"@id":"_mbstrnlen_l","symbol_ids":["_mbstrnlen_l"]}
 {"@id":"_snwscanf","symbol_ids":["_snwscanf"]}
-{"@id":"_wcsupr_s_l_stat","symbol_ids":["_wcsupr_s_l_stat"]}
 {"@id":"wscanf","symbol_ids":["wscanf"]}

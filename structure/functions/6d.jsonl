@@ -1,7 +1,6 @@
 {"@id":"??4DName@@QEAAAEAV0@PEBD@Z","symbol_ids":["??4DName@@QEAAAEAV0@PEBD@Z"]}
 {"@id":"?getECSUDataType@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getECSUDataType@UnDecorator@@CA?AVDName@@XZ"]}
 {"@id":"_cprintf","symbol_ids":["_cprintf"]}
-{"@id":"_dup_nolock$fin$0","symbol_ids":["_dup_nolock$fin$0"]}
 {"@id":"_ftime32_s","symbol_ids":["_ftime32_s"]}
 {"@id":"_mbstok_s_l","symbol_ids":["_mbstok_s_l"]}
 {"@id":"_snwscanf_s","symbol_ids":["_snwscanf_s"]}

@@ -1,9 +1,7 @@
 {"@id":"?getEnumType@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getEnumType@UnDecorator@@CA?AVDName@@XZ"]}
 {"@id":"__strgtold12_decimal_point","symbol_ids":["__strgtold12_decimal_point"]}
-{"@id":"_cgets_s$fin$0","symbol_ids":["_cgets_s$fin$0","_cputs$fin$0","_cputws$fin$0"]}
 {"@id":"_fscanf_l","symbol_ids":["_fscanf_l"]}
 {"@id":"_mbbtombc","symbol_ids":["_mbbtombc"]}
-{"@id":"_tmpfile_helper$fin$0","symbol_ids":["_tmpfile_helper$fin$0"]}
 {"@id":"_wcenvarg","symbol_ids":["_wcenvarg"]}
 {"@id":"_wfindfirst64","symbol_ids":["_wfindfirst64"]}
 {"@id":"_wscanf_s_l","symbol_ids":["_wscanf_s_l"]}

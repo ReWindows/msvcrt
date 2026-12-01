@@ -9,4 +9,3 @@
 {"@id":"_vprintf_p_l","symbol_ids":["_vprintf_p_l"]}
 {"@id":"atan2f","symbol_ids":["atan2f"]}
 {"@id":"wcstol","symbol_ids":["wcstol"]}
-{"@id":"wfind","symbol_ids":["wfind"]}

@@ -1,7 +1,5 @@
 {"@id":"??0bad_typeid@@QEAA@PEBD@Z","symbol_ids":["??0bad_typeid@@QEAA@PEBD@Z"]}
 {"@id":"?_Get_deleter@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEBAPEAXAEBVtype_info@@@Z","symbol_ids":["?_Get_deleter@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEBAPEAXAEBVtype_info@@@Z"]}
-{"@id":"__updatetlocinfo$fin$0","symbol_ids":["__updatetlocinfo$fin$0"]}
-{"@id":"_expandtime","symbol_ids":["_expandtime"]}
 {"@id":"_flushall","symbol_ids":["_flushall"]}
 {"@id":"_mbstok_s","symbol_ids":["_mbstok_s"]}
 {"@id":"_mktime32","symbol_ids":["_mktime32"]}

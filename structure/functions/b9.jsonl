@@ -1,4 +1,3 @@
 {"@id":"_cwscanf_s","symbol_ids":["_cwscanf_s"]}
-{"@id":"_getch$fin$0","symbol_ids":["_getch$fin$0","_getche$fin$0","_getwch$fin$0","_getwche$fin$0","_kbhit$fin$0","_putch$fin$0","_putwch$fin$0","_ungetch$fin$0","_ungetwch$fin$0"]}
 {"@id":"_umask_s","symbol_ids":["_umask_s"]}
 {"@id":"sinf","symbol_ids":["sinf"]}

@@ -4,4 +4,3 @@
 {"@id":"_set_errno_from_matherr","symbol_ids":["_set_errno_from_matherr"]}
 {"@id":"_strxfrm_l","symbol_ids":["_strxfrm_l"]}
 {"@id":"_wcstombs_l_helper","symbol_ids":["_wcstombs_l_helper"]}
-{"@id":"write_multi_char#1","symbol_ids":["write_multi_char"]}

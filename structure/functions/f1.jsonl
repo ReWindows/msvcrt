@@ -1,8 +1,7 @@
+{"@id":"?_CallMemberFunction2@@YAXQEAX00H@Z","symbol_ids":["?_CallMemberFunction2@@YAXQEAX00H@Z"]}
 {"@id":"?getString@charNode@@UEBAPEADPEADH@Z","symbol_ids":["?getString@charNode@@UEBAPEADPEADH@Z"]}
 {"@id":"_decomp","symbol_ids":["_decomp"]}
 {"@id":"_lfind","symbol_ids":["_lfind"]}
 {"@id":"_lrotl","symbol_ids":["_lrotl","_rotl"]}
-{"@id":"_tzset_nolock$fin$0","symbol_ids":["_tzset_nolock$fin$0"]}
 {"@id":"_wexecl","symbol_ids":["_wexecl"]}
 {"@id":"_wgetenv_s","symbol_ids":["_wgetenv_s"]}
-{"@id":"write_multi_char#2","symbol_ids":["write_multi_char"]}

@@ -3,4 +3,3 @@
 {"@id":"_vfprintf_l","symbol_ids":["_vfprintf_l"]}
 {"@id":"fopen","symbol_ids":["fopen"]}
 {"@id":"iscntrl","symbol_ids":["iscntrl"]}
-{"@id":"write_char#1","symbol_ids":["write_char"]}

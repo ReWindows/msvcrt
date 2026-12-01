@@ -1,10 +1,7 @@
-{"/rva":57972,"/size":48,"/vaddr":4564509300,"@id":"??_5DName@@QEAAAEAV0@AEBV0@@Z"}
-{"/rva":504488,"/size":0,"/vaddr":4564955816,"@id":"??_C@_0P@LFMMIPAE@File?5too?5large?$AA@"}
-{"/rva":590808,"/size":0,"/vaddr":4565042136,"@id":"??_R0?AVtype_info@@@8"}
-{"/procedure_size":177,"/rva":38620,"/size":177,"/vaddr":4564489948,"@id":"IsRootUNCName"}
-{"/rva":200048,"/size":16,"/vaddr":4564651376,"@id":"__NLG_Dispatch2"}
-{"/rva":521104,"/size":0,"/vaddr":4564972432,"@id":"__real@3fa5555555555502"}
-{"/rva":516936,"/size":0,"/vaddr":4564968264,"@id":"__real@4070000000000000"}
-{"/procedure_size":42,"/rva":476368,"/size":42,"/vaddr":4564927696,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr>'::`1'::catch$0"}
-{"/rva":98608,"/size":292,"/vaddr":4564549936,"@id":"system"}
-{"/procedure_size":110,"/rva":12044,"/size":110,"/vaddr":4564463372,"@id":"xtow"}
+{"/rva":52188,"/size":44,"/vaddr":4564503516,"@id":"??_5DName@@QEAAAEAV0@AEBV0@@Z"}
+{"/rva":500472,"/size":0,"/vaddr":4564951800,"@id":"??_C@_0P@LFMMIPAE@File?5too?5large?$AA@"}
+{"/rva":586712,"/size":0,"/vaddr":4565038040,"@id":"??_R0?AVtype_info@@@8"}
+{"/rva":199488,"/size":16,"/vaddr":4564650816,"@id":"__NLG_Dispatch2"}
+{"/rva":517088,"/size":0,"/vaddr":4564968416,"@id":"__real@3fa5555555555502"}
+{"/rva":512920,"/size":0,"/vaddr":4564964248,"@id":"__real@4070000000000000"}
+{"/rva":97088,"/size":288,"/vaddr":4564548416,"@id":"system"}

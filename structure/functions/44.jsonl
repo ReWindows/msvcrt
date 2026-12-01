@@ -1,6 +1,4 @@
 {"@id":"?_InitBadAllocException@__ExceptionPtr@@CA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ","symbol_ids":["?_InitBadAllocException@__ExceptionPtr@@CA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"]}
-{"@id":"FindHandler","symbol_ids":["FindHandler"]}
-{"@id":"__FrameUnwindToState$filt$0","symbol_ids":["__FrameUnwindToState$filt$0"]}
 {"@id":"_get_wpgmptr","symbol_ids":["_get_wpgmptr"]}
 {"@id":"_ismbcalpha_l","symbol_ids":["_ismbcalpha_l"]}
 {"@id":"_makepath_s","symbol_ids":["_makepath_s"]}

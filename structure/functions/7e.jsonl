@@ -4,8 +4,6 @@
 {"@id":"_itoa","symbol_ids":["_itoa"]}
 {"@id":"_lock_file","symbol_ids":["_lock_file"]}
 {"@id":"_mtinitlocks","symbol_ids":["_mtinitlocks"]}
-{"@id":"add","symbol_ids":["add"]}
 {"@id":"remove","symbol_ids":["remove"]}
 {"@id":"sqrt","symbol_ids":["sqrt"]}
-{"@id":"tan_piby4","symbol_ids":["tan_piby4"]}
 {"@id":"wcsncpy_s","symbol_ids":["wcsncpy_s"]}

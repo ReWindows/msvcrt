@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45732,"/size":623,"@id":"FindHandlerForForeignException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":246932,"/size":464,"@id":"_NMSG_WRITE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476057,"/size":46,"@id":"__FrameUnwindToState$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238752,"/size":96,"@id":"_amsg_exit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110976,"/size":56,"@id":"_putwch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410512,"/size":128,"@id":"asctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246036,"/size":452,"@id":"_NMSG_WRITE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237696,"/size":96,"@id":"_amsg_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":52,"@id":"_putwch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408288,"/size":128,"@id":"asctime"}

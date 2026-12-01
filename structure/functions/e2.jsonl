@@ -3,4 +3,3 @@
 {"@id":"_get_errno","symbol_ids":["_get_errno"]}
 {"@id":"_i64tow_s","symbol_ids":["_i64tow_s"]}
 {"@id":"wcscspn","symbol_ids":["wcscspn"]}
-{"@id":"wcstoxlX","symbol_ids":["wcstoxlX"]}

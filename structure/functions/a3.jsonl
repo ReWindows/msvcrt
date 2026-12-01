@@ -1,10 +1,8 @@
-{"@id":"ReadStringDelimited#9","symbol_ids":["ReadStringDelimited"]}
 {"@id":"__wtomb_environ","symbol_ids":["__wtomb_environ"]}
 {"@id":"_fputwc_nolock","symbol_ids":["_fputwc_nolock"]}
 {"@id":"_mbsdec","symbol_ids":["_mbsdec"]}
 {"@id":"_mbsnbicmp","symbol_ids":["_mbsnbicmp"]}
 {"@id":"_mbstowcs_l_helper","symbol_ids":["_mbstowcs_l_helper"]}
-{"@id":"_mtinitlocknum$fin$0","symbol_ids":["_mtinitlocknum$fin$0"]}
 {"@id":"_scprintf","symbol_ids":["_scprintf"]}
 {"@id":"_spawnl","symbol_ids":["_spawnl"]}
 {"@id":"floor","symbol_ids":["floor"]}

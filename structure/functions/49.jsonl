@@ -1,7 +1,4 @@
 {"@id":"??4?$shared_ptr@V__ExceptionPtr@@@std@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$shared_ptr@V__ExceptionPtr@@@std@@QEAAAEAV01@$$QEAV01@@Z"]}
-{"@id":"__crtGetLocaleInfoA_stat","symbol_ids":["__crtGetLocaleInfoA_stat"]}
 {"@id":"_wputenv","symbol_ids":["_wputenv"]}
-{"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$0","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::dtor$0"]}
 {"@id":"fgets","symbol_ids":["fgets"]}
-{"@id":"match","symbol_ids":["match"]}
 {"@id":"strtol","symbol_ids":["strtol"]}

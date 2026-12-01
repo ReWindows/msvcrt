@@ -9,7 +9,6 @@
 {"@id":"_sprintf_s_l","symbol_ids":["_sprintf_s_l"]}
 {"@id":"_stbuf","symbol_ids":["_stbuf"]}
 {"@id":"_wcsdup","symbol_ids":["_wcsdup"]}
-{"@id":"_wfreopen_helper$fin$0","symbol_ids":["_wfreopen_helper$fin$0","fputws$fin$0"]}
 {"@id":"ispunct","symbol_ids":["ispunct"]}
 {"@id":"iswctype","symbol_ids":["iswctype"]}
 {"@id":"wcstombs_s","symbol_ids":["wcstombs_s"]}

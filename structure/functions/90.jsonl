@@ -1,11 +1,8 @@
 {"@id":"__wsetargv","symbol_ids":["__wsetargv"]}
-{"@id":"_cgetws_s$fin$0","symbol_ids":["_cgetws_s$fin$0"]}
 {"@id":"_cprintf_s","symbol_ids":["_cprintf_s"]}
 {"@id":"_execv","symbol_ids":["_execv"]}
 {"@id":"_heapset","symbol_ids":["_heapset"]}
 {"@id":"_ismbbpunct_l","symbol_ids":["_ismbbpunct_l"]}
-{"@id":"_open$fin$0","symbol_ids":["_open$fin$0"]}
 {"@id":"_setsystime","symbol_ids":["_setsystime"]}
 {"@id":"_strnicmp_l","symbol_ids":["_strnicmp_l"]}
-{"@id":"`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''","symbol_ids":["`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''"]}
 {"@id":"wcstok_s","symbol_ids":["wcstok_s"]}

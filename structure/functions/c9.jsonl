@@ -7,5 +7,4 @@
 {"@id":"_strcats","symbol_ids":["_strcats"]}
 {"@id":"_wcsftime_l","symbol_ids":["_wcsftime_l"]}
 {"@id":"_wcstol_l","symbol_ids":["_wcstol_l"]}
-{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$0","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$0"]}
 {"@id":"tmpnam_s","symbol_ids":["tmpnam_s"]}
