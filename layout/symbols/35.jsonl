@@ -8,7 +8,7 @@
 {"/rva":428672,"/size":16,"/vaddr":4564880000,"@id":"_controlfp"}
 {"/rva":132216,"/size":960,"/vaddr":4564583544,"@id":"_fstat64i32"}
 {"/rva":5248,"/size":112,"/vaddr":4564456576,"@id":"_isdigit_l"}
-{"/rva":609540,"/size":0,"/vaddr":4565060868,"@id":"_osver"}
+{"/rva":609524,"/size":0,"/vaddr":4565060852,"@id":"_osver"}
 {"/rva":12224,"/size":32,"/vaddr":4564463552,"@id":"_ui64tow_s"}
 {"/procedure_size":19,"/rva":480080,"/size":19,"/vaddr":4564931408,"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$4"}
 {"/rva":305360,"/size":32,"/vaddr":4564756688,"@id":"vprintf_s"}

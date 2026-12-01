@@ -1,6 +1,6 @@
 {"/rva":531940,"/size":0,"/vaddr":4564983268,"@id":"??_C@_03ONILCKOB@_yn?$AA@"}
-{"/rva":506112,"/size":0,"/vaddr":4564957440,"@id":"??_C@_0L@OEKOPBEL@australian?$AA@"}
-{"/rva":609488,"/size":0,"/vaddr":4565060816,"@id":"__argv"}
+{"/rva":507144,"/size":0,"/vaddr":4564958472,"@id":"??_C@_0L@OEKOPBEL@australian?$AA@"}
+{"/rva":609472,"/size":0,"/vaddr":4565060800,"@id":"__argv"}
 {"/rva":487520,"/size":0,"/vaddr":4564938848,"@id":"__imp_GetDriveTypeA"}
 {"/rva":487192,"/size":0,"/vaddr":4564938520,"@id":"__imp_ReadConsoleW"}
 {"/rva":75776,"/size":272,"/vaddr":4564527104,"@id":"__unDName"}
