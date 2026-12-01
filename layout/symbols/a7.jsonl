@@ -1,9 +1,9 @@
-{"/rva":528520,"/size":0,"/vaddr":4564979848,"@id":"??_C@_08KOFANOFK@coclass?5@"}
+{"/rva":528536,"/size":0,"/vaddr":4564979864,"@id":"??_C@_08KOFANOFK@coclass?5@"}
 {"/rva":52880,"/size":136,"/vaddr":4564504208,"@id":"?_ExecutionInCatch@@YAHPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
 {"/rva":517936,"/size":0,"/vaddr":4564969264,"@id":"__guard_eh_cont_table"}
 {"/rva":516832,"/size":0,"/vaddr":4564968160,"@id":"__imp_SetEndOfFile"}
 {"/rva":214080,"/size":1248,"/vaddr":4564665408,"@id":"__init_monetary"}
-{"/rva":555064,"/size":0,"/vaddr":4565006392,"@id":"__real@3fb5555555555557"}
+{"/rva":555080,"/size":0,"/vaddr":4565006408,"@id":"__real@3fb5555555555557"}
 {"/rva":153120,"/size":208,"/vaddr":4564604448,"@id":"_mbcjmstojis_l"}
 {"/procedure_size":28,"/rva":503670,"/size":28,"/vaddr":4564954998,"@id":"_pipe$fin$1"}
 {"/procedure_size":25,"/rva":504208,"/size":25,"/vaddr":4564955536,"@id":"_wdupenv_s$fin$0"}
