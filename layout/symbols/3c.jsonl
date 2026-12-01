@@ -2,9 +2,9 @@
 {"/rva":511032,"/size":0,"/vaddr":4564962360,"@id":"??_C@_1BC@BGLIFPF@?$AAN?$AAo?$AAv?$AAe?$AAm?$AAb?$AAe?$AAr?$AA?$AA@"}
 {"/rva":590552,"/size":0,"/vaddr":4565041880,"@id":"??_R0?AV__non_rtti_object@@@8"}
 {"/rva":487120,"/size":0,"/vaddr":4564938448,"@id":"__imp_WriteConsoleW"}
-{"/rva":249920,"/size":224,"/vaddr":4564701248,"@id":"__initstdio"}
+{"/rva":249808,"/size":224,"/vaddr":4564701136,"@id":"__initstdio"}
 {"/rva":586688,"/size":0,"/vaddr":4565038016,"@id":"__ptmbcinfo"}
 {"/rva":4496,"/size":240,"/vaddr":4564455824,"@id":"_atof_l"}
-{"/procedure_size":177,"/rva":167256,"/size":177,"/vaddr":4564618584,"@id":"_copytlocinfo_nolock"}
+{"/procedure_size":177,"/rva":167272,"/size":177,"/vaddr":4564618600,"@id":"_copytlocinfo_nolock"}
 {"/rva":370320,"/size":112,"/vaddr":4564821648,"@id":"_strnicmp"}
 {"/rva":10624,"/size":96,"/vaddr":4564461952,"@id":"_ui64toa"}

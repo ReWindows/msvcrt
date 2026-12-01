@@ -4,7 +4,7 @@
 {"/rva":532952,"/size":0,"/vaddr":4564984280,"@id":"??_R2DNameStatusNode@@8"}
 {"/rva":532800,"/size":0,"/vaddr":4564984128,"@id":"??_R3pDNameNode@@8"}
 {"/rva":83152,"/size":0,"/vaddr":4564534480,"@id":"?__ExceptionPtrCurrentException@@YAXPEAX@Z"}
-{"/rva":240464,"/size":0,"/vaddr":4564691792,"@id":"_CrtSetDbgFlag"}
+{"/rva":104720,"/size":0,"/vaddr":4564556048,"@id":"_CrtSetDbgFlag"}
 {"/rva":488096,"/size":0,"/vaddr":4564939424,"@id":"__imp_CreateProcessA"}
 {"/rva":487208,"/size":0,"/vaddr":4564938536,"@id":"__imp_DebugBreak"}
 {"/rva":522856,"/size":0,"/vaddr":4564974184,"@id":"__real@3f56c16c16c16c17"}
@@ -15,4 +15,4 @@
 {"/procedure_size":25,"/rva":479086,"/size":25,"/vaddr":4564930414,"@id":"_tzset$fin$0"}
 {"/rva":12336,"/size":28,"/vaddr":4564463664,"@id":"_ultow_s"}
 {"/rva":94096,"/size":96,"/vaddr":4564545424,"@id":"_wexecv"}
-{"/procedure_size":25,"/rva":477930,"/size":25,"/vaddr":4564929258,"@id":"_wgetcwd$fin$0"}
+{"/procedure_size":25,"/rva":475559,"/size":25,"/vaddr":4564926887,"@id":"_wgetcwd$fin$0"}

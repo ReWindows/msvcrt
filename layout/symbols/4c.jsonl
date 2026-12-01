@@ -9,10 +9,10 @@
 {"/rva":207776,"/size":376,"/vaddr":4564659104,"@id":"__report_gsfailure"}
 {"/rva":488464,"/size":0,"/vaddr":4564939792,"@id":"__xc_z"}
 {"/rva":8512,"/size":32,"/vaddr":4564459840,"@id":"_chvalidator"}
-{"/rva":313280,"/size":144,"/vaddr":4564764608,"@id":"_fclose_nolock"}
-{"/rva":239488,"/size":80,"/vaddr":4564690816,"@id":"_get_winver"}
-{"/rva":242608,"/size":76,"/vaddr":4564693936,"@id":"_lock"}
+{"/rva":312768,"/size":144,"/vaddr":4564764096,"@id":"_fclose_nolock"}
+{"/rva":239392,"/size":80,"/vaddr":4564690720,"@id":"_get_winver"}
+{"/rva":242496,"/size":76,"/vaddr":4564693824,"@id":"_lock"}
 {"/procedure_size":1401,"/rva":385852,"/size":1401,"/vaddr":4564837180,"@id":"_store_winword"}
 {"/rva":30220,"/size":328,"/vaddr":4564481548,"@id":"_wfindfirst64i32"}
-{"/procedure_size":19,"/rva":476628,"/size":19,"/vaddr":4564927956,"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$1"}
+{"/procedure_size":19,"/rva":476697,"/size":19,"/vaddr":4564928025,"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$1"}
 {"/rva":399984,"/size":16,"/vaddr":4564851312,"@id":"gmtime"}

@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1534995547U || rva >= image_size) return nullptr;
+if (live_timestamp != 1722577049U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "c693da0ef4dcf3bc244661b9fd280fe12c3053fdd7b977712c0cf210831b2ef4"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "cb1b4231e1c96a78ce45124d7a8f414d50548d2c1cfb4ef945a7225af535019e"; }
 
 // RVA 0xA8D0; ??4__non_rtti_object@@QEAAAEAV0@AEBV0@@Z; PE export.
 [[nodiscard]] inline void* non_rtti_object_operator(void* self, const void* p0) {
@@ -533,15 +533,8 @@ inline void ExceptionPtr__RethrowException(const void* self) {
     target(self);
 }
 
-// RVA 0x19300; ??3@YAXPEAX@Z; PE export.
-inline void global_operator_delete(void* p0) {
-    using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19300U)));
-    target(p0);
-}
-
 // RVA 0x19310; ??_V@YAXPEAX@Z; PE export.
-inline void global_operator_delete_2(void* p0) {
+inline void global_operator_delete(void* p0) {
     using Fn = void (*)(void*);
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x19310U)));
     target(p0);
@@ -561,17 +554,24 @@ inline void global_operator_delete_2(void* p0) {
     return target(p0);
 }
 
-// RVA 0x27E30; ?length@charNode@@UEBAHXZ; PE export.
+// RVA 0x27E20; ?length@charNode@@UEBAHXZ; PE export.
 [[nodiscard]] inline std::int32_t charNode_length(const void* self) {
     using Fn = std::int32_t (*)(const void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27E30U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27E20U)));
     return target(self);
 }
 
-// RVA 0x30F40; ??3@YAXPEAX0@Z; PE export.
+// RVA 0x27EB0; ??3@YAXPEAX@Z; PE export.
+inline void global_operator_delete_2(void* p0) {
+    using Fn = void (*)(void*);
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x27EB0U)));
+    target(p0);
+}
+
+// RVA 0x30D30; ??3@YAXPEAX0@Z; PE export.
 inline void global_operator_delete_3(void* p0, void* p1) {
     using Fn = void (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30F40U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x30D30U)));
     target(p0, p1);
 }
 

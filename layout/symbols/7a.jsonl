@@ -9,10 +9,10 @@
 {"/rva":113680,"/size":288,"/vaddr":4564565008,"@id":"_getch_nolock"}
 {"/rva":28640,"/size":16,"/vaddr":4564479968,"@id":"_getdrives"}
 {"/rva":146448,"/size":64,"/vaddr":4564597776,"@id":"_mbslwr_l"}
-{"/rva":187008,"/size":172,"/vaddr":4564638336,"@id":"_wcserror_s"}
+{"/rva":187040,"/size":172,"/vaddr":4564638368,"@id":"_wcserror_s"}
 {"/rva":38592,"/size":12,"/vaddr":4564489920,"@id":"_wstat"}
-{"/procedure_size":27,"/rva":478722,"/size":27,"/vaddr":4564930050,"@id":"_wtempnam$fin$0"}
-{"/procedure_size":12,"/rva":476761,"/size":12,"/vaddr":4564928089,"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$3"}
-{"/procedure_size":243,"/rva":322308,"/size":243,"/vaddr":4564773636,"@id":"genfname"}
-{"/rva":315360,"/size":320,"/vaddr":4564766688,"@id":"putc"}
-{"/procedure_size":24,"/rva":479025,"/size":24,"/vaddr":4564930353,"@id":"ungetc$fin$0"}
+{"/procedure_size":27,"/rva":478780,"/size":27,"/vaddr":4564930108,"@id":"_wtempnam$fin$0"}
+{"/procedure_size":12,"/rva":476830,"/size":12,"/vaddr":4564928158,"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$3"}
+{"/procedure_size":243,"/rva":321996,"/size":243,"/vaddr":4564773324,"@id":"genfname"}
+{"/rva":314848,"/size":320,"/vaddr":4564766176,"@id":"putc"}
+{"/procedure_size":24,"/rva":478655,"/size":24,"/vaddr":4564929983,"@id":"ungetc$fin$0"}

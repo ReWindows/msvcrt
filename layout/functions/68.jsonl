@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54976,"/size":60,"@id":"??0pDNameNode@@QEAA@PEAVDName@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174732,"/size":20,"@id":"__get_sigabrt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174748,"/size":20,"@id":"__get_sigabrt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163472,"/size":16,"@id":"_calloc_dbg"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417128,"/size":391,"@id":"_cftof2_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108576,"/size":112,"@id":"_cgetws"}
-{"/cfg_edges":[],"/instructions":[],"/rva":250316,"/size":56,"@id":"_lock_file2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250204,"/size":56,"@id":"_lock_file2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373120,"/size":160,"@id":"_wcsicmp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318928,"/size":112,"@id":"ftell"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318416,"/size":112,"@id":"ftell"}

@@ -8,4 +8,4 @@
 {"/rva":512608,"/size":0,"/vaddr":4564963936,"@id":"__real@3f0951665d321061"}
 {"/rva":112960,"/size":304,"/vaddr":4564564288,"@id":"_filelength"}
 {"/rva":143440,"/size":224,"/vaddr":4564594768,"@id":"_mbschr_l"}
-{"/rva":298312,"/size":168,"/vaddr":4564749640,"@id":"vwscanf"}
+{"/rva":310452,"/size":172,"/vaddr":4564761780,"@id":"vwscanf"}

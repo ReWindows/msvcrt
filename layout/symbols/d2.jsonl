@@ -4,6 +4,6 @@
 {"/rva":423936,"/size":32,"/vaddr":4564875264,"@id":"_chgsignf"}
 {"/rva":124432,"/size":308,"/vaddr":4564575760,"@id":"_read"}
 {"/rva":90432,"/size":16,"/vaddr":4564541760,"@id":"_set_fileinfo"}
-{"/rva":299168,"/size":0,"/vaddr":4564750496,"@id":"_swprintf"}
+{"/rva":320720,"/size":0,"/vaddr":4564772048,"@id":"_swprintf"}
 {"/procedure_size":254,"/rva":25644,"/size":254,"/vaddr":4564476972,"@id":"_wcrtomb_s_l"}
 {"/rva":448704,"/size":224,"/vaddr":4564900032,"@id":"floorf"}

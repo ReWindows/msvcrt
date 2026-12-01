@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159696,"/size":240,"@id":"_mbspbrk_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105472,"/size":320,"@id":"_resetstkoflw"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34624,"/size":56,"@id":"_rmdir"}
-{"/cfg_edges":[],"/instructions":[],"/rva":478490,"/size":25,"@id":"_setmaxstdio$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478388,"/size":25,"@id":"_setmaxstdio$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215600,"/size":48,"@id":"_snwprintf_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102400,"/size":704,"@id":"_wdospawn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37888,"/size":384,"@id":"_wrename"}
-{"/cfg_edges":[],"/instructions":[],"/rva":476703,"/size":58,"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193072,"/size":272,"@id":"bsearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476772,"/size":58,"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193104,"/size":272,"@id":"bsearch"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382352,"/size":64,"@id":"wcscmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383456,"/size":64,"@id":"wcspbrk"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23728,"/size":64,"@id":"wctomb"}

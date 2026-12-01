@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82388,"/size":20,"@id":"?__SetState@@YAXPEA_KPEAU_DISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458772,"/size":648,"@id":"__remainder_piby2f_inline#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425168,"/size":48,"@id":"_finite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300272,"/size":240,"@id":"_snwprintf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315120,"/size":16,"@id":"getwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299632,"/size":240,"@id":"_snwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314608,"/size":16,"@id":"getwc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26576,"/size":16,"@id":"wcsrtombs"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":44224,"/size":64,"@id":"??_Ebad_exception@std@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318428,"/size":500,"@id":"_ftell_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317916,"/size":500,"@id":"_ftell_nolock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90352,"/size":80,"@id":"_get_fileinfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138592,"/size":16,"@id":"_ismbcprint"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116096,"/size":276,"@id":"_setmode"}

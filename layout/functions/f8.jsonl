@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":13376,"/size":32,"@id":"_iswxdigit_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431232,"/size":240,"@id":"_logbf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368800,"/size":32,"@id":"_stricoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":303776,"/size":32,"@id":"_vprintf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":304832,"/size":32,"@id":"_vsnprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303136,"/size":32,"@id":"_vprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303968,"/size":32,"@id":"_vsnprintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377424,"/size":96,"@id":"_wcsupr_s_l"}

@@ -8,7 +8,7 @@
 {"/rva":5120,"/size":112,"/vaddr":4564456448,"@id":"_iscntrl_l"}
 {"/rva":136000,"/size":32,"/vaddr":4564587328,"@id":"_ismbbkalnum"}
 {"/rva":160656,"/size":304,"/vaddr":4564611984,"@id":"_mbsset_s"}
-{"/rva":229128,"/size":160,"/vaddr":4564680456,"@id":"_safecrt_atoflt"}
+{"/rva":229032,"/size":160,"/vaddr":4564680360,"@id":"_safecrt_atoflt"}
 {"/rva":369952,"/size":288,"/vaddr":4564821280,"@id":"_strncoll_l"}
 {"/rva":105952,"/size":224,"/vaddr":4564557280,"@id":"malloc"}
 {"/rva":461376,"/size":752,"/vaddr":4564912704,"@id":"tanhf"}

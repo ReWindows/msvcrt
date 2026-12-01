@@ -7,9 +7,9 @@
 {"/rva":531864,"/size":0,"/vaddr":4564983192,"@id":"??_R1A@?0A@EA@exception@@8"}
 {"/rva":82976,"/size":0,"/vaddr":4564534304,"@id":"?__ExceptionPtrDestroy@@YAXPEAX@Z"}
 {"/rva":67380,"/size":680,"/vaddr":4564518708,"@id":"?getDimension@UnDecorator@@CA?AVDName@@_N@Z"}
-{"/rva":240464,"/size":0,"/vaddr":4564691792,"@id":"_CrtDbgReportV"}
+{"/rva":104720,"/size":0,"/vaddr":4564556048,"@id":"_CrtDbgReportV"}
 {"/rva":51448,"/size":280,"/vaddr":4564502776,"@id":"_UnwindNestedFrames"}
 {"/rva":516904,"/size":0,"/vaddr":4564968232,"@id":"__real@3fc99999999643a3"}
 {"/rva":12208,"/size":48,"/vaddr":4564463536,"@id":"_itow_s"}
-{"/rva":313424,"/size":128,"/vaddr":4564764752,"@id":"fclose"}
-{"/rva":224656,"/size":112,"/vaddr":4564675984,"@id":"sscanf_s"}
+{"/rva":312912,"/size":128,"/vaddr":4564764240,"@id":"fclose"}
+{"/rva":224560,"/size":112,"/vaddr":4564675888,"@id":"sscanf_s"}
