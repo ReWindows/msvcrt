@@ -1,4 +1,5 @@
 {"@id":"__BuildCatchObject","symbol_ids":["__BuildCatchObject"]}
+{"@id":"__memset_spec_avx_ermsb_repmovsb","symbol_ids":["__memset_spec_avx_ermsb_repmovsb"]}
 {"@id":"__termcon","symbol_ids":["__termcon"]}
 {"@id":"_cftoe_l","symbol_ids":["_cftoe_l"]}
 {"@id":"_freebuf","symbol_ids":["_freebuf"]}

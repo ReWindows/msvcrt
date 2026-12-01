@@ -1,14 +1,14 @@
-{"/rva":92832,"/size":48,"/vaddr":4564544160,"@id":"??9type_info@@QEBAHAEBV0@@Z"}
-{"/rva":531168,"/size":0,"/vaddr":4564982496,"@id":"??_C@_05ECHIKDO@asinf@"}
-{"/rva":550256,"/size":0,"/vaddr":4565001584,"@id":"??_R2exception@@8"}
-{"/procedure_size":307,"/rva":31540,"/size":307,"/vaddr":4564482868,"@id":"__CRTDLL_INIT"}
-{"/rva":505096,"/size":0,"/vaddr":4564956424,"@id":"__imp_ExitThread"}
-{"/rva":531208,"/size":0,"/vaddr":4564982536,"@id":"__real@3c7a2b7f222f65e0"}
-{"/rva":548840,"/size":0,"/vaddr":4565000168,"@id":"__real@3f2d5daf289c385a"}
-{"/rva":435136,"/size":76,"/vaddr":4564886464,"@id":"_fassign_l"}
-{"/rva":146352,"/size":48,"/vaddr":4564597680,"@id":"_ismbbalnum_l"}
-{"/rva":629608,"/size":0,"/vaddr":4565080936,"@id":"_pgmptr"}
-{"/rva":424592,"/size":832,"/vaddr":4564875920,"@id":"_wasctime_s"}
-{"/rva":324944,"/size":48,"/vaddr":4564776272,"@id":"_wprintf_s_l"}
-{"/procedure_size":44,"/rva":493245,"/size":44,"/vaddr":4564944573,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
-{"/rva":206160,"/size":112,"/vaddr":4564657488,"@id":"getenv"}
+{"/rva":93888,"/size":48,"/vaddr":4564545216,"@id":"??9type_info@@QEBAHAEBV0@@Z"}
+{"/rva":543488,"/size":0,"/vaddr":4564994816,"@id":"??_C@_05ECHIKDO@asinf@"}
+{"/rva":562624,"/size":0,"/vaddr":4565013952,"@id":"??_R2exception@@8"}
+{"/procedure_size":307,"/rva":31700,"/size":307,"/vaddr":4564483028,"@id":"__CRTDLL_INIT"}
+{"/rva":517392,"/size":0,"/vaddr":4564968720,"@id":"__imp_ExitThread"}
+{"/rva":543528,"/size":0,"/vaddr":4564994856,"@id":"__real@3c7a2b7f222f65e0"}
+{"/rva":561160,"/size":0,"/vaddr":4565012488,"@id":"__real@3f2d5daf289c385a"}
+{"/rva":441156,"/size":76,"/vaddr":4564892484,"@id":"_fassign_l"}
+{"/rva":147536,"/size":48,"/vaddr":4564598864,"@id":"_ismbbalnum_l"}
+{"/rva":645992,"/size":0,"/vaddr":4565097320,"@id":"_pgmptr"}
+{"/rva":430544,"/size":832,"/vaddr":4564881872,"@id":"_wasctime_s"}
+{"/rva":327872,"/size":48,"/vaddr":4564779200,"@id":"_wprintf_s_l"}
+{"/procedure_size":44,"/rva":501870,"/size":44,"/vaddr":4564953198,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/rva":207344,"/size":112,"/vaddr":4564658672,"@id":"getenv"}

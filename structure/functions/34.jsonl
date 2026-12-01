@@ -1,5 +1,6 @@
 {"@id":"ExFilterRethrow","symbol_ids":["ExFilterRethrow"]}
 {"@id":"__check_float_string#1","symbol_ids":["__check_float_string"]}
+{"@id":"__memset_spec_alt_repmovs","symbol_ids":["__memset_spec_alt_repmovs"]}
 {"@id":"__onexitinit","symbol_ids":["__onexitinit"]}
 {"@id":"_ismbckata","symbol_ids":["_ismbckata"]}
 {"@id":"_tempnam$fin$0","symbol_ids":["_tempnam$fin$0","_wtempnam$fin$0"]}

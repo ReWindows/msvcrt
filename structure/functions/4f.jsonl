@@ -4,3 +4,4 @@
 {"@id":"_mbslen_l","symbol_ids":["_mbslen_l"]}
 {"@id":"_tempnam","symbol_ids":["_tempnam"]}
 {"@id":"_vswprintf","symbol_ids":["_vswprintf","vswprintf"]}
+{"@id":"memset#1","symbol_ids":["memset"]}

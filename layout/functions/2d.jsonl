@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125312,"/size":16,"@id":"_fstat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306640,"/size":48,"@id":"_fwprintf_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":80,"@id":"_wgetcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499648,"/size":128,"@id":"__memset_spec_ermsb_repmovsb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126448,"/size":16,"@id":"_fstat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309456,"/size":48,"@id":"_fwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37920,"/size":80,"@id":"_wgetcwd"}

@@ -1,8 +1,8 @@
-{"/rva":550704,"/size":0,"/vaddr":4565002032,"@id":"??_R4bad_exception@std@@6B@"}
-{"/rva":637440,"/size":0,"/vaddr":4565088768,"@id":"HotPatchSpareGlobals"}
-{"/rva":569824,"/size":0,"/vaddr":4565021152,"@id":"_CTA2?AVbad_exception@std@@"}
-{"/rva":504512,"/size":0,"/vaddr":4564955840,"@id":"__imp_GetDriveTypeW"}
-{"/rva":549496,"/size":0,"/vaddr":4565000824,"@id":"__real@3e48cc5a847e6cec"}
-{"/procedure_size":25,"/rva":493214,"/size":25,"/vaddr":4564944542,"@id":"__unDNameEx$fin$0"}
-{"/rva":134560,"/size":52,"/vaddr":4564585888,"@id":"_putch"}
-{"/rva":505280,"/size":0,"/vaddr":4564956608,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":563072,"/size":0,"/vaddr":4565014400,"@id":"??_R4bad_exception@std@@6B@"}
+{"/rva":653824,"/size":0,"/vaddr":4565105152,"@id":"HotPatchSpareGlobals"}
+{"/rva":584600,"/size":0,"/vaddr":4565035928,"@id":"_CTA2?AVbad_exception@std@@"}
+{"/rva":516808,"/size":0,"/vaddr":4564968136,"@id":"__imp_GetDriveTypeW"}
+{"/rva":561816,"/size":0,"/vaddr":4565013144,"@id":"__real@3e48cc5a847e6cec"}
+{"/procedure_size":25,"/rva":501839,"/size":25,"/vaddr":4564953167,"@id":"__unDNameEx$fin$0"}
+{"/rva":135824,"/size":52,"/vaddr":4564587152,"@id":"_putch"}
+{"/rva":517576,"/size":0,"/vaddr":4564968904,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

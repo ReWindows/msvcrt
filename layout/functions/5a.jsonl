@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":227136,"/size":606,"@id":"ReadString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495048,"/size":25,"@id":"_free_locale$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161520,"/size":448,"@id":"_mbsnbicmp_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193616,"/size":864,"@id":"_searchenv_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390032,"/size":280,"@id":"_wcsicoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463920,"/size":704,"@id":"expf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":338068,"/size":71,"@id":"write_char#2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228368,"/size":613,"@id":"ReadString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498944,"/size":384,"@id":"__memset_spec_avx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503936,"/size":25,"@id":"_free_locale$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162688,"/size":448,"@id":"_mbsnbicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194784,"/size":864,"@id":"_searchenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395728,"/size":280,"@id":"_wcsicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469984,"/size":704,"@id":"expf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341188,"/size":71,"@id":"write_char#2"}

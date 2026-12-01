@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":484640,"/size":80,"@id":"_CallSettingFrame"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392288,"/size":368,"@id":"_wcsnicoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":425424,"/size":16,"@id":"_wctime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":428208,"/size":68,"@id":"clock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":330000,"/size":312,"@id":"fputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490752,"/size":80,"@id":"_CallSettingFrame"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397984,"/size":384,"@id":"_wcsnicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431376,"/size":16,"@id":"_wctime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434160,"/size":68,"@id":"clock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333040,"/size":324,"@id":"fputs"}

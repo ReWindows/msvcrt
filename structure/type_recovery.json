@@ -20,7 +20,7 @@
   "pe_rtti_complete_object_locators": 10,
   "pe_rtti_discovered_vftables": 0,
   "pe_rtti_status": "recovered",
-  "pe_this_dataflow_observations": 247,
+  "pe_this_dataflow_observations": 244,
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "recovered",
   "pe_vftables": 14,

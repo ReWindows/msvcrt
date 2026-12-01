@@ -1227,6 +1227,7 @@ extern "C" {
 // Export: setjmp (ABI unverified)
 // Export: _setjmpex (ABI unverified)
 // Export: pow (ABI unverified)
+// Export: memset$thunk$772440563353939046 (ABI unverified)
 // Export: _sys_errlist (ABI unverified)
 // Export: _wctype (ABI unverified)
 // Export: _sys_nerr (ABI unverified)
