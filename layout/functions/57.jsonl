@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":250196,"/size":60,"@id":"__crtdll_callstaticterminators"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494233,"/size":23,"@id":"_chsize_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384976,"/size":204,"@id":"_stricoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387248,"/size":144,"@id":"_strnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388272,"/size":48,"@id":"_strupr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224980,"/size":135,"@id":"copy_environ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":16,"@id":"is_wctype"}

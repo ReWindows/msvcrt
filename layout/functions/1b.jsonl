@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":90348,"/size":400,"@id":"?DecompHandler@HandlerMap4@FH4@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434404,"/size":236,"@id":"_cftof_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32160,"/size":240,"@id":"_core_crt_dll_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123696,"/size":320,"@id":"_filelengthi64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382452,"/size":352,"@id":"_filwbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304736,"/size":48,"@id":"_fprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383312,"/size":160,"@id":"_mbscat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173808,"/size":16,"@id":"_mbsupr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174624,"/size":16,"@id":"_realloc_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304832,"/size":320,"@id":"fprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19392,"/size":48,"@id":"tolower"}

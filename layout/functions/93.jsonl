@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":404768,"/size":1184,"@id":"_Gettnames_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437952,"/size":100,"@id":"__wstrgtold12_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478348,"/size":101,"@id":"_call_matherr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32416,"/size":16,"@id":"_crtDbgFlag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223024,"/size":28,"@id":"_guard_check_icall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13552,"/size":32,"@id":"_iswpunct_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180908,"/size":591,"@id":"_setlocale_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262328,"/size":36,"@id":"_unlock_file2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":336,"@id":"_wfullpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324848,"/size":48,"@id":"_wprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471040,"/size":1004,"@id":"sinh"}

@@ -1,0 +1,13 @@
+{"@id":"_CallSettingFrame_NotifyContinuationAddr","symbol_ids":["_CallSettingFrame_NotifyContinuationAddr"]}
+{"@id":"_FF_MSGBANNER","symbol_ids":["_FF_MSGBANNER"]}
+{"@id":"__RTtypeid","symbol_ids":["__RTtypeid"]}
+{"@id":"__crtGetCommandLineW","symbol_ids":["__crtGetCommandLineW"]}
+{"@id":"__updatetmbcinfo","symbol_ids":["__updatetmbcinfo"]}
+{"@id":"_ismbbkalnum_l","symbol_ids":["_ismbbkalnum_l"]}
+{"@id":"_mbsicmp","symbol_ids":["_mbsicmp"]}
+{"@id":"_mbsupr_l","symbol_ids":["_mbsupr_l"]}
+{"@id":"_strtime","symbol_ids":["_strtime"]}
+{"@id":"_vprintf_s_l","symbol_ids":["_vprintf_s_l"]}
+{"@id":"_wgetdcwd","symbol_ids":["_wgetdcwd"]}
+{"@id":"fread_s","symbol_ids":["fread_s"]}
+{"@id":"strrchr","symbol_ids":["strrchr"]}

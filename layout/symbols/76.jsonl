@@ -1,0 +1,14 @@
+{"/rva":500688,"/size":0,"/vaddr":4564952016,"@id":"??_7pDNameNode@@6B@"}
+{"/rva":512888,"/size":0,"/vaddr":4564964216,"@id":"??_C@_04NEEFLLOK@?4bat@"}
+{"/rva":522288,"/size":0,"/vaddr":4564973616,"@id":"??_C@_0BK@FMDHKPNF@No?5such?5file?5or?5directory@"}
+{"/rva":91784,"/size":128,"/vaddr":4564543112,"@id":"?GetHandlerSearchState@__FrameHandler4@@SAHPEA_KPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@FH4@@@Z"}
+{"/rva":91912,"/size":164,"/vaddr":4564543240,"@id":"?ReadEntry@UWMap4@FH4@@AEAAXPEAPEAE@Z"}
+{"/rva":93056,"/size":48,"/vaddr":4564544384,"@id":"?_Doraise@bad_typeid@@MEBAXXZ"}
+{"/rva":73176,"/size":152,"/vaddr":4564524504,"@id":"?getLastChar@DName@@QEBADXZ"}
+{"/rva":607352,"/size":0,"/vaddr":4565058680,"@id":"_CrtLock_Time_DEBUG"}
+{"/rva":54160,"/size":36,"/vaddr":4564505488,"@id":"_SetImageBase"}
+{"/rva":410512,"/size":16,"/vaddr":4564861840,"@id":"_W_Gettnames"}
+{"/rva":504336,"/size":0,"/vaddr":4564955664,"@id":"__imp_FindClose"}
+{"/rva":355140,"/size":64,"/vaddr":4564806468,"@id":"_ftbuf"}
+{"/rva":191856,"/size":208,"/vaddr":4564643184,"@id":"_lsearch"}
+{"/rva":107456,"/size":16,"/vaddr":4564558784,"@id":"_wspawnvp"}

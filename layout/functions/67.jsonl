@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":484464,"/size":12,"@id":"RtlUnwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34528,"/size":80,"@id":"_getcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170928,"/size":16,"@id":"_mbsrev"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319072,"/size":60,"@id":"_vsnprintf_c_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41900,"/size":1012,"@id":"_wstat64i32"}

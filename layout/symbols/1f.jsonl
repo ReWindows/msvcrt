@@ -1,0 +1,15 @@
+{"/rva":438052,"/size":2508,"/vaddr":4564889380,"@id":"$I10_OUTPUT"}
+{"/rva":57304,"/size":160,"/vaddr":4564508632,"@id":"??0DName@@QEAA@W4DNameStatus@@@Z"}
+{"/rva":514008,"/size":0,"/vaddr":4564965336,"@id":"??_C@_01NEMOKFLO@?$DN@"}
+{"/rva":514160,"/size":0,"/vaddr":4564965488,"@id":"??_C@_03CDNPDDLA@?$DM?$DM?$DN@"}
+{"/rva":527432,"/size":0,"/vaddr":4564978760,"@id":"??_C@_0P@GGKDKEEG@runtime?5error?5@"}
+{"/rva":522936,"/size":0,"/vaddr":4564974264,"@id":"??_C@_0P@PKCJJLLM@Too?5many?5links@"}
+{"/rva":529152,"/size":0,"/vaddr":4564980480,"@id":"??_C@_17LFPOIHDD@?$AAA?$AAp?$AAr@"}
+{"/rva":607400,"/size":0,"/vaddr":4565058728,"@id":"_CrtLock_Env"}
+{"/rva":404368,"/size":16,"/vaddr":4564855696,"@id":"_Getmonths"}
+{"/rva":505072,"/size":0,"/vaddr":4564956400,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":541568,"/size":0,"/vaddr":4564992896,"@id":"__real@c2ce8ed0"}
+{"/procedure_size":24,"/rva":495636,"/size":24,"/vaddr":4564946964,"@id":"_fseeki64$fin$0"}
+{"/rva":420800,"/size":16,"/vaddr":4564872128,"@id":"_mkgmtime64"}
+{"/rva":346272,"/size":2764,"/vaddr":4564797600,"@id":"_output_s_l"}
+{"/procedure_size":290,"/rva":472044,"/size":290,"/vaddr":4564923372,"@id":"splitexp#4"}

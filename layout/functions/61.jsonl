@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174272,"/size":16,"@id":"_CrtIsValidHeapPointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174784,"/size":480,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223052,"/size":988,"@id":"__crtsetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100992,"/size":256,"@id":"_spawnlpe"}

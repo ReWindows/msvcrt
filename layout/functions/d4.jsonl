@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174336,"/size":16,"@id":"_CrtMemDifference"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28288,"/size":352,"@id":"_findfirst64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331124,"/size":684,"@id":"_fread_nolock_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478952,"/size":316,"@id":"_handle_errorf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149888,"/size":16,"@id":"_ismbcupper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341408,"/size":4864,"@id":"_output_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":285088,"/size":4944,"@id":"_vcwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318112,"/size":32,"@id":"_vscprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6496,"/size":144,"@id":"isdigit"}

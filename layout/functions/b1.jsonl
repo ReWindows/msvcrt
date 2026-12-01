@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94292,"/size":40,"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94332,"/size":72,"@id":"??0bad_alloc@std@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46032,"/size":40,"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174736,"/size":16,"@id":"_CrtSetReportHook2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494527,"/size":27,"@id":"_alloc_osfhnd$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413440,"/size":16,"@id":"_ftime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134612,"/size":188,"@id":"_putch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226736,"/size":80,"@id":"_snscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387456,"/size":32,"@id":"_strset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316496,"/size":48,"@id":"_vfprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318816,"/size":192,"@id":"_vsnprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369760,"/size":3716,"@id":"_winput_l"}

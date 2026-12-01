@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":412368,"/size":16,"@id":"__dstbias"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304784,"/size":48,"@id":"_fprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34608,"/size":88,"@id":"_getdcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":112,"@id":"_isalnum_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147632,"/size":16,"@id":"_ismbcdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483888,"/size":272,"@id":"_pow_special"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307440,"/size":304,"@id":"_setmaxstdio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4752,"/size":16,"@id":"atof"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235872,"/size":48,"@id":"sprintf_s"}

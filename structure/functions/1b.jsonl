@@ -1,0 +1,11 @@
+{"@id":"?DecompHandler@HandlerMap4@FH4@@AEAAXXZ","symbol_ids":["?DecompHandler@HandlerMap4@FH4@@AEAAXXZ"]}
+{"@id":"_cftof_l","symbol_ids":["_cftof_l"]}
+{"@id":"_core_crt_dll_init","symbol_ids":["_core_crt_dll_init"]}
+{"@id":"_filelengthi64","symbol_ids":["_filelengthi64"]}
+{"@id":"_filwbuf","symbol_ids":["_filwbuf"]}
+{"@id":"_fprintf_p_l","symbol_ids":["_fprintf_p_l"]}
+{"@id":"_mbscat","symbol_ids":["_mbscat","strcat"]}
+{"@id":"_mbsupr_s","symbol_ids":["_mbsupr_s"]}
+{"@id":"_realloc_dbg","symbol_ids":["_realloc_dbg"]}
+{"@id":"fprintf","symbol_ids":["fprintf"]}
+{"@id":"tolower","symbol_ids":["tolower"]}

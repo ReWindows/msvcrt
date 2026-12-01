@@ -1,0 +1,12 @@
+{"/rva":513176,"/size":0,"/vaddr":4564964504,"@id":"??_C@_08EPJLHIJG@bad?5cast@"}
+{"/rva":523664,"/size":0,"/vaddr":4564974992,"@id":"??_C@_1HK@POCJMFGK@?$AA?$CI?$AAP?$AAr?$AAe?$AAs?$AAs?$AA?5?$AAR?$AAe?$AAt?$AAr?$AAy?$AA?5?$AAt?$AAo@"}
+{"/rva":48656,"/size":48,"/vaddr":4564499984,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
+{"/rva":627760,"/size":0,"/vaddr":4565079088,"@id":"?__WinRTOutOfMemoryExceptionCallback@@3P6APEAXXZEA"}
+{"/procedure_size":169,"/rva":219996,"/size":169,"/vaddr":4564671324,"@id":"GetLcidFromLangCountry"}
+{"/rva":505320,"/size":0,"/vaddr":4564956648,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":481828,"/size":36,"/vaddr":4564933156,"@id":"_clrfp"}
+{"/rva":29008,"/size":224,"/vaddr":4564480336,"@id":"_getdiskfree"}
+{"/procedure_size":534,"/rva":387588,"/size":534,"/vaddr":4564838916,"@id":"_strupr_s_l_stat"}
+{"/procedure_size":27,"/rva":495343,"/size":27,"/vaddr":4564946671,"@id":"_wperror$fin$0"}
+{"/procedure_size":47,"/rva":493681,"/size":47,"/vaddr":4564945009,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr *),_DebugMallocator<int> >'::`1'::catch$1"}
+{"/rva":333808,"/size":156,"/vaddr":4564785136,"@id":"fwrite"}

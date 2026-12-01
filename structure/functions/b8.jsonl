@@ -1,0 +1,10 @@
+{"@id":"__FrameUnwindFilter","symbol_ids":["__FrameUnwindFilter"]}
+{"@id":"_lseeki64","symbol_ids":["_lseeki64"]}
+{"@id":"_mbcjistojms_l","symbol_ids":["_mbcjistojms_l"]}
+{"@id":"_mbsnbicoll","symbol_ids":["_mbsnbicoll"]}
+{"@id":"_mkgmtime32","symbol_ids":["_mkgmtime32"]}
+{"@id":"_tell","symbol_ids":["_tell"]}
+{"@id":"_wcsxfrm_l","symbol_ids":["_wcsxfrm_l"]}
+{"@id":"_wprintf_l","symbol_ids":["_wprintf_l"]}
+{"@id":"_wunlink","symbol_ids":["_wunlink"]}
+{"@id":"getenv_s","symbol_ids":["getenv_s"]}

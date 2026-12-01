@@ -1,0 +1,7 @@
+{"/rva":517072,"/size":0,"/vaddr":4564968400,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation@"}
+{"/rva":484640,"/size":80,"/vaddr":4564935968,"@id":"_CallSettingFrame"}
+{"/rva":519736,"/size":0,"/vaddr":4564971064,"@id":"__clocalestr"}
+{"/rva":392288,"/size":368,"/vaddr":4564843616,"@id":"_wcsnicoll_l"}
+{"/rva":425424,"/size":16,"/vaddr":4564876752,"@id":"_wctime"}
+{"/rva":428208,"/size":68,"/vaddr":4564879536,"@id":"clock"}
+{"/rva":330000,"/size":312,"/vaddr":4564781328,"@id":"fputs"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":174688,"/size":16,"@id":"_CrtSetReportMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421764,"/size":72,"@id":"__tzset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250048,"/size":20,"@id":"_exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114768,"/size":272,"@id":"_expand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13456,"/size":32,"@id":"_iswgraph_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":48,"@id":"_wtoi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470672,"/size":208,"@id":"modf"}

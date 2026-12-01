@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":183044,"/size":890,"@id":"__crtCompareStringA_stat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250168,"/size":28,"@id":"__crtExitProcess"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250404,"/size":124,"@id":"_cinit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120800,"/size":256,"@id":"_commit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495606,"/size":24,"@id":"_fdopen$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303232,"/size":32,"@id":"_fgetwchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191696,"/size":32,"@id":"_rotl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321104,"/size":144,"@id":"_vswprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449104,"/size":608,"@id":"acosf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470880,"/size":160,"@id":"modff"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236192,"/size":128,"@id":"vswprintf_s"}

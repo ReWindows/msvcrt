@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":84808,"/size":16,"@id":"?_ValidateWrite@@YAHPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211424,"/size":32,"@id":"_NLG_Notify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119660,"/size":420,"@id":"_chsize_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146848,"/size":32,"@id":"_ismbbkpunct_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251344,"/size":16,"@id":"_unlockexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34968,"/size":72,"@id":"_validdrive"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51476,"/size":296,"@id":"?DecompFuncInfo@FH4@@YA_JPEAEAEAUFuncInfo4@1@_KH_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492032,"/size":57,"@id":"__memset_repmovs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302464,"/size":48,"@id":"_cwscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32432,"/size":112,"@id":"_get_environ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442496,"/size":64,"@id":"_isnan"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495994,"/size":27,"@id":"_popen$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318176,"/size":144,"@id":"_vsprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37248,"/size":144,"@id":"_wchmod"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426880,"/size":16,"@id":"_wutime"}

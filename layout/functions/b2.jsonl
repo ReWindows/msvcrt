@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45408,"/size":64,"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388144,"/size":128,"@id":"_strupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19040,"/size":352,"@id":"_tolower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493581,"/size":46,"@id":"`__FrameHandler4::FrameUnwindToState'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143992,"/size":148,"@id":"setSBCS"}

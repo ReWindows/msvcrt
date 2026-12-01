@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":52676,"/size":212,"@id":"?_GetEstablisherFrame@@YAPEA_KPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175792,"/size":80,"@id":"___lc_codepage_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186512,"/size":28,"@id":"__fpecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310544,"/size":48,"@id":"_printf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265488,"/size":32,"@id":"_vcprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451568,"/size":1856,"@id":"atan2"}

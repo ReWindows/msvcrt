@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42912,"/size":48,"@id":"??0__non_rtti_object@@QEAA@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":992,"@id":"_fstat64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416752,"/size":80,"@id":"_gmtime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148336,"/size":16,"@id":"_ismbcsymbol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151184,"/size":240,"@id":"_mbccpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104032,"/size":648,"@id":"_wexecve"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232688,"/size":2756,"@id":"_woutput_s"}
