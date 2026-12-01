@@ -4,7 +4,7 @@
 {"/rva":546056,"/size":0,"/vaddr":6442997000,"@id":"??_C@_0N@MDEOEPFI@south?5africa@"}
 {"/rva":549728,"/size":0,"/vaddr":6443000672,"@id":"??_C@_17LMDJEKJN@?$AAF?$AAe?$AAb@"}
 {"/rva":549600,"/size":0,"/vaddr":6443000544,"@id":"??_C@_1O@MMNBFLIA@?$AAM?$AAo?$AAn?$AAd?$AAa?$AAy@"}
-{"/rva":647696,"/size":0,"/vaddr":6443098640,"@id":"??_R0?AVpDNameNode@@@8"}
+{"/rva":647688,"/size":0,"/vaddr":6443098632,"@id":"??_R0?AVpDNameNode@@@8"}
 {"/procedure_size":617,"/rva":49296,"/size":617,"/vaddr":6442500240,"@id":"FindHandlerForForeignException"}
 {"/rva":264756,"/size":484,"/vaddr":6442715700,"@id":"_NMSG_WRITE"}
 {"/procedure_size":61,"/rva":511818,"/size":61,"/vaddr":6442962762,"@id":"__FrameUnwindToState$fin$1"}

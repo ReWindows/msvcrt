@@ -3,7 +3,7 @@
 {"/rva":94268,"/size":400,"/vaddr":6442545212,"@id":"?DecompHandler@HandlerMap4@FH4@@AEAAXXZ"}
 {"/rva":651744,"/size":0,"/vaddr":6443102688,"@id":"?pTemplateArgList@UnDecorator@@0PEAVReplicator@@EA"}
 {"/rva":524560,"/size":0,"/vaddr":6442975504,"@id":"__imp_ReadConsoleInputA"}
-{"/rva":646608,"/size":0,"/vaddr":6443097552,"@id":"__lc_time_c"}
+{"/rva":646592,"/size":0,"/vaddr":6443097536,"@id":"__lc_time_c"}
 {"/rva":510656,"/size":512,"/vaddr":6442961600,"@id":"__memset_spec_alt"}
 {"/rva":443792,"/size":256,"/vaddr":6442894736,"@id":"_cftof_l"}
 {"/rva":32448,"/size":256,"/vaddr":6442483392,"@id":"_core_crt_dll_init"}

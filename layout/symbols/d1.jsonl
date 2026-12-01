@@ -2,8 +2,8 @@
 {"/rva":534524,"/size":0,"/vaddr":6442985468,"@id":"??_C@_01IHBHIGKO@?0@"}
 {"/rva":549372,"/size":0,"/vaddr":6443000316,"@id":"??_C@_05DMJDNLEJ@April@"}
 {"/rva":543936,"/size":0,"/vaddr":6442994880,"@id":"??_C@_1O@HEMHKNDC@?$AAF?$AAi?$AAl?$AAe?$AA?3?$AA?5@"}
-{"/rva":647360,"/size":0,"/vaddr":6443098304,"@id":"??_R0?AVbad_exception@std@@@8"}
-{"/rva":647328,"/size":0,"/vaddr":6443098272,"@id":"??_R0?AVexception@@@8"}
+{"/rva":647352,"/size":0,"/vaddr":6443098296,"@id":"??_R0?AVbad_exception@std@@@8"}
+{"/rva":647320,"/size":0,"/vaddr":6443098264,"@id":"??_R0?AVexception@@@8"}
 {"/rva":584016,"/size":0,"/vaddr":6443034960,"@id":"??_R1A@?0A@EA@bad_cast@@8"}
 {"/procedure_size":238,"/rva":52968,"/size":238,"/vaddr":6442503912,"@id":"SehTransFilter<__FrameHandler4>"}
 {"/rva":525352,"/size":0,"/vaddr":6442976296,"@id":"__imp_GetACP"}
