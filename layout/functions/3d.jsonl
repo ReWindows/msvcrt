@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":367072,"/size":48,"@id":"__strncnt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141680,"/size":16,"@id":"_mbctohira"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398160,"/size":160,"@id":"_utime32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313680,"/size":304,"@id":"fgetc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313168,"/size":304,"@id":"fgetc"}

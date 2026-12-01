@@ -7,5 +7,5 @@
 {"/rva":367072,"/size":48,"/vaddr":4564818400,"@id":"__strncnt"}
 {"/rva":141680,"/size":16,"/vaddr":4564593008,"@id":"_mbctohira"}
 {"/rva":398160,"/size":160,"/vaddr":4564849488,"@id":"_utime32"}
-{"/procedure_size":23,"/rva":477050,"/size":23,"/vaddr":4564928378,"@id":"_write$fin$0"}
-{"/rva":313680,"/size":0,"/vaddr":4564765008,"@id":"fgetc"}
+{"/procedure_size":23,"/rva":477110,"/size":23,"/vaddr":4564928438,"@id":"_write$fin$0"}
+{"/rva":313168,"/size":0,"/vaddr":4564764496,"@id":"fgetc"}

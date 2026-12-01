@@ -6,6 +6,6 @@
 {"/rva":215280,"/size":48,"/vaddr":4564666608,"@id":"_snprintf_s"}
 {"/rva":371184,"/size":64,"/vaddr":4564822512,"@id":"_strrev"}
 {"/rva":372608,"/size":224,"/vaddr":4564823936,"@id":"_wcscoll_l"}
-{"/rva":293760,"/size":60,"/vaddr":4564745088,"@id":"fwscanf_s"}
+{"/rva":293472,"/size":60,"/vaddr":4564744800,"@id":"fwscanf_s"}
 {"/procedure_size":477,"/rva":133660,"/size":477,"/vaddr":4564584988,"@id":"setSBUpLow"}
 {"/rva":488184,"/size":0,"/vaddr":4564939512,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

@@ -10,5 +10,5 @@
 {"/rva":137760,"/size":16,"/vaddr":4564589088,"@id":"_ismbcsymbol"}
 {"/rva":140608,"/size":240,"/vaddr":4564591936,"@id":"_mbccpy_s"}
 {"/rva":94192,"/size":652,"/vaddr":4564545520,"@id":"_wexecve"}
-{"/rva":221456,"/size":2600,"/vaddr":4564672784,"@id":"_woutput_s"}
-{"/procedure_size":25,"/rva":478027,"/size":25,"/vaddr":4564929355,"@id":"_wputenv_s$fin$0"}
+{"/rva":221360,"/size":2600,"/vaddr":4564672688,"@id":"_woutput_s"}
+{"/procedure_size":25,"/rva":477961,"/size":25,"/vaddr":4564929289,"@id":"_wputenv_s$fin$0"}

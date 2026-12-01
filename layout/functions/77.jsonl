@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":89584,"/size":768,"@id":"_execvpe"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":224,"@id":"_get_osfhandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139728,"/size":16,"@id":"_ismbstrail"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180744,"/size":650,"@id":"_putenv_helper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":315136,"/size":224,"@id":"fgetws"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477753,"/size":27,"@id":"setlocale$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180776,"/size":650,"@id":"_putenv_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314624,"/size":224,"@id":"fgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477784,"/size":27,"@id":"setlocale$fin$1"}

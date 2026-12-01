@@ -10,5 +10,5 @@
 {"/rva":487864,"/size":0,"/vaddr":4564939192,"@id":"__imp_GetOEMCP"}
 {"/rva":512768,"/size":0,"/vaddr":4564964096,"@id":"__xmm@80000000800000008000000080000000"}
 {"/rva":138384,"/size":208,"/vaddr":4564589712,"@id":"_ismbclower_l"}
-{"/rva":163520,"/size":16,"/vaddr":4564614848,"@id":"_msize_dbg"}
-{"/procedure_size":31,"/rva":478909,"/size":31,"/vaddr":4564930237,"@id":"vwscanf$fin$0"}
+{"/rva":163536,"/size":16,"/vaddr":4564614864,"@id":"_msize_dbg"}
+{"/procedure_size":31,"/rva":478419,"/size":31,"/vaddr":4564929747,"@id":"vwscanf$fin$0"}

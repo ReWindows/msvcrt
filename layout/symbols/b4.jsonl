@@ -5,9 +5,9 @@
 {"/rva":532096,"/size":0,"/vaddr":4564983424,"@id":"??_R2bad_typeid@@8"}
 {"/rva":512864,"/size":0,"/vaddr":4564964192,"@id":"__real@3f22a75ce41b9f87"}
 {"/rva":488512,"/size":0,"/vaddr":4564939840,"@id":"__xp_a"}
-{"/rva":100856,"/size":0,"/vaddr":4564552184,"@id":"_capture_argv"}
+{"/rva":98884,"/size":0,"/vaddr":4564550212,"@id":"_capture_argv"}
 {"/rva":159952,"/size":208,"/vaddr":4564611280,"@id":"_mbsrchr_l"}
 {"/rva":368256,"/size":0,"/vaddr":4564819584,"@id":"_strcmpi"}
 {"/rva":126912,"/size":32,"/vaddr":4564578240,"@id":"_telli64"}
-{"/rva":246600,"/size":336,"/vaddr":4564697928,"@id":"_wsetenvp"}
-{"/procedure_size":24,"/rva":479025,"/size":24,"/vaddr":4564930353,"@id":"fputc$fin$0"}
+{"/rva":246488,"/size":336,"/vaddr":4564697816,"@id":"_wsetenvp"}
+{"/procedure_size":24,"/rva":478655,"/size":24,"/vaddr":4564929983,"@id":"fputc$fin$0"}

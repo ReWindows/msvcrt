@@ -5,8 +5,8 @@
 {"/rva":592120,"/size":0,"/vaddr":4565043448,"@id":"_XcptActTabCount"}
 {"/rva":530504,"/size":0,"/vaddr":4564981832,"@id":"__real@3f2e7517ef6d98f8"}
 {"/rva":15840,"/size":352,"/vaddr":4564467168,"@id":"_mbtowc_l"}
-{"/rva":304160,"/size":28,"/vaddr":4564755488,"@id":"_vscprintf"}
+{"/rva":303328,"/size":28,"/vaddr":4564754656,"@id":"_vscprintf"}
 {"/rva":430448,"/size":240,"/vaddr":4564881776,"@id":"_yn"}
-{"/procedure_size":12,"/rva":476816,"/size":12,"/vaddr":4564928144,"@id":"`__ExceptionPtrCurrentException'::`1'::dtor$0"}
+{"/procedure_size":12,"/rva":476885,"/size":12,"/vaddr":4564928213,"@id":"`__ExceptionPtrCurrentException'::`1'::dtor$0"}
 {"/rva":383776,"/size":176,"/vaddr":4564835104,"@id":"wcstok"}
-{"/procedure_size":529,"/rva":245772,"/size":529,"/vaddr":4564697100,"@id":"wparse_cmdline#1"}
+{"/procedure_size":529,"/rva":245660,"/size":529,"/vaddr":4564696988,"@id":"wparse_cmdline#1"}

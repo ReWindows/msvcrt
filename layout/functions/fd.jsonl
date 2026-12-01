@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82880,"/size":48,"@id":"?before@type_info@@QEBAHAEBV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74052,"/size":60,"@id":"?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10576,"/size":48,"@id":"_ltoa"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242464,"/size":125,"@id":"_threadstartex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242352,"/size":125,"@id":"_threadstartex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465428,"/size":220,"@id":"_umatherr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":307152,"/size":64,"@id":"_vswprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306288,"/size":64,"@id":"_vswprintf_p_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127136,"/size":20,"@id":"_wmktemp_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395616,"/size":32,"@id":"wcsftime"}

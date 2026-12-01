@@ -2,8 +2,8 @@
 {"/rva":488056,"/size":0,"/vaddr":4564939384,"@id":"__imp_ResumeThread"}
 {"/rva":111872,"/size":408,"/vaddr":4564563200,"@id":"_dup2"}
 {"/rva":404896,"/size":100,"/vaddr":4564856224,"@id":"_time64"}
-{"/rva":302640,"/size":48,"/vaddr":4564753968,"@id":"_vfprintf_l"}
-{"/rva":293008,"/size":32,"/vaddr":4564744336,"@id":"fopen"}
-{"/procedure_size":24,"/rva":478786,"/size":24,"/vaddr":4564930114,"@id":"fseek$fin$0"}
+{"/rva":302000,"/size":48,"/vaddr":4564753328,"@id":"_vfprintf_l"}
+{"/rva":292720,"/size":32,"/vaddr":4564744048,"@id":"fopen"}
+{"/procedure_size":24,"/rva":478813,"/size":24,"/vaddr":4564930141,"@id":"fseek$fin$0"}
 {"/rva":6336,"/size":144,"/vaddr":4564457664,"@id":"iscntrl"}
-{"/procedure_size":79,"/rva":334724,"/size":79,"/vaddr":4564786052,"@id":"write_char#1"}
+{"/procedure_size":79,"/rva":334436,"/size":79,"/vaddr":4564785764,"@id":"write_char#1"}

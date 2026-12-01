@@ -169,13 +169,9 @@ unsafe extern "C" {
     #[link_name = "?__ExceptionPtrCopyException@@YAXPEAXPEBX1@Z"]
     pub fn ExceptionPtrCopyException(p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void) -> ();
 
-    /// Operator | PE Export | ABI __cdecl | ??3@YAXPEAX@Z
-    #[link_name = "??3@YAXPEAX@Z"]
-    pub fn operator_delete(p0: *mut ::core::ffi::c_void) -> ();
-
     /// Operator | PE Export | ABI __cdecl | ??_V@YAXPEAX@Z
     #[link_name = "??_V@YAXPEAX@Z"]
-    pub fn operator_delete_2(p0: *mut ::core::ffi::c_void) -> ();
+    pub fn operator_delete(p0: *mut ::core::ffi::c_void) -> ();
 
     /// CFunc | PE Export | ABI __cdecl | ?_query_new_mode@@YAHXZ
     #[link_name = "?_query_new_mode@@YAHXZ"]
@@ -188,6 +184,10 @@ unsafe extern "C" {
     /// Method | PE Export | ABI __cdecl | ?length@charNode@@UEBAHXZ
     #[link_name = "?length@charNode@@UEBAHXZ"]
     pub fn charNode_length(this: *const charNode) -> i32;
+
+    /// Operator | PE Export | ABI __cdecl | ??3@YAXPEAX@Z
+    #[link_name = "??3@YAXPEAX@Z"]
+    pub fn operator_delete_2(p0: *mut ::core::ffi::c_void) -> ();
 
     /// Operator | PE Export | ABI __cdecl | ??3@YAXPEAX0@Z
     #[link_name = "??3@YAXPEAX0@Z"]

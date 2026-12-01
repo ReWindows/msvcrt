@@ -3,7 +3,7 @@
 {"/procedure_size":25,"/rva":479086,"/size":25,"/vaddr":4564930414,"@id":"__tzset$fin$0"}
 {"/rva":109648,"/size":272,"/vaddr":4564560976,"@id":"_chsize_s"}
 {"/rva":134448,"/size":584,"/vaddr":4564585776,"@id":"_setmbcp"}
-{"/rva":174672,"/size":32,"/vaddr":4564626000,"@id":"atexit"}
-{"/procedure_size":150,"/rva":296936,"/size":150,"/vaddr":4564748264,"@id":"idtab"}
-{"/rva":322896,"/size":16,"/vaddr":4564774224,"@id":"tmpfile_s"}
+{"/rva":174688,"/size":32,"/vaddr":4564626016,"@id":"atexit"}
+{"/procedure_size":150,"/rva":296648,"/size":150,"/vaddr":4564747976,"@id":"idtab"}
+{"/rva":322592,"/size":16,"/vaddr":4564773920,"@id":"tmpfile_s"}
 {"/rva":487608,"/size":0,"/vaddr":4564938936,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}
