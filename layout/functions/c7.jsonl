@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":32,"@id":"??1__non_rtti_object@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10592,"/size":48,"@id":"_i64toa"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11760,"/size":48,"@id":"_i64tow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328240,"/size":1968,"@id":"_wpopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39760,"/size":1088,"@id":"_wstat64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511057,"/size":12,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$4"}

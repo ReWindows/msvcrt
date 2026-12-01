@@ -1,0 +1,13 @@
+{"/rva":543096,"/size":0,"/vaddr":4564994424,"@id":"??_C@_0O@NIPGCINC@Unknown?5error@"}
+{"/rva":79680,"/size":916,"/vaddr":4564531008,"@id":"?getScope@UnDecorator@@CA?AVDName@@XZ"}
+{"/rva":651824,"/size":0,"/vaddr":4565103152,"@id":"?name@UnDecorator@@0PEBDEB"}
+{"/procedure_size":1469,"/rva":89176,"/size":1469,"/vaddr":4564540504,"@id":"FindHandler<__FrameHandler4>"}
+{"/rva":188304,"/size":224,"/vaddr":4564639632,"@id":"__crtCompareStringW"}
+{"/rva":525344,"/size":0,"/vaddr":4564976672,"@id":"__imp_IsValidCodePage"}
+{"/rva":524736,"/size":0,"/vaddr":4564976064,"@id":"__imp_SetErrorMode"}
+{"/rva":555616,"/size":0,"/vaddr":4565006944,"@id":"__real@3fb0000000000000"}
+{"/rva":309952,"/size":48,"/vaddr":4564761280,"@id":"_fprintf_l"}
+{"/rva":5600,"/size":112,"/vaddr":4564456928,"@id":"_isprint_l"}
+{"/rva":232272,"/size":36,"/vaddr":4564683600,"@id":"_stdin_winput_s"}
+{"/procedure_size":147,"/rva":190816,"/size":147,"/vaddr":4564642144,"@id":"ctrlevent_capture"}
+{"/rva":309632,"/size":76,"/vaddr":4564760960,"@id":"fflush"}

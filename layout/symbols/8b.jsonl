@@ -1,0 +1,13 @@
+{"/rva":47056,"/size":0,"/vaddr":4564498384,"@id":"??_Ebad_exception@std@@UEAAPEAXI@Z"}
+{"/rva":525256,"/size":0,"/vaddr":4564976584,"@id":"__imp_FreeLibrary"}
+{"/rva":524568,"/size":0,"/vaddr":4564975896,"@id":"__imp_GetConsoleMode"}
+{"/rva":550152,"/size":0,"/vaddr":4565001480,"@id":"_days"}
+{"/rva":338044,"/size":484,"/vaddr":4564789372,"@id":"_ftell_nolock"}
+{"/rva":103968,"/size":80,"/vaddr":4564555296,"@id":"_get_fileinfo"}
+{"/rva":153824,"/size":16,"/vaddr":4564605152,"@id":"_ismbcprint"}
+{"/rva":130544,"/size":296,"/vaddr":4564581872,"@id":"_setmode"}
+{"/rva":393312,"/size":32,"/vaddr":4564844640,"@id":"_strnicoll"}
+{"/rva":384992,"/size":3064,"/vaddr":4564836320,"@id":"_woutput_s_l"}
+{"/rva":23936,"/size":16,"/vaddr":4564475264,"@id":"_wtof"}
+{"/procedure_size":58,"/rva":511075,"/size":58,"/vaddr":4564962403,"@id":"`__ExceptionPtr::_CurrentException'::`1'::catch$7"}
+{"/rva":401616,"/size":128,"/vaddr":4564852944,"@id":"strcpy_s"}

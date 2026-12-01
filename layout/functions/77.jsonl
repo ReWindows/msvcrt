@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":80596,"/size":268,"@id":"?getScopedName@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8176,"/size":16,"@id":"_atoldbl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103232,"/size":736,"@id":"_execvpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131952,"/size":224,"@id":"_get_osfhandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":16,"@id":"_ismbstrail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196776,"/size":650,"@id":"_putenv_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334800,"/size":224,"@id":"fgetws"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512398,"/size":27,"@id":"setlocale$fin$1"}

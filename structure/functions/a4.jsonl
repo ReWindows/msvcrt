@@ -1,0 +1,10 @@
+{"@id":"__wcserror","symbol_ids":["__wcserror"]}
+{"@id":"_chvalidator_l","symbol_ids":["_chvalidator_l"]}
+{"@id":"_fstat64$fin$0","symbol_ids":["_fstat64$fin$0","_fstat64i32$fin$0"]}
+{"@id":"_mbctoupper","symbol_ids":["_mbctoupper"]}
+{"@id":"_mbsnbcat_s","symbol_ids":["_mbsnbcat_s"]}
+{"@id":"_spawnve","symbol_ids":["_spawnve"]}
+{"@id":"_wsetlocale","symbol_ids":["_wsetlocale"]}
+{"@id":"atol","symbol_ids":["atol"]}
+{"@id":"cosf","symbol_ids":["cosf"]}
+{"@id":"strlen","symbol_ids":["strlen"]}

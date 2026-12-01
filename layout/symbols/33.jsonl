@@ -1,0 +1,7 @@
+{"/rva":534480,"/size":0,"/vaddr":4564985808,"@id":"??_C@_02HCKGKOFO@?$CI?$CJ@"}
+{"/rva":215240,"/size":88,"/vaddr":4564666568,"@id":"__except_validate_jump_buffer"}
+{"/rva":267024,"/size":48,"/vaddr":4564718352,"@id":"_cprintf_l"}
+{"/rva":12272,"/size":48,"/vaddr":4564463600,"@id":"_ltow_s"}
+{"/rva":342712,"/size":520,"/vaddr":4564794040,"@id":"_ungetwc_nolock"}
+{"/rva":428992,"/size":16,"/vaddr":4564880320,"@id":"time"}
+{"/rva":404944,"/size":144,"/vaddr":4564856272,"@id":"wcscpy_s"}

@@ -1,0 +1,8 @@
+{"/rva":535040,"/size":0,"/vaddr":4564986368,"@id":"??_C@_0BA@KBCDOMBN@?$GAudt?5returning?8@"}
+{"/rva":549520,"/size":0,"/vaddr":4565000848,"@id":"??_C@_1BA@ENFBFFEK@?$AAT?$AAu?$AAe?$AAs?$AAd?$AAa?$AAy@"}
+{"/rva":644352,"/size":0,"/vaddr":4565095680,"@id":"_CrtLock_Exit"}
+{"/rva":582992,"/size":0,"/vaddr":4565034320,"@id":"__real@3fd189b6e8007758"}
+{"/rva":307728,"/size":48,"/vaddr":4564759056,"@id":"_cwscanf_s"}
+{"/procedure_size":25,"/rva":511396,"/size":25,"/vaddr":4564962724,"@id":"_getch$fin$0"}
+{"/rva":200688,"/size":96,"/vaddr":4564652016,"@id":"_umask_s"}
+{"/rva":470896,"/size":1200,"/vaddr":4564922224,"@id":"sinf"}

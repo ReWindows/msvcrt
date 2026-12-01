@@ -1,0 +1,10 @@
+{"@id":"FindVITargetTypeInstance","symbol_ids":["FindVITargetTypeInstance"]}
+{"@id":"_CRTDLL_INIT","symbol_ids":["_CRTDLL_INIT"]}
+{"@id":"__wcsncnt","symbol_ids":["__wcsncnt"]}
+{"@id":"_alloc_osfhnd","symbol_ids":["_alloc_osfhnd"]}
+{"@id":"_calloc_impl","symbol_ids":["_calloc_impl"]}
+{"@id":"_mbsrtowcs_helper","symbol_ids":["_mbsrtowcs_helper"]}
+{"@id":"isgraph","symbol_ids":["isgraph"]}
+{"@id":"iswpunct","symbol_ids":["iswpunct"]}
+{"@id":"printf","symbol_ids":["printf"]}
+{"@id":"strncpy","symbol_ids":["strncpy"]}

@@ -1,0 +1,12 @@
+{"/rva":557744,"/size":0,"/vaddr":4565009072,"@id":"??_C@_03BLEJJJBH@sin@"}
+{"/rva":651720,"/size":0,"/vaddr":4565103048,"@id":"__error_mode"}
+{"/rva":524816,"/size":0,"/vaddr":4564976144,"@id":"__imp_ReadFile"}
+{"/rva":524520,"/size":0,"/vaddr":4564975848,"@id":"__imp_SystemTimeToFileTime"}
+{"/rva":550400,"/size":0,"/vaddr":4565001728,"@id":"__real@3df18d099dc9f8a9"}
+{"/rva":559888,"/size":0,"/vaddr":4565011216,"@id":"__real@408633ce8fb9f87e"}
+{"/rva":160576,"/size":512,"/vaddr":4564611904,"@id":"_mbsicmp_l"}
+{"/rva":267088,"/size":2784,"/vaddr":4564718416,"@id":"_vcprintf_l"}
+{"/rva":264976,"/size":248,"/vaddr":4564716304,"@id":"_wcwild"}
+{"/procedure_size":41,"/rva":511010,"/size":41,"/vaddr":4564962338,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$3"}
+{"/rva":308512,"/size":32,"/vaddr":4564759840,"@id":"getchar"}
+{"/rva":405200,"/size":288,"/vaddr":4564856528,"@id":"wcslen"}

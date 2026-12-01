@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":100208,"/size":32,"@id":"?_Destroy@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78876,"/size":312,"@id":"?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318692,"/size":8,"@id":"GetTInputFnL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87952,"/size":48,"@id":"_CallSettingFrame_LookupContinuationIndex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":509773,"/size":168,"@id":"__CxxCallCatchBlock$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24352,"/size":513,"@id":"_mbrtowc_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335024,"/size":320,"@id":"fputc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11920,"/size":143,"@id":"x64tow"}

@@ -1,0 +1,14 @@
+{"/rva":549104,"/size":0,"/vaddr":4565000432,"@id":"??_C@_03IOFIKPDN@Thu@"}
+{"/rva":550284,"/size":0,"/vaddr":4565001612,"@id":"??_C@_05DNEBIAHO@1?$CDINF@"}
+{"/rva":98528,"/size":0,"/vaddr":4564549856,"@id":"??_E?$_Ref_count@V__ExceptionPtr@@@std@@UEAAPEAXI@Z"}
+{"/rva":657232,"/size":0,"/vaddr":4565108560,"@id":"__onexitbegin"}
+{"/rva":561912,"/size":0,"/vaddr":4565013240,"@id":"__real@3585fdf4"}
+{"/rva":256368,"/size":16,"/vaddr":4564707696,"@id":"_encode_pointer"}
+{"/rva":129328,"/size":16,"/vaddr":4564580656,"@id":"_fstati64"}
+{"/rva":152048,"/size":16,"/vaddr":4564603376,"@id":"_ismbcalpha"}
+{"/procedure_size":25,"/rva":512583,"/size":25,"/vaddr":4564963911,"@id":"_wgetenv$fin$0"}
+{"/procedure_size":89,"/rva":513776,"/size":89,"/vaddr":4564965104,"@id":"`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/procedure_size":728,"/rva":431060,"/size":728,"/vaddr":4564882388,"@id":"cvtdate"}
+{"/rva":468128,"/size":896,"/vaddr":4564919456,"@id":"sin"}
+{"/rva":323276,"/size":180,"/vaddr":4564774604,"@id":"vwprintf_helper"}
+{"/procedure_size":85,"/rva":265224,"/size":85,"/vaddr":4564716552,"@id":"wadd"}

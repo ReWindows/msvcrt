@@ -1,0 +1,6 @@
+{"/rva":550260,"/size":0,"/vaddr":4565001588,"@id":"??_C@_05KLBDPFGC@e?$CL000@"}
+{"/rva":546332,"/size":0,"/vaddr":4564997660,"@id":"??_C@_06OJHGLDPL@?$CInull?$CJ@"}
+{"/rva":98832,"/size":72,"/vaddr":4564550160,"@id":"?_BadAllocException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/rva":557768,"/size":0,"/vaddr":4565009096,"@id":"__real@3ba3198a2e037073"}
+{"/rva":502912,"/size":64,"/vaddr":4564954240,"@id":"__security_check_cookie"}
+{"/rva":421136,"/size":448,"/vaddr":4564872464,"@id":"_ftime64_s"}

@@ -1,0 +1,12 @@
+{"/rva":44976,"/size":144,"/vaddr":4564496304,"@id":"??_Ebad_typeid@@UEAAPEAXI@Z"}
+{"/rva":55572,"/size":108,"/vaddr":4564506900,"@id":"_FindAndUnlinkFrame"}
+{"/rva":507136,"/size":384,"/vaddr":4564958464,"@id":"__memset_spec_avx_ermsb"}
+{"/rva":550384,"/size":0,"/vaddr":4565001712,"@id":"__real@47efffffe0000000"}
+{"/rva":5152,"/size":112,"/vaddr":4564456480,"@id":"_iscntrl_l"}
+{"/rva":151232,"/size":32,"/vaddr":4564602560,"@id":"_ismbbkalnum"}
+{"/rva":176144,"/size":304,"/vaddr":4564627472,"@id":"_mbsset_s"}
+{"/rva":244712,"/size":184,"/vaddr":4564696040,"@id":"_safecrt_atoflt"}
+{"/rva":392560,"/size":288,"/vaddr":4564843888,"@id":"_strncoll_l"}
+{"/rva":120400,"/size":224,"/vaddr":4564571728,"@id":"malloc"}
+{"/rva":494416,"/size":784,"/vaddr":4564945744,"@id":"tanhf"}
+{"/rva":26496,"/size":64,"/vaddr":4564477824,"@id":"wcrtomb"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":53204,"/size":368,"@id":"?GetRangeOfTrysToCheck@__FrameHandler4@@SA?AU?$pair@Viterator@TryBlockMap4@FH4@@V123@@std@@AEAVTryBlockMap4@FH4@@HPEAU_xDISPATCHER_CONTEXT@@PEAUFuncInfo4@5@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46736,"/size":196,"@id":"_CxxThrowException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416832,"/size":416,"@id":"_W_Getdays_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119392,"/size":400,"@id":"_heapwalk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455472,"/size":784,"@id":"_j1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319808,"/size":64,"@id":"_sscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230432,"/size":192,"@id":"_vsnprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380944,"/size":4048,"@id":"_winput_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311744,"/size":112,"@id":"fopen_s"}

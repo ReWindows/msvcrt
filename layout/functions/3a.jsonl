@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":88048,"/size":80,"@id":"_CallSettingFrameEncoded"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419008,"/size":36,"@id":"_Wcsftime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192320,"/size":16,"@id":"__pwctype_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155584,"/size":160,"@id":"_mbbtype_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168864,"/size":576,"@id":"_mbsncat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317440,"/size":48,"@id":"_sprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429920,"/size":1134,"@id":"_tzset_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200640,"/size":48,"@id":"_umask"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208960,"/size":160,"@id":"abort"}

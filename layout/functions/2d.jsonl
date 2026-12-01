@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":508352,"/size":128,"@id":"__memset_spec_ermsb_repmovsb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129312,"/size":16,"@id":"_fstat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312000,"/size":48,"@id":"_fwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37552,"/size":80,"@id":"_wgetcwd"}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":95736,"/size":248,"@id":"?StateFromIp@__FrameHandler4@@SAHPEAUFuncInfo4@FH4@@PEAU_xDISPATCHER_CONTEXT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49624,"/size":24,"@id":"?_CallMemberFunction2@@YAXQEAX00H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81312,"/size":32,"@id":"?getString@charNode@@UEBAPEADPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499760,"/size":320,"@id":"_decomp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195328,"/size":192,"@id":"_lfind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195760,"/size":16,"@id":"_lrotl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":513670,"/size":27,"@id":"_tzset_nolock$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106864,"/size":256,"@id":"_wexecl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203840,"/size":272,"@id":"_wgetenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266764,"/size":78,"@id":"write_multi_char#2"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":96432,"/size":16,"@id":"?__ExceptionPtrDestroy@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72240,"/size":640,"@id":"?getDimension@UnDecorator@@CA?AVDName@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55808,"/size":272,"@id":"_UnwindNestedFrames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12272,"/size":48,"@id":"_itow_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333072,"/size":128,"@id":"fclose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240240,"/size":112,"@id":"sscanf_s"}

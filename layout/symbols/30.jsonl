@@ -1,0 +1,11 @@
+{"/rva":536456,"/size":0,"/vaddr":4564987784,"@id":"??_C@_08GAHOLHEO@__int128@"}
+{"/rva":546232,"/size":0,"/vaddr":4564997560,"@id":"??_C@_0BK@CIDNPOGP@GetUserObjectInformationA@"}
+{"/rva":535560,"/size":0,"/vaddr":4564986888,"@id":"??_C@_0CL@FGIJHLCE@?$GAmanaged?5vector?5copy?5constructo@"}
+{"/rva":215988,"/size":516,"/vaddr":4564667316,"@id":"__getlocaleinfo"}
+{"/rva":442832,"/size":384,"/vaddr":4564894160,"@id":"_cftog_l"}
+{"/rva":183620,"/size":620,"/vaddr":4564634948,"@id":"_expandlocale"}
+{"/procedure_size":87,"/rva":511712,"/size":87,"/vaddr":4564963040,"@id":"_open_osfhandle$fin$0"}
+{"/rva":312688,"/size":80,"/vaddr":4564764016,"@id":"_set_output_format"}
+{"/rva":120240,"/size":80,"/vaddr":4564571568,"@id":"calloc"}
+{"/rva":210576,"/size":48,"/vaddr":4564661904,"@id":"longjmp"}
+{"/procedure_size":176,"/rva":320688,"/size":176,"/vaddr":4564772016,"@id":"vscan_fn#3"}

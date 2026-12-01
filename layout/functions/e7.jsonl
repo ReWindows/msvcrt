@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":117616,"/size":96,"@id":"?_set_new_handler@@YAP6AH_K@ZP6AH0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39068,"/size":186,"@id":"MapFileInfoTime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101040,"/size":208,"@id":"_cwait"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289920,"/size":48,"@id":"_cwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495648,"/size":384,"@id":"_handle_error"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10992,"/size":48,"@id":"_i64toa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320496,"/size":64,"@id":"_swscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11088,"/size":32,"@id":"_ui64toa_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205696,"/size":144,"@id":"_wputenv_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144832,"/size":56,"@id":"_wsopen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":512452,"/size":35,"@id":"setlocale$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343460,"/size":81,"@id":"write_multi_char#4"}
