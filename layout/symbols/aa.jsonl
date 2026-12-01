@@ -7,6 +7,6 @@
 {"/procedure_size":23,"/rva":476982,"/size":23,"/vaddr":4564928310,"@id":"_filelength$fin$0"}
 {"/rva":395184,"/size":80,"/vaddr":4564846512,"@id":"_get_timezone"}
 {"/rva":404424,"/size":56,"/vaddr":4564855752,"@id":"_isindst"}
-{"/rva":143424,"/size":16,"/vaddr":4564594752,"@id":"_mbscoll"}
-{"/rva":306256,"/size":32,"/vaddr":4564757584,"@id":"_vwprintf_p"}
+{"/rva":143392,"/size":16,"/vaddr":4564594720,"@id":"_mbscoll"}
+{"/rva":305920,"/size":32,"/vaddr":4564757248,"@id":"_vwprintf_p"}
 {"/rva":473728,"/size":0,"/vaddr":4564925056,"@id":"memcpy"}

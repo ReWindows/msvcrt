@@ -8,9 +8,9 @@
 {"/rva":33520,"/size":144,"/vaddr":4564484848,"@id":"_chmod"}
 {"/procedure_size":44,"/rva":478450,"/size":44,"/vaddr":4564929778,"@id":"_ctrlfp$filt$0"}
 {"/rva":396016,"/size":64,"/vaddr":4564847344,"@id":"_difftime64"}
-{"/rva":112160,"/size":304,"/vaddr":4564563488,"@id":"_eof"}
+{"/rva":112128,"/size":304,"/vaddr":4564563456,"@id":"_eof"}
 {"/rva":427840,"/size":368,"/vaddr":4564879168,"@id":"_j0"}
-{"/rva":276336,"/size":16,"/vaddr":4564727664,"@id":"_vcwprintf_s"}
-{"/rva":95152,"/size":240,"/vaddr":4564546480,"@id":"_wspawnl"}
+{"/rva":276224,"/size":16,"/vaddr":4564727552,"@id":"_vcwprintf_s"}
+{"/rva":95136,"/size":240,"/vaddr":4564546464,"@id":"_wspawnl"}
 {"/rva":13504,"/size":16,"/vaddr":4564464832,"@id":"iswalpha"}
 {"/rva":459968,"/size":736,"/vaddr":4564911296,"@id":"tanh"}

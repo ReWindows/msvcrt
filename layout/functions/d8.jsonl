@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375216,"/size":352,"@id":"_wcsnicoll_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408032,"/size":16,"@id":"_wctime"}
 {"/cfg_edges":[],"/instructions":[],"/rva":410832,"/size":68,"@id":"clock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":314896,"/size":332,"@id":"fputs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314560,"/size":332,"@id":"fputs"}

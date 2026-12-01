@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":83184,"/size":16,"@id":"?__ExceptionPtrToBool@@YA_NPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83168,"/size":16,"@id":"?__ExceptionPtrToBool@@YA_NPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467632,"/size":32,"@id":"DecodePointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240884,"/size":136,"@id":"_mtinit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106304,"/size":140,"@id":"_recalloc_crt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240772,"/size":136,"@id":"_mtinit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106272,"/size":140,"@id":"_recalloc_crt"}
 {"/cfg_edges":[],"/instructions":[],"/rva":403456,"/size":336,"@id":"_strdate_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300224,"/size":256,"@id":"_swprintf_c"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299920,"/size":256,"@id":"_swprintf_c"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437392,"/size":592,"@id":"atanf"}

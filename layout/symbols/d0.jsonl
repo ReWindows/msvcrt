@@ -1,12 +1,12 @@
 {"/rva":42720,"/size":48,"/vaddr":4564494048,"@id":"??0bad_typeid@@QEAA@PEBD@Z"}
 {"/rva":491540,"/size":0,"/vaddr":4564942868,"@id":"??_C@_05JIBOFOHK@?$HLfor?5?$AA@"}
-{"/rva":86160,"/size":52,"/vaddr":4564537488,"@id":"?_Get_deleter@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEBAPEAXAEBVtype_info@@@Z"}
+{"/rva":86144,"/size":52,"/vaddr":4564537472,"@id":"?_Get_deleter@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@UEBAPEAXAEBVtype_info@@@Z"}
 {"/procedure_size":25,"/rva":477042,"/size":25,"/vaddr":4564928370,"@id":"__updatetlocinfo$fin$0"}
 {"/procedure_size":1457,"/rva":383524,"/size":1457,"/vaddr":4564834852,"@id":"_expandtime"}
-{"/rva":290000,"/size":16,"/vaddr":4564741328,"@id":"_flushall"}
-{"/rva":161728,"/size":16,"/vaddr":4564613056,"@id":"_mbstok_s"}
+{"/rva":289888,"/size":16,"/vaddr":4564741216,"@id":"_flushall"}
+{"/rva":161696,"/size":16,"/vaddr":4564613024,"@id":"_mbstok_s"}
 {"/rva":402640,"/size":16,"/vaddr":4564853968,"@id":"_mktime32"}
-{"/rva":120544,"/size":72,"/vaddr":4564571872,"@id":"_sopen"}
+{"/rva":120512,"/size":72,"/vaddr":4564571840,"@id":"_sopen"}
 {"/rva":8432,"/size":48,"/vaddr":4564459760,"@id":"atoi"}
-{"/rva":174976,"/size":656,"/vaddr":4564626304,"@id":"signal"}
+{"/rva":174960,"/size":656,"/vaddr":4564626288,"@id":"signal"}
 {"/rva":480472,"/size":0,"/vaddr":4564931800,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

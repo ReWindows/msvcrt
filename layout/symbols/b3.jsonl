@@ -8,6 +8,6 @@
 {"/rva":502592,"/size":0,"/vaddr":4564953920,"@id":"__rglangidNotDefault"}
 {"/rva":32544,"/size":48,"/vaddr":4564483872,"@id":"_set_errno"}
 {"/rva":409984,"/size":784,"/vaddr":4564861312,"@id":"asctime_s"}
-{"/rva":313200,"/size":96,"/vaddr":4564764528,"@id":"fgetpos"}
-{"/rva":302896,"/size":32,"/vaddr":4564754224,"@id":"vprintf"}
+{"/rva":312864,"/size":96,"/vaddr":4564764192,"@id":"fgetpos"}
+{"/rva":302592,"/size":32,"/vaddr":4564753920,"@id":"vprintf"}
 {"/rva":479992,"/size":0,"/vaddr":4564931320,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

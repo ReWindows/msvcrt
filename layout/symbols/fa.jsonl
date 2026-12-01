@@ -5,6 +5,6 @@
 {"/rva":603256,"/size":0,"/vaddr":4565054584,"@id":"??_R0?AVpcharNode@@@8"}
 {"/rva":586976,"/size":0,"/vaddr":4565038304,"@id":"_CrtLock_Typeinfo_DEBUG"}
 {"/rva":7680,"/size":16,"/vaddr":4564459008,"@id":"_atodbl"}
-{"/procedure_size":25,"/rva":477073,"/size":25,"/vaddr":4564928401,"@id":"_get_current_locale$fin$1"}
+{"/procedure_size":25,"/rva":477129,"/size":25,"/vaddr":4564928457,"@id":"_get_current_locale$fin$1"}
 {"/rva":372640,"/size":256,"/vaddr":4564823968,"@id":"_wcsicmp_l"}
-{"/procedure_size":133,"/rva":223624,"/size":133,"/vaddr":4564674952,"@id":"write_string#2"}
+{"/procedure_size":133,"/rva":223512,"/size":133,"/vaddr":4564674840,"@id":"write_string#2"}

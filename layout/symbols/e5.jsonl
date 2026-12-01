@@ -3,8 +3,8 @@
 {"/rva":527284,"/size":0,"/vaddr":4564978612,"@id":"__real@3eaf769c"}
 {"/rva":508208,"/size":0,"/vaddr":4564959536,"@id":"__real@3fe921fb54442d18"}
 {"/rva":38328,"/size":264,"/vaddr":4564489656,"@id":"__wdtoxmode"}
-{"/rva":103776,"/size":0,"/vaddr":4564555104,"@id":"_aligned_realloc"}
+{"/rva":162832,"/size":0,"/vaddr":4564614160,"@id":"_aligned_realloc"}
 {"/rva":401024,"/size":80,"/vaddr":4564852352,"@id":"_localtime64"}
-{"/procedure_size":98,"/rva":170052,"/size":98,"/vaddr":4564621380,"@id":"_updatetlocinfoEx_nolock"}
-{"/rva":239968,"/size":16,"/vaddr":4564691296,"@id":"exit"}
+{"/procedure_size":98,"/rva":170036,"/size":98,"/vaddr":4564621364,"@id":"_updatetlocinfoEx_nolock"}
+{"/rva":239856,"/size":16,"/vaddr":4564691184,"@id":"exit"}
 {"/rva":19552,"/size":16,"/vaddr":4564470880,"@id":"towlower"}

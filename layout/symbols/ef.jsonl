@@ -11,4 +11,4 @@
 {"/rva":18096,"/size":48,"/vaddr":4564469424,"@id":"_strtol_l"}
 {"/rva":374048,"/size":16,"/vaddr":4564825376,"@id":"_wcslwr_s"}
 {"/rva":25920,"/size":432,"/vaddr":4564477248,"@id":"_wcsrtombs_helper"}
-{"/rva":292608,"/size":48,"/vaddr":4564743936,"@id":"fwprintf_s"}
+{"/rva":292496,"/size":48,"/vaddr":4564743824,"@id":"fwprintf_s"}

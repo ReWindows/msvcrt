@@ -6,6 +6,6 @@
 {"/rva":546248,"/size":0,"/vaddr":4564997576,"@id":"_CT??_R0?AVexception@@@8??0exception@@QEAA@AEBV0@@Z24"}
 {"/rva":586184,"/size":0,"/vaddr":4565037512,"@id":"_CrtLock_Iobscan_DEBUG"}
 {"/rva":10720,"/size":32,"/vaddr":4564462048,"@id":"_ultoa"}
-{"/rva":268496,"/size":2720,"/vaddr":4564719824,"@id":"_vcwprintf_l"}
-{"/rva":193872,"/size":32,"/vaddr":4564645200,"@id":"ldiv"}
-{"/rva":300656,"/size":60,"/vaddr":4564751984,"@id":"swscanf"}
+{"/rva":268384,"/size":2720,"/vaddr":4564719712,"@id":"_vcwprintf_l"}
+{"/rva":193856,"/size":32,"/vaddr":4564645184,"@id":"ldiv"}
+{"/rva":300352,"/size":60,"/vaddr":4564751680,"@id":"swscanf"}

@@ -6,4 +6,4 @@
 {"/rva":375216,"/size":352,"/vaddr":4564826544,"@id":"_wcsnicoll_l"}
 {"/rva":408032,"/size":16,"/vaddr":4564859360,"@id":"_wctime"}
 {"/rva":410832,"/size":68,"/vaddr":4564862160,"@id":"clock"}
-{"/rva":314896,"/size":332,"/vaddr":4564766224,"@id":"fputs"}
+{"/rva":314560,"/size":332,"/vaddr":4564765888,"@id":"fputs"}

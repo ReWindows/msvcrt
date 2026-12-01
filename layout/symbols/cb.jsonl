@@ -1,8 +1,8 @@
 {"/rva":489320,"/size":0,"/vaddr":4564940648,"@id":"??_C@_02PPKAJPJL@?$CG?$CG?$AA@"}
-{"/rva":198500,"/size":252,"/vaddr":4564649828,"@id":"__crtGetEnvironmentStringsA"}
+{"/rva":198484,"/size":252,"/vaddr":4564649812,"@id":"__crtGetEnvironmentStringsA"}
 {"/rva":479696,"/size":0,"/vaddr":4564931024,"@id":"__imp_SetFileInformationByHandle"}
 {"/rva":414312,"/size":212,"/vaddr":4564865640,"@id":"_fltout2"}
 {"/procedure_size":26,"/rva":477757,"/size":26,"/vaddr":4564929085,"@id":"_fsopen$fin$0"}
 {"/rva":40064,"/size":1168,"/vaddr":4564491392,"@id":"_stat64i32"}
-{"/rva":93120,"/size":224,"/vaddr":4564544448,"@id":"_wexeclp"}
+{"/rva":93104,"/size":224,"/vaddr":4564544432,"@id":"_wexeclp"}
 {"/rva":480560,"/size":0,"/vaddr":4564931888,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
