@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":82500,"/size":388,"@id":"??0__ExceptionPtr@@AEAA@PEBUEHExceptionRecord@@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76140,"/size":193,"@id":"CatchIt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196464,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293040,"/size":64,"@id":"_fwscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179120,"/size":208,"@id":"_lsearch_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387772,"/size":238,"@id":"_store_num"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306144,"/size":32,"@id":"_vwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125488,"/size":80,"@id":"_wcreat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377440,"/size":208,"@id":"_wcsnicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87788,"/size":149,"@id":"comexecmd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391856,"/size":28,"@id":"strftime"}

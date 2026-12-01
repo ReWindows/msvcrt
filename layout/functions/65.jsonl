@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":52552,"/size":3324,"@id":"?composeDeclaration@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163552,"/size":1504,"@id":"__init_ctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140208,"/size":16,"@id":"_mbctokata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299616,"/size":64,"@id":"_snwscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":16,"@id":"mbsrtowcs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381984,"/size":208,"@id":"strncmp"}

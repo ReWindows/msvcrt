@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":81996,"/size":96,"@id":"??$_Resetp@V__ExceptionPtr@@@?$shared_ptr@V__ExceptionPtr@@@std@@AEAAXPEAV__ExceptionPtr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50544,"/size":252,"@id":"??HDName@@QEBA?AV0@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":237088,"/size":80,"@id":"_get_osplatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156832,"/size":368,"@id":"_mbsnset_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160640,"/size":288,"@id":"_mbsstr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310816,"/size":48,"@id":"_wtmpnam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18148,"/size":60,"@id":"strtolX"}

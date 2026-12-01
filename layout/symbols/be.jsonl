@@ -1,0 +1,11 @@
+{"/rva":484304,"/size":0,"/vaddr":4564935632,"@id":"??_7DNameStatusNode@@6B@"}
+{"/rva":507192,"/size":0,"/vaddr":4564958520,"@id":"??_C@_0BE@BHDOHPMC@spanish?9puerto?5rico?$AA@"}
+{"/rva":592940,"/size":0,"/vaddr":4565044268,"@id":"__flsindex"}
+{"/rva":488384,"/size":0,"/vaddr":4564939712,"@id":"__imp_SetLocalTime"}
+{"/rva":112912,"/size":44,"/vaddr":4564564240,"@id":"_kbhit"}
+{"/rva":213056,"/size":48,"/vaddr":4564664384,"@id":"_snprintf_s"}
+{"/rva":372816,"/size":64,"/vaddr":4564824144,"@id":"_strrev"}
+{"/rva":374256,"/size":224,"/vaddr":4564825584,"@id":"_wcscoll_l"}
+{"/rva":293232,"/size":56,"/vaddr":4564744560,"@id":"fwscanf_s"}
+{"/procedure_size":461,"/rva":132136,"/size":461,"/vaddr":4564583464,"@id":"setSBUpLow"}
+{"/rva":488264,"/size":0,"/vaddr":4564939592,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

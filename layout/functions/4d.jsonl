@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":358548,"/size":520,"@id":"ReadString#9"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200960,"/size":112,"@id":"__free_lconv_num"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102032,"/size":56,"@id":"_callnewh"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478384,"/size":23,"@id":"_commit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289856,"/size":392,"@id":"_flsbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13232,"/size":32,"@id":"_iswupper_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116240,"/size":264,"@id":"_open_osfhandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407856,"/size":40,"@id":"_tzset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94512,"/size":240,"@id":"_wspawnlp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293168,"/size":64,"@id":"fwscanf"}

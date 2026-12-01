@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":37984,"/size":256,"@id":"__wdtoxmode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103008,"/size":16,"@id":"_aligned_realloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403760,"/size":80,"@id":"_localtime64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169760,"/size":98,"@id":"_updatetlocinfoEx_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238416,"/size":12,"@id":"exit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19440,"/size":16,"@id":"towlower"}

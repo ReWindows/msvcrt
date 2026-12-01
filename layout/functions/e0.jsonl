@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":208148,"/size":199,"@id":"TestDefaultLanguage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480175,"/size":25,"@id":"__tzset$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108320,"/size":272,"@id":"_chsize_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132896,"/size":576,"@id":"_setmbcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173744,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296324,"/size":139,"@id":"idtab"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321808,"/size":16,"@id":"tmpfile_s"}

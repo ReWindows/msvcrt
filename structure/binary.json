@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "KERNELBASE.dll",
+    "ntdll.dll"
+  ],
+  "file": "msvcrt.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "D6265247309A824B989B0487E235D743",
+  "pdb_name": "msvcrt.pdb",
+  "sha256": "d7c9e9f9a4c8652e0cb35db07b330cb8bc4f2c01ee3bea0171b27f52356d678d",
+  "timestamp": "1555801853"
+}

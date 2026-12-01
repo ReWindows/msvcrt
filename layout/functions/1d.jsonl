@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":75780,"/size":12,"@id":"?__SetState@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162752,"/size":496,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162720,"/size":32,"@id":"__CppXcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5440,"/size":112,"@id":"_islower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155584,"/size":144,"@id":"_mbsnextc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478320,"/size":12,"@id":"`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322896,"/size":128,"@id":"ungetwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243200,"/size":593,"@id":"wparse_cmdline"}

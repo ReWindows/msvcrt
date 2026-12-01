@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":62548,"/size":256,"@id":"?getEnumType@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414636,"/size":2136,"@id":"__strgtold12_decimal_point"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478332,"/size":25,"@id":"_cgets_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":291408,"/size":64,"@id":"_fscanf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138368,"/size":16,"@id":"_mbbtombc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480059,"/size":43,"@id":"_tmpfile_helper$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99524,"/size":1408,"@id":"_wcenvarg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28544,"/size":352,"@id":"_wfindfirst64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309840,"/size":48,"@id":"_wscanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13408,"/size":32,"@id":"iswascii"}

@@ -1,0 +1,8 @@
+{"/rva":496532,"/size":0,"/vaddr":4564947860,"@id":"??_C@_02FGJGFEAB@?$CG?$DN?$AA@"}
+{"/rva":498244,"/size":0,"/vaddr":4564949572,"@id":"??_C@_02KCKGHPCA@?$CJ?5?$AA@"}
+{"/rva":488192,"/size":0,"/vaddr":4564939520,"@id":"__imp_SetThreadStackGuarantee"}
+{"/rva":86816,"/size":240,"/vaddr":4564538144,"@id":"_execlpe"}
+{"/rva":145040,"/size":368,"/vaddr":4564596368,"@id":"_mbslwr_s_l"}
+{"/procedure_size":149,"/rva":87788,"/size":149,"/vaddr":4564539116,"@id":"comexecmd#1"}
+{"/rva":448432,"/size":696,"/vaddr":4564899760,"@id":"exp"}
+{"/rva":403744,"/size":16,"/vaddr":4564855072,"@id":"localtime"}

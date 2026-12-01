@@ -1,0 +1,10 @@
+{"@id":"??_Ebad_typeid@@UEAAPEAXI@Z","symbol_ids":["??_Ebad_typeid@@UEAAPEAXI@Z"]}
+{"@id":"_FindAndUnlinkFrame","symbol_ids":["_FindAndUnlinkFrame"]}
+{"@id":"_iscntrl_l","symbol_ids":["_iscntrl_l"]}
+{"@id":"_ismbbkalnum","symbol_ids":["_ismbbkalnum"]}
+{"@id":"_mbsset_s","symbol_ids":["_mbsset_s"]}
+{"@id":"_safecrt_atoflt","symbol_ids":["_safecrt_atoflt"]}
+{"@id":"_strncoll_l","symbol_ids":["_strncoll_l"]}
+{"@id":"malloc","symbol_ids":["malloc"]}
+{"@id":"tanhf","symbol_ids":["tanhf"]}
+{"@id":"wcrtomb","symbol_ids":["wcrtomb"]}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":198320,"/size":4,"@id":"__NLG_Return2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238464,"/size":8,"@id":"__threadid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371168,"/size":128,"@id":"_strlwr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400400,"/size":16,"@id":"_utime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213424,"/size":192,"@id":"_vsnwprintf_s"}

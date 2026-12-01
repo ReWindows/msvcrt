@@ -1,0 +1,5 @@
+{"@id":"_calloc_crt","symbol_ids":["_calloc_crt"]}
+{"@id":"_input_s","symbol_ids":["_input_s"]}
+{"@id":"_ismbbkana","symbol_ids":["_ismbbkana"]}
+{"@id":"_mbstrnlen","symbol_ids":["_mbstrnlen"]}
+{"@id":"bsearch_s","symbol_ids":["bsearch_s"]}

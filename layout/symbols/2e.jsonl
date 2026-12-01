@@ -1,0 +1,13 @@
+{"/rva":49144,"/size":140,"/vaddr":4564500472,"@id":"??0DName@@QEAA@_K@Z"}
+{"/rva":496320,"/size":0,"/vaddr":4564947648,"@id":"??_C@_07JOMMBBKO@__ptr64?$AA@"}
+{"/rva":590728,"/size":0,"/vaddr":4565042056,"@id":"??_R0?AVDNameStatusNode@@@8"}
+{"/procedure_size":210,"/rva":78284,"/size":210,"/vaddr":4564529612,"@id":"IsInExceptionSpec"}
+{"/rva":519368,"/size":0,"/vaddr":4564970696,"@id":"__real@3de5e0b2f9a43bb8"}
+{"/rva":517264,"/size":0,"/vaddr":4564968592,"@id":"__real@8000000000000000"}
+{"/rva":114924,"/size":216,"/vaddr":4564566252,"@id":"_setmode_nolock"}
+{"/rva":302336,"/size":48,"/vaddr":4564753664,"@id":"_vfwprintf_p_l"}
+{"/rva":20816,"/size":48,"/vaddr":4564472144,"@id":"_wcstoi64_l"}
+{"/rva":334208,"/size":4696,"/vaddr":4564785536,"@id":"_woutput_p_l"}
+{"/rva":379840,"/size":224,"/vaddr":4564831168,"@id":"memcmp"}
+{"/rva":383056,"/size":208,"/vaddr":4564834384,"@id":"strspn"}
+{"/procedure_size":142,"/rva":300072,"/size":142,"/vaddr":4564751400,"@id":"vscan_fn"}

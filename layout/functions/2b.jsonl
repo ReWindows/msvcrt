@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":81888,"/size":108,"@id":"?__ExceptionPtrCopyException@@YAXPEAXPEBX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112704,"/size":208,"@id":"_getextendedkeycode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13952,"/size":240,"@id":"_mblen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":8,"@id":"_wfindnexti64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190416,"/size":136,"@id":"_wsplitpath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398720,"/size":16,"@id":"difftime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374480,"/size":128,"@id":"wcscoll"}

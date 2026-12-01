@@ -1,0 +1,8 @@
+{"@id":"__crtdll_callstaticterminators","symbol_ids":["__crtdll_callstaticterminators"]}
+{"@id":"_chsize_s$fin$0","symbol_ids":["_chsize_s$fin$0","_close$fin$0","_dup$fin$0","_eof$fin$0","_setmode$fin$0"]}
+{"@id":"_stricoll_l","symbol_ids":["_stricoll_l"]}
+{"@id":"_strnset_s","symbol_ids":["_strnset_s"]}
+{"@id":"_strupr_l","symbol_ids":["_strupr_l"]}
+{"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$5","symbol_ids":["`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$5"]}
+{"@id":"copy_environ","symbol_ids":["copy_environ"]}
+{"@id":"is_wctype","symbol_ids":["is_wctype"]}
