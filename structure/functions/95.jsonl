@@ -1,5 +1,3 @@
-{"@id":"_CrtCheckMemory","symbol_ids":["_CrtCheckMemory"]}
 {"@id":"_mktemp_s_X","symbol_ids":["_mktemp_s_X"]}
 {"@id":"_strtoi64_l","symbol_ids":["_strtoi64_l"]}
 {"@id":"_whiteout","symbol_ids":["_whiteout"]}
-{"@id":"domain_err","symbol_ids":["domain_err"]}

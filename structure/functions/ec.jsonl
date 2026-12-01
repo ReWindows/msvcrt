@@ -1,4 +1,4 @@
-{"@id":"_aligned_malloc","symbol_ids":["_aligned_malloc"]}
+{"@id":"_aligned_malloc","symbol_ids":["_aligned_malloc","_aligned_malloc_dbg"]}
 {"@id":"_localtime32","symbol_ids":["_localtime32"]}
 {"@id":"_stdin_input_s$fin$0","symbol_ids":["_stdin_input_s$fin$0","_stdin_winput_s$fin$0"]}
 {"@id":"_strcoll_l","symbol_ids":["_strcoll_l"]}

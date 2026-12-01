@@ -5,5 +5,4 @@
 {"@id":"`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''","symbol_ids":["`dynamic atexit destructor for '__ExceptionPtr::m_badAllocExceptionPtr''"]}
 {"@id":"cvtdate","symbol_ids":["cvtdate"]}
 {"@id":"sin","symbol_ids":["sin"]}
-{"@id":"vwprintf_helper","symbol_ids":["vwprintf_helper"]}
 {"@id":"wadd","symbol_ids":["wadd"]}

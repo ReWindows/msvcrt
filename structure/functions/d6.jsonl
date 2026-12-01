@@ -6,6 +6,5 @@
 {"@id":"_scwprintf_p_l","symbol_ids":["_scwprintf_p_l"]}
 {"@id":"_snscanf_s_l","symbol_ids":["_snscanf_s_l"]}
 {"@id":"_strdate","symbol_ids":["_strdate"]}
-{"@id":"_vscwprintf_helper","symbol_ids":["_vscwprintf_helper"]}
 {"@id":"logf","symbol_ids":["logf"]}
 {"@id":"raise$fin$0","symbol_ids":["raise$fin$0"]}

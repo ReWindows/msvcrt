@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121688,"/size":200,"@id":"_close_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9008,"/size":153,"@id":"_fpcvt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146712,"/size":660,"@id":"_setmbcp_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324480,"/size":32,"@id":"vwprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124584,"/size":200,"@id":"_close_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9036,"/size":153,"@id":"_fpcvt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150232,"/size":672,"@id":"_setmbcp_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326880,"/size":32,"@id":"vwprintf_s"}

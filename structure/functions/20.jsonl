@@ -1,4 +1,4 @@
-{"@id":"?_Get_deleter@_Ref_count_base@std@@UEBAPEAXAEBVtype_info@@@Z","symbol_ids":["?_Get_deleter@_Ref_count_base@std@@UEBAPEAXAEBVtype_info@@@Z"]}
+{"@id":"?_Get_deleter@_Ref_count_base@std@@UEBAPEAXAEBVtype_info@@@Z","symbol_ids":["?_Get_deleter@_Ref_count_base@std@@UEBAPEAXAEBVtype_info@@@Z","_CrtDbgReport","_CrtDbgReportV","_CrtDbgReportW","_CrtDbgReportWV","_CrtDumpMemoryLeaks","_CrtIsMemoryBlock","_CrtMemDifference","_CrtReportBlockType","_CrtSetAllocHook","_CrtSetBreakAlloc","_CrtSetDbgFlag","_CrtSetDumpClient","_CrtSetReportFile","_CrtSetReportHook","_CrtSetReportHook2","_CrtSetReportMode","__init_collate","__init_dummy","__set_flsgetvalue","_crtAssertBusy","_crtBreakAlloc","_crtDbgFlag","_get_sbh_threshold"]}
 {"@id":"_fileno","symbol_ids":["_fileno"]}
 {"@id":"_freopen_helper$fin$0","symbol_ids":["_freopen_helper$fin$0","fwrite$fin$0","vfprintf_helper$fin$0","vfscanf$fin$0","vfwprintf_helper$fin$0"]}
 {"@id":"_mbbtombc_l","symbol_ids":["_mbbtombc_l"]}

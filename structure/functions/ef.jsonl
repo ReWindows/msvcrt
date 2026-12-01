@@ -6,5 +6,4 @@
 {"@id":"_strtol_l","symbol_ids":["_strtol_l"]}
 {"@id":"_wcslwr_s","symbol_ids":["_wcslwr_s"]}
 {"@id":"_wcsrtombs_helper","symbol_ids":["_wcsrtombs_helper"]}
-{"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$14","symbol_ids":["`__ExceptionPtr::_CopyException'::`1'::catch$14"]}
 {"@id":"fwprintf_s","symbol_ids":["fwprintf_s"]}

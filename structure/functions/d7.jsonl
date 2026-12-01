@@ -1,6 +1,5 @@
 {"@id":"?__ExceptionPtrCurrentException@@YAXPEAX@Z","symbol_ids":["?__ExceptionPtrCurrentException@@YAXPEAX@Z","__ExceptionPtrCurrentException"]}
 {"@id":"ExFilterRethrowFH4","symbol_ids":["ExFilterRethrowFH4"]}
-{"@id":"_CrtSetDbgFlag","symbol_ids":["_CrtSetDbgFlag"]}
 {"@id":"_findclose","symbol_ids":["_findclose"]}
 {"@id":"_ismbcl1","symbol_ids":["_ismbcl1"]}
 {"@id":"_sopen_helper","symbol_ids":["_sopen_helper"]}

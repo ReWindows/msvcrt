@@ -4,4 +4,5 @@
 {"@id":"_fstat64i32","symbol_ids":["_fstat64i32"]}
 {"@id":"_isdigit_l","symbol_ids":["_isdigit_l"]}
 {"@id":"_ui64tow_s","symbol_ids":["_ui64tow_s"]}
+{"@id":"cos_piby4","symbol_ids":["cos_piby4"]}
 {"@id":"vprintf_s","symbol_ids":["vprintf_s"]}

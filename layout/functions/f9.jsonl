@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":54264,"/size":84,"@id":"_CreateFrameInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175552,"/size":32,"@id":"_CrtIsValidPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":16,"@id":"__toascii"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9376,"/size":240,"@id":"_ecvt_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491648,"/size":32,"@id":"_guard_xfg_dispatch_icall_nop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149424,"/size":96,"@id":"_ismbckata_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317280,"/size":60,"@id":"sscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55488,"/size":84,"@id":"_CreateFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":16,"@id":"__toascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9392,"/size":256,"@id":"_ecvt_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503312,"/size":32,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152896,"/size":96,"@id":"_ismbckata_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319936,"/size":64,"@id":"sscanf"}

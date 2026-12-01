@@ -256,14 +256,6 @@ inline void std___Ref_count_class___ExceptionPtr_vslot_1_Delete_this(void* self)
     return function_ptr(self, p0);
 }
 
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* std___Ref_count_class___ExceptionPtr_vslot_3_Get_deleter(const void* self, const void* p0) {
-    using Fn = void* (*)(const void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0);
-}
-
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void std___Ref_count_del_alloc_class___ExceptionPtr__void____cdecl____class___Except_774c28993838e47a_vslot_0_Destroy(void* self) {
     using Fn = void (*)(void*);

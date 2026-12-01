@@ -1,5 +1,5 @@
-{"@id":"_CrtSetAllocHook","symbol_ids":["_CrtSetAllocHook"]}
 {"@id":"__crtGetStringTypeA","symbol_ids":["__crtGetStringTypeA"]}
+{"@id":"_guard_dispatch_icall$thunk$10345483385596137414","symbol_ids":["_guard_dispatch_icall$thunk$10345483385596137414"]}
 {"@id":"_ismbslead_l","symbol_ids":["_ismbslead_l"]}
 {"@id":"_mbsnbcat_s_l","symbol_ids":["_mbsnbcat_s_l"]}
 {"@id":"_raise_excf","symbol_ids":["_raise_excf"]}

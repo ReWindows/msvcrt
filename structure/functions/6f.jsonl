@@ -7,5 +7,4 @@
 {"@id":"_wutime64","symbol_ids":["_wutime64"]}
 {"@id":"clearerr_s","symbol_ids":["clearerr_s"]}
 {"@id":"freopen","symbol_ids":["freopen"]}
-{"@id":"splitexp#2","symbol_ids":["splitexp"]}
 {"@id":"vfwprintf_helper","symbol_ids":["vfwprintf_helper"]}

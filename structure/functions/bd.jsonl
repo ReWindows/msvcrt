@@ -4,4 +4,4 @@
 {"@id":"_ismbcl0_l","symbol_ids":["_ismbcl0_l"]}
 {"@id":"_stati64","symbol_ids":["_stati64"]}
 {"@id":"_wcslwr_l","symbol_ids":["_wcslwr_l"]}
-{"@id":"_wfsopen$fin$0","symbol_ids":["_wfsopen$fin$0","fprintf$fin$0"]}
+{"@id":"_wfsopen$fin$0","symbol_ids":["_wfsopen$fin$0","fwprintf$fin$0"]}

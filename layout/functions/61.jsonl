@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175536,"/size":16,"@id":"_CrtIsValidHeapPointer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176048,"/size":480,"@id":"_XcptFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224268,"/size":988,"@id":"__crtsetenv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102032,"/size":256,"@id":"_spawnlpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179008,"/size":448,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226996,"/size":988,"@id":"__crtsetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104848,"/size":272,"@id":"_spawnlpe"}

@@ -1,4 +1,5 @@
 {"@id":"ReadString","symbol_ids":["ReadString"]}
+{"@id":"StatByPath64","symbol_ids":["StatByPath64"]}
 {"@id":"__memset_spec_avx","symbol_ids":["__memset_spec_avx"]}
 {"@id":"_free_locale$fin$0","symbol_ids":["_free_locale$fin$0","_freefls$fin$0","_initptd$fin$0"]}
 {"@id":"_mbsnbicmp_l","symbol_ids":["_mbsnbicmp_l"]}
