@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84836,"/size":240,"@id":"?getVdispMapType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84820,"/size":240,"@id":"?getVdispMapType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":302928,"/size":40,"@id":"_cwscanf_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423520,"/size":80,"@id":"_gmtime32"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424960,"/size":752,"@id":"_localtime32_s"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317760,"/size":48,"@id":"_scwprintf_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32800,"/size":48,"@id":"_set_doserrno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32784,"/size":48,"@id":"_set_doserrno"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495216,"/size":16,"@id":"_set_fpsr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502544,"/size":160,"@id":"_setjmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21120,"/size":64,"@id":"_wcstoui64"}
