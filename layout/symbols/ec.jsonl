@@ -1,6 +1,6 @@
-{"/rva":545720,"/size":0,"/vaddr":4564997048,"@id":"??_C@_0BE@BHDOHPMC@spanish?9puerto?5rico@"}
-{"/rva":543736,"/size":0,"/vaddr":4564995064,"@id":"??_C@_15IABLJNFO@?$AA?6?$AA?6@"}
-{"/rva":117968,"/size":0,"/vaddr":4564569296,"@id":"_aligned_malloc"}
+{"/rva":545736,"/size":0,"/vaddr":4564997064,"@id":"??_C@_0BE@BHDOHPMC@spanish?9puerto?5rico@"}
+{"/rva":543752,"/size":0,"/vaddr":4564995080,"@id":"??_C@_15IABLJNFO@?$AA?6?$AA?6@"}
+{"/rva":117952,"/size":0,"/vaddr":4564569280,"@id":"_aligned_malloc"}
 {"/procedure_size":23,"/rva":511338,"/size":23,"/vaddr":4564962666,"@id":"_close$fin$0"}
 {"/rva":424880,"/size":80,"/vaddr":4564876208,"@id":"_localtime32"}
 {"/procedure_size":16,"/rva":512711,"/size":16,"/vaddr":4564964039,"@id":"_stdin_input_s$fin$0"}

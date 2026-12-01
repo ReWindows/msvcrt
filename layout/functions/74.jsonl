@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27840,"/size":16,"@id":"_findnext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157312,"/size":208,"@id":"_mbctoupper_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27824,"/size":16,"@id":"_findnext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157296,"/size":208,"@id":"_mbctoupper_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390928,"/size":208,"@id":"_stricmp_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286864,"/size":16,"@id":"_vcwprintf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397472,"/size":96,"@id":"_wcslwr_s_l"}

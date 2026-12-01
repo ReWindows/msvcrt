@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225404,"/size":208,"@id":"TestDefaultLanguage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513639,"/size":25,"@id":"__tzset$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124048,"/size":272,"@id":"_chsize_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149648,"/size":584,"@id":"_setmbcp"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190672,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124032,"/size":272,"@id":"_chsize_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149632,"/size":584,"@id":"_setmbcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190656,"/size":32,"@id":"atexit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315692,"/size":139,"@id":"idtab"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342544,"/size":16,"@id":"tmpfile_s"}
