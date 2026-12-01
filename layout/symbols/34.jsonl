@@ -1,5 +1,5 @@
 {"/rva":498392,"/size":0,"/vaddr":4564949720,"@id":"??_C@_04LAHKHJMA@int?5@"}
-{"/rva":617432,"/size":0,"/vaddr":4565068760,"@id":"HotPatchSpareGlobal10"}
+{"/rva":617440,"/size":0,"/vaddr":4565068768,"@id":"HotPatchSpareGlobal10"}
 {"/rva":551224,"/size":0,"/vaddr":4565002552,"@id":"_TI2?AVbad_exception@std@@"}
 {"/procedure_size":188,"/rva":281132,"/size":188,"/vaddr":4564732460,"@id":"__check_float_string#1"}
 {"/rva":174176,"/size":80,"/vaddr":4564625504,"@id":"__onexitinit"}

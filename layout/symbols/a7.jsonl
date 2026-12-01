@@ -1,6 +1,6 @@
 {"/rva":498696,"/size":0,"/vaddr":4564950024,"@id":"??_C@_08KOFANOFK@coclass?5@"}
 {"/rva":44872,"/size":136,"/vaddr":4564496200,"@id":"?_ExecutionInCatch@@YAHPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@@Z"}
-{"/rva":617360,"/size":0,"/vaddr":4565068688,"@id":"HotPatchSpareGlobal14"}
+{"/rva":617368,"/size":0,"/vaddr":4565068696,"@id":"HotPatchSpareGlobal14"}
 {"/rva":488704,"/size":0,"/vaddr":4564940032,"@id":"__guard_eh_cont_table"}
 {"/rva":487656,"/size":0,"/vaddr":4564938984,"@id":"__imp_SetEndOfFile"}
 {"/rva":200736,"/size":1272,"/vaddr":4564652064,"@id":"__init_monetary"}

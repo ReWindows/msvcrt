@@ -1,5 +1,5 @@
 {"/rva":533096,"/size":0,"/vaddr":4564984424,"@id":"??_R1A@?0A@EA@pcharNode@@8"}
-{"/rva":617376,"/size":0,"/vaddr":4565068704,"@id":"HotPatchSpareGlobal1"}
+{"/rva":617384,"/size":0,"/vaddr":4565068712,"@id":"HotPatchSpareGlobal1"}
 {"/procedure_size":383,"/rva":232724,"/size":383,"/vaddr":4564684052,"@id":"ReadStringDelimited#3"}
 {"/rva":586520,"/size":0,"/vaddr":4565037848,"@id":"_CrtLock_Signal_DEBUG"}
 {"/rva":487176,"/size":0,"/vaddr":4564938504,"@id":"__imp_ReadConsoleInputW"}
