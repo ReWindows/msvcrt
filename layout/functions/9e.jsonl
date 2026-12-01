@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85904,"/size":48,"@id":"?_Delete_this@?$_Ref_count@V__ExceptionPtr@@@std@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44272,"/size":220,"@id":"?name@type_info@@QEBAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10016,"/size":64,"@id":"_gcvt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13056,"/size":32,"@id":"_iswalpha_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226276,"/size":1488,"@id":"_ld12tof"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180352,"/size":48,"@id":"_makepath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152144,"/size":672,"@id":"_mbsnbset_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7536,"/size":160,"@id":"isxdigit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":404,"@id":"rename"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294332,"/size":164,"@id":"vfwscanf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232032,"/size":128,"@id":"write_string#1"}

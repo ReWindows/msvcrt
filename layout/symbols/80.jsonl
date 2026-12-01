@@ -1,0 +1,14 @@
+{"/rva":82064,"/size":48,"/vaddr":4564533392,"@id":"??9type_info@@QEBAHAEBV0@@Z"}
+{"/rva":513088,"/size":0,"/vaddr":4564964416,"@id":"??_C@_05ECHIKDO@asinf@"}
+{"/rva":532168,"/size":0,"/vaddr":4564983496,"@id":"??_R2exception@@8"}
+{"/procedure_size":307,"/rva":30868,"/size":307,"/vaddr":4564482196,"@id":"__CRTDLL_INIT"}
+{"/rva":488160,"/size":0,"/vaddr":4564939488,"@id":"__imp_ExitThread"}
+{"/rva":513128,"/size":0,"/vaddr":4564964456,"@id":"__real@3c7a2b7f222f65e0"}
+{"/rva":530784,"/size":0,"/vaddr":4564982112,"@id":"__real@3f2d5daf289c385a"}
+{"/rva":420856,"/size":76,"/vaddr":4564872184,"@id":"_fassign_l"}
+{"/rva":135504,"/size":32,"/vaddr":4564586832,"@id":"_ismbbalnum_l"}
+{"/rva":609512,"/size":0,"/vaddr":4565060840,"@id":"_pgmptr"}
+{"/rva":410384,"/size":832,"/vaddr":4564861712,"@id":"_wasctime_s"}
+{"/rva":311168,"/size":48,"/vaddr":4564762496,"@id":"_wprintf_s_l"}
+{"/procedure_size":44,"/rva":477488,"/size":44,"/vaddr":4564928816,"@id":"``eh vector destructor iterator''::`1'::fin$0"}
+{"/rva":194192,"/size":96,"/vaddr":4564645520,"@id":"getenv"}

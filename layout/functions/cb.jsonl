@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":198884,"/size":256,"@id":"__crtGetEnvironmentStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417540,"/size":208,"@id":"_fltout2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480233,"/size":26,"@id":"_fsopen$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40036,"/size":1172,"@id":"_stat64i32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92944,"/size":224,"@id":"_wexeclp"}

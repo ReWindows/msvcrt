@@ -1,0 +1,8 @@
+{"/rva":590552,"/size":0,"/vaddr":4565041880,"@id":"??_R0?AV__non_rtti_object@@@8"}
+{"/rva":487216,"/size":0,"/vaddr":4564938544,"@id":"__imp_WriteConsoleW"}
+{"/rva":249392,"/size":224,"/vaddr":4564700720,"@id":"__initstdio"}
+{"/rva":585856,"/size":0,"/vaddr":4565037184,"@id":"__ptmbcinfo"}
+{"/rva":4512,"/size":240,"/vaddr":4564455840,"@id":"_atof_l"}
+{"/procedure_size":177,"/rva":167372,"/size":177,"/vaddr":4564618700,"@id":"_copytlocinfo_nolock"}
+{"/rva":372480,"/size":112,"/vaddr":4564823808,"@id":"_strnicmp"}
+{"/rva":10576,"/size":32,"/vaddr":4564461904,"@id":"_ui64toa"}

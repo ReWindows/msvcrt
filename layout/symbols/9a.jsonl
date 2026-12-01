@@ -1,0 +1,12 @@
+{"/rva":532912,"/size":0,"/vaddr":4564984240,"@id":"??_R1A@?0A@EA@pcharNode@@8"}
+{"/rva":617376,"/size":0,"/vaddr":4565068704,"@id":"HotPatchSpareGlobal1"}
+{"/procedure_size":383,"/rva":232724,"/size":383,"/vaddr":4564684052,"@id":"ReadStringDelimited#3"}
+{"/rva":586520,"/size":0,"/vaddr":4565037848,"@id":"_CrtLock_Signal_DEBUG"}
+{"/rva":487176,"/size":0,"/vaddr":4564938504,"@id":"__imp_ReadConsoleInputW"}
+{"/rva":487552,"/size":0,"/vaddr":4564938880,"@id":"__imp_RemoveDirectoryA"}
+{"/rva":136736,"/size":224,"/vaddr":4564588064,"@id":"_ismbcdigit_l"}
+{"/rva":105120,"/size":80,"/vaddr":4564556448,"@id":"_msize"}
+{"/procedure_size":25,"/rva":478725,"/size":25,"/vaddr":4564930053,"@id":"_putch$fin$0"}
+{"/rva":298672,"/size":64,"/vaddr":4564750000,"@id":"_scanf_s_l"}
+{"/rva":126736,"/size":112,"/vaddr":4564578064,"@id":"_wmktemp"}
+{"/rva":316816,"/size":128,"/vaddr":4564768144,"@id":"fputwc"}

@@ -1,0 +1,12 @@
+{"@id":"__except_validate_context_record","symbol_ids":["__except_validate_context_record"]}
+{"@id":"_cputs","symbol_ids":["_cputs"]}
+{"@id":"_execve","symbol_ids":["_execve"]}
+{"@id":"_snprintf","symbol_ids":["_snprintf"]}
+{"@id":"_tolower","symbol_ids":["_tolower"]}
+{"@id":"_ui64tow","symbol_ids":["_ui64tow"]}
+{"@id":"_wctime32","symbol_ids":["_wctime32"]}
+{"@id":"_wctomb_l","symbol_ids":["_wctomb_l"]}
+{"@id":"_wexecvp","symbol_ids":["_wexecvp"]}
+{"@id":"_wperror","symbol_ids":["_wperror"]}
+{"@id":"realloc","symbol_ids":["realloc"]}
+{"@id":"strchr","symbol_ids":["strchr"]}

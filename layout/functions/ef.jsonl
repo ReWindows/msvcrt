@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":49944,"/size":132,"@id":"??4DName@@QEAAAEAV0@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63280,"/size":408,"@id":"?getExtendedDataIndirectType@UnDecorator@@CA?AVDName@@AEADAEA_NH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70208,"/size":80,"@id":"?getString@DNameStatusNode@@UEBAPEADPEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477609,"/size":272,"@id":"__CxxCallCatchBlock$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480100,"/size":40,"@id":"_rmtmp$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18064,"/size":48,"@id":"_strtol_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376976,"/size":16,"@id":"_wcslwr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25820,"/size":436,"@id":"_wcsrtombs_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294032,"/size":48,"@id":"fwprintf_s"}

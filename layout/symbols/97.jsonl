@@ -1,0 +1,10 @@
+{"/rva":63688,"/size":212,"/vaddr":4564515016,"@id":"?getExternalDataType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/rva":487488,"/size":0,"/vaddr":4564938816,"@id":"__imp_GetLogicalDrives"}
+{"/rva":505928,"/size":0,"/vaddr":4564957256,"@id":"__lconv_static_W_null"}
+{"/rva":524624,"/size":0,"/vaddr":4564975952,"@id":"__real@3f6249423bd94741"}
+{"/rva":196812,"/size":20,"/vaddr":4564648140,"@id":"_initp_misc_rand_s"}
+{"/rva":13216,"/size":32,"/vaddr":4564464544,"@id":"_iswprint_l"}
+{"/rva":143104,"/size":16,"/vaddr":4564594432,"@id":"_mbschr"}
+{"/rva":240616,"/size":56,"/vaddr":4564691944,"@id":"_mtterm"}
+{"/rva":299056,"/size":48,"/vaddr":4564750384,"@id":"_scprintf_p_l"}
+{"/procedure_size":647,"/rva":20160,"/size":647,"/vaddr":4564471488,"@id":"wcstoxq"}

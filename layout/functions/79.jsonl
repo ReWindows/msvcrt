@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83008,"/size":132,"@id":"??$reset@V__ExceptionPtr@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4152,"/size":232,"@id":"??0_LocaleUpdate@@QEAA@PEAUlocaleinfo_struct@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":281328,"/size":3503,"@id":"_cprinput_l#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350400,"/size":64,"@id":"_ftelli64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140816,"/size":16,"@id":"_mbcjistojms"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146208,"/size":16,"@id":"_mbslwr_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303104,"/size":16,"@id":"_tempnam_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272480,"/size":16,"@id":"_vcwprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303712,"/size":48,"@id":"vfprintf_s"}

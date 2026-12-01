@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":208784,"/size":233,"@id":"LanguageEnumProc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":32,"@id":"__isascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224264,"/size":524,"@id":"__mtold12"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240028,"/size":68,"@id":"_freeptd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479538,"/size":25,"@id":"_get_current_locale$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157200,"/size":352,"@id":"_mbsnicoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24080,"/size":32,"@id":"_wtoi_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478339,"/size":12,"@id":"`__ExceptionPtr::_CopyException'::`1'::dtor$2"}

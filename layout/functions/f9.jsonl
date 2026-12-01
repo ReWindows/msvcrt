@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45788,"/size":84,"@id":"_CreateFrameInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":16,"@id":"__toascii"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9312,"/size":240,"@id":"_ecvt_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137328,"/size":96,"@id":"_ismbckata_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301504,"/size":60,"@id":"sscanf"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76508,"/size":68,"@id":"?__SetUnwindTryBlock@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44492,"/size":52,"@id":"?_inconsistency@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157184,"/size":16,"@id":"_mbsnicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377088,"/size":112,"@id":"_wcsncoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":16,"@id":"iswlower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386176,"/size":112,"@id":"wcsstr"}

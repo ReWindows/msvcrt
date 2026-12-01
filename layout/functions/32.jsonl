@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":246456,"/size":76,"@id":"_FF_MSGBANNER"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48320,"/size":180,"@id":"__RTtypeid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199140,"/size":16,"@id":"__crtGetCommandLineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133820,"/size":212,"@id":"__updatetmbcinfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135696,"/size":32,"@id":"_ismbbkalnum_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145024,"/size":16,"@id":"_mbsicmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162608,"/size":64,"@id":"_mbsupr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407008,"/size":48,"@id":"_strtime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304320,"/size":32,"@id":"_vprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37136,"/size":88,"@id":"_wgetdcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317876,"/size":188,"@id":"fread_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383504,"/size":48,"@id":"strrchr"}

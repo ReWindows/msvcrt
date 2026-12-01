@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":42416,"/size":48,"@id":"??0bad_cast@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43008,"/size":32,"@id":"??4__non_rtti_object@@QEAAAEAV0@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197500,"/size":116,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81640,"/size":312,"@id":"__TypeMatch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414052,"/size":708,"@id":"__loctotime64_t"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145552,"/size":16,"@id":"_mbsicoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320592,"/size":32,"@id":"gets"}

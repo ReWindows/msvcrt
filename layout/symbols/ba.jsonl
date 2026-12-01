@@ -1,0 +1,11 @@
+{"/rva":530752,"/size":0,"/vaddr":4564982080,"@id":"??_C@_05PJDDOCIG@sinhf@"}
+{"/rva":418888,"/size":36,"/vaddr":4564870216,"@id":"_cftoe"}
+{"/rva":419704,"/size":28,"/vaddr":4564871032,"@id":"_cftof"}
+{"/rva":137440,"/size":96,"/vaddr":4564588768,"@id":"_ismbcsymbol_l"}
+{"/rva":106392,"/size":136,"/vaddr":4564557720,"@id":"_realloc_crt"}
+{"/rva":305856,"/size":336,"/vaddr":4564757184,"@id":"_vsnprintf_s_l"}
+{"/rva":187680,"/size":224,"/vaddr":4564639008,"@id":"_wgetenv_helper_nolock"}
+{"/rva":432272,"/size":400,"/vaddr":4564883600,"@id":"_y0"}
+{"/procedure_size":19,"/rva":478278,"/size":19,"/vaddr":4564929606,"@id":"`__ExceptionPtr::_CopyException'::`1'::catch$6"}
+{"/procedure_size":24,"/rva":480203,"/size":24,"/vaddr":4564931531,"@id":"fwrite$fin$0"}
+{"/rva":369744,"/size":16,"/vaddr":4564821072,"@id":"mbsdup_dbg"}

@@ -1,0 +1,16 @@
+{"/rva":507580,"/size":0,"/vaddr":4564958908,"@id":"??_C@_03DFHEHBHG@ACP@"}
+{"/rva":510708,"/size":0,"/vaddr":4564962036,"@id":"??_C@_04CNLMGBGM@June@"}
+{"/procedure_size":193,"/rva":209092,"/size":193,"/vaddr":4564660420,"@id":"ProcessCodePage"}
+{"/rva":4384,"/size":128,"/vaddr":4564455712,"@id":"__STRINGTOLD"}
+{"/rva":487512,"/size":0,"/vaddr":4564938840,"@id":"__imp_GetFileAttributesA"}
+{"/rva":502960,"/size":0,"/vaddr":4564954288,"@id":"__newclmap"}
+{"/rva":174848,"/size":28,"/vaddr":4564626176,"@id":"__pxcptinfoptrs"}
+{"/rva":519416,"/size":0,"/vaddr":4564970744,"@id":"__real@3fc5555555555555"}
+{"/rva":464908,"/size":76,"/vaddr":4564916236,"@id":"_errcode"}
+{"/rva":465500,"/size":624,"/vaddr":4564916828,"@id":"_handle_exc"}
+{"/rva":135920,"/size":32,"/vaddr":4564587248,"@id":"_ismbbkpunct"}
+{"/rva":161936,"/size":80,"/vaddr":4564613264,"@id":"_mbstok_l"}
+{"/rva":299600,"/size":48,"/vaddr":4564750928,"@id":"_snwprintf_s_l"}
+{"/rva":34736,"/size":1200,"/vaddr":4564486064,"@id":"_stat64"}
+{"/rva":378784,"/size":80,"/vaddr":4564830112,"@id":"_wcsrev"}
+{"/rva":23760,"/size":208,"/vaddr":4564475088,"@id":"_wtof_l"}

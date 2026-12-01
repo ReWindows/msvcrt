@@ -1,0 +1,7 @@
+{"@id":"??4DName@@QEAAAEAV0@D@Z","symbol_ids":["??4DName@@QEAAAEAV0@D@Z"]}
+{"@id":"_filelength$fin$0","symbol_ids":["_filelength$fin$0","_filelengthi64$fin$0","_locking$fin$0","_lseek$fin$0","_lseeki64$fin$0","_read$fin$0","_write$fin$0"]}
+{"@id":"_get_timezone","symbol_ids":["_get_timezone"]}
+{"@id":"_isindst","symbol_ids":["_isindst"]}
+{"@id":"_mbscoll","symbol_ids":["_mbscoll"]}
+{"@id":"_vwprintf_p","symbol_ids":["_vwprintf_p"]}
+{"@id":"memcpy","symbol_ids":["memcpy","memmove"]}

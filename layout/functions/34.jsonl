@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":233116,"/size":197,"@id":"__check_float_string#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174176,"/size":80,"@id":"__onexitinit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137312,"/size":16,"@id":"_ismbckata"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480501,"/size":27,"@id":"_tempnam$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":307196,"/size":292,"@id":"_vswprintf_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411376,"/size":176,"@id":"_wctime32_s"}

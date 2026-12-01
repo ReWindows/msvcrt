@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":85480,"/size":376,"@id":"?_CurrentException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56424,"/size":280,"@id":"?getArgumentList@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239632,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135856,"/size":32,"@id":"_ismbbkprint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11712,"/size":48,"@id":"_itow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139792,"/size":208,"@id":"_mbctombb_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141968,"/size":224,"@id":"_mbsbtype_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104480,"/size":48,"@id":"_set_sbh_threshold"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304288,"/size":32,"@id":"_vprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439152,"/size":1120,"@id":"atan2f"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21744,"/size":60,"@id":"wcstol"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248528,"/size":174,"@id":"wfind"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":168416,"/size":192,"@id":"_free_locale"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163136,"/size":16,"@id":"_malloc_dbg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470912,"/size":3008,"@id":"pow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197152,"/size":176,"@id":"strerror"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26720,"/size":116,"@id":"wctob"}

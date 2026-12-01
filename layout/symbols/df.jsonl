@@ -1,0 +1,9 @@
+{"/rva":499112,"/size":0,"/vaddr":4564950440,"@id":"??_C@_07INNMNHPJ@cmd?4exe@"}
+{"/rva":496240,"/size":0,"/vaddr":4564947568,"@id":"??_C@_0L@NPHFGOKO@__thiscall@"}
+{"/rva":532864,"/size":0,"/vaddr":4564984192,"@id":"??_R3pcharNode@@8"}
+{"/rva":586568,"/size":0,"/vaddr":4565037896,"@id":"_CrtLock_Iobscan"}
+{"/rva":395920,"/size":416,"/vaddr":4564847248,"@id":"_W_Getmonths_l"}
+{"/rva":209660,"/size":652,"/vaddr":4564660988,"@id":"__get_qualified_locale"}
+{"/rva":294912,"/size":208,"/vaddr":4564746240,"@id":"_getw"}
+{"/procedure_size":24,"/rva":480070,"/size":24,"/vaddr":4564931398,"@id":"fflush$fin$0"}
+{"/procedure_size":628,"/rva":242564,"/size":628,"/vaddr":4564693892,"@id":"parse_cmdline#1"}
