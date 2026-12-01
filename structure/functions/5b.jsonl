@@ -1,8 +1,6 @@
-{"@id":"?_RethrowException@__ExceptionPtr@@QEBAXXZ","symbol_ids":["?_RethrowException@__ExceptionPtr@@QEBAXXZ"]}
 {"@id":"__CxxFrameHandler4","symbol_ids":["__CxxFrameHandler4"]}
 {"@id":"_aligned_offset_malloc","symbol_ids":["_aligned_offset_malloc"]}
 {"@id":"_cabs","symbol_ids":["_cabs"]}
 {"@id":"_execlp","symbol_ids":["_execlp"]}
 {"@id":"_set_fmode","symbol_ids":["_set_fmode"]}
-{"@id":"_swinput_s","symbol_ids":["_swinput_s"]}
 {"@id":"wcsrchr","symbol_ids":["wcsrchr"]}

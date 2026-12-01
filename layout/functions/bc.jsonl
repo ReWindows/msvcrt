@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100784,"/size":48,"@id":"?_DeleteExceptionPtr@@YAXQEAV__ExceptionPtr@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276144,"/size":48,"@id":"_cprintf_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":32,"@id":"_get_unexpected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154352,"/size":16,"@id":"_ismbclower"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165200,"/size":16,"@id":"_mbsnbcoll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204192,"/size":96,"@id":"_wgetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97168,"/size":7,"@id":"__ExceptionPtrDestroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276176,"/size":41,"@id":"_cprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47024,"/size":21,"@id":"_get_unexpected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154352,"/size":7,"@id":"_ismbclower"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165200,"/size":8,"@id":"_mbsnbcoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204192,"/size":90,"@id":"_wgetenv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88256,"/size":50,"@id":"sub_000158C0"}

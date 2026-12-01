@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139552,"/size":52,"@id":"_putch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139552,"/size":46,"@id":"_putch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21636,"/size":591,"@id":"sub_00005484"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60764,"/size":178,"@id":"sub_0000ED5C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100880,"/size":36,"@id":"sub_00018A10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187384,"/size":98,"@id":"sub_0002DBF8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259932,"/size":140,"@id":"sub_0003F75C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372196,"/size":457,"@id":"sub_0005ADE4"}

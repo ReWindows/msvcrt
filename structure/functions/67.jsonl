@@ -1,5 +1,10 @@
-{"@id":"RtlUnwind","symbol_ids":["RtlUnwind"]}
 {"@id":"_getcwd","symbol_ids":["_getcwd"]}
 {"@id":"_mbsrev","symbol_ids":["_mbsrev"]}
 {"@id":"_vsnprintf_c_l","symbol_ids":["_vsnprintf_c_l"]}
-{"@id":"_wstat64i32","symbol_ids":["_wstat64i32"]}
+{"@id":"sub_000182A8","symbol_ids":["sub_000182A8"]}
+{"@id":"sub_000347C0","symbol_ids":["sub_000347C0"]}
+{"@id":"sub_00038370","symbol_ids":["sub_00038370"]}
+{"@id":"sub_0003EC94","symbol_ids":["sub_0003EC94"]}
+{"@id":"sub_00041748","symbol_ids":["sub_00041748"]}
+{"@id":"sub_00072AE0","symbol_ids":["sub_00072AE0"]}
+{"@id":"sub_0007DB71","symbol_ids":["sub_0007DB71"]}

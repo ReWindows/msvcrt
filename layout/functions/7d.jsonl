@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":216048,"/size":32,"@id":"_NLG_Notify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124380,"/size":420,"@id":"_chsize_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":32,"@id":"_ismbbkpunct_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257140,"/size":16,"@id":"_unlockexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35264,"/size":80,"@id":"_validdrive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":22,"@id":"_ismbbkpunct_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139604,"/size":170,"@id":"sub_00022154"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216444,"/size":240,"@id":"sub_00034D7C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218896,"/size":721,"@id":"sub_00035710"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514539,"/size":25,"@id":"sub_0007D9EB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":515357,"/size":24,"@id":"sub_0007DD1D"}

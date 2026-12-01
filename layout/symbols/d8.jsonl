@@ -1,8 +1,4 @@
-{"/rva":537608,"/size":0,"/vaddr":6442988552,"@id":"??_C@_0P@GHFPNOJB@bad?5allocation@"}
-{"/rva":88544,"/size":80,"/vaddr":6442539488,"@id":"_CallSettingFrame"}
-{"/rva":540296,"/size":0,"/vaddr":6442991240,"@id":"__clocalestr"}
-{"/rva":550808,"/size":0,"/vaddr":6443001752,"@id":"__real@409409cfa396b73b"}
-{"/rva":400096,"/size":368,"/vaddr":6442851040,"@id":"_wcsnicoll_l"}
-{"/rva":433936,"/size":16,"/vaddr":6442884880,"@id":"_wctime"}
-{"/rva":436768,"/size":76,"/vaddr":6442887712,"@id":"clock"}
-{"/rva":337168,"/size":312,"/vaddr":6442788112,"@id":"fputs"}
+{"/procedure_size":358,"/rva":400128,"/size":358,"/vaddr":6442851072,"@id":"_wcsnicoll_l"}
+{"/rva":433952,"/size":5,"/vaddr":6442884896,"@id":"_wctime"}
+{"/procedure_size":70,"/rva":436784,"/size":70,"/vaddr":6442887728,"@id":"clock"}
+{"/procedure_size":303,"/rva":337200,"/size":303,"/vaddr":6442788144,"@id":"fputs"}

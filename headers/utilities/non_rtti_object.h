@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from msvcrt.dll by Windissect. 5 member(s).
+// Reconstructed from msvcrt.dll by Windissect. 4 member(s).
 class __non_rtti_object {
 public:
     // Category: Ctor | Source: PE Export

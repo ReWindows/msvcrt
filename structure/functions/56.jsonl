@@ -1,6 +1,8 @@
-{"@id":"_dupenv_s","symbol_ids":["_dupenv_s"]}
 {"@id":"_findnexti64","symbol_ids":["_findnexti64"]}
-{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
 {"@id":"_vprintf_p","symbol_ids":["_vprintf_p"]}
-{"@id":"_wdupenv_s","symbol_ids":["_wdupenv_s"]}
 {"@id":"log10f","symbol_ids":["log10f"]}
+{"@id":"sub_0000F2B0","symbol_ids":["sub_0000F2B0"]}
+{"@id":"sub_0000F638","symbol_ids":["sub_0000F638"]}
+{"@id":"sub_00018A70","symbol_ids":["sub_00018A70"]}
+{"@id":"sub_00053AA0","symbol_ids":["sub_00053AA0"]}
+{"@id":"sub_000788B0","symbol_ids":["sub_000788B0"]}

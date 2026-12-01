@@ -1,6 +1,9 @@
-{"@id":"__wdtoxmode","symbol_ids":["__wdtoxmode"]}
 {"@id":"_aligned_realloc","symbol_ids":["_aligned_realloc","_aligned_realloc_dbg"]}
 {"@id":"_localtime64","symbol_ids":["_localtime64"]}
-{"@id":"_updatetlocinfoEx_nolock","symbol_ids":["_updatetlocinfoEx_nolock"]}
 {"@id":"exit","symbol_ids":["exit"]}
+{"@id":"sub_000123A0","symbol_ids":["sub_000123A0"]}
+{"@id":"sub_00012990","symbol_ids":["sub_00012990"]}
+{"@id":"sub_00037100","symbol_ids":["sub_00037100"]}
+{"@id":"sub_00038F5C","symbol_ids":["sub_00038F5C"]}
+{"@id":"sub_0003C0AC","symbol_ids":["sub_0003C0AC"]}
 {"@id":"towlower","symbol_ids":["towlower"]}

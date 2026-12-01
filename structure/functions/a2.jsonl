@@ -1,4 +1,3 @@
-{"@id":"__except_validate_context_record","symbol_ids":["__except_validate_context_record"]}
 {"@id":"_cputs","symbol_ids":["_cputs"]}
 {"@id":"_execve","symbol_ids":["_execve"]}
 {"@id":"_snprintf","symbol_ids":["_snprintf"]}
@@ -10,3 +9,10 @@
 {"@id":"_wperror","symbol_ids":["_wperror"]}
 {"@id":"realloc","symbol_ids":["realloc"]}
 {"@id":"strchr","symbol_ids":["strchr"]}
+{"@id":"sub_0000BAFC","symbol_ids":["sub_0000BAFC"]}
+{"@id":"sub_0001366C","symbol_ids":["sub_0001366C"]}
+{"@id":"sub_0001F96C","symbol_ids":["sub_0001F96C"]}
+{"@id":"sub_00021264","symbol_ids":["sub_00021264"]}
+{"@id":"sub_00022E64","symbol_ids":["sub_00022E64"]}
+{"@id":"sub_00057240","symbol_ids":["sub_00057240"]}
+{"@id":"sub_0007A770","symbol_ids":["sub_0007A770"]}

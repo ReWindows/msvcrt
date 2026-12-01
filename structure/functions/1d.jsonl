@@ -1,8 +1,8 @@
-{"@id":"?__SetState@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z","symbol_ids":["?__SetState@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
-{"@id":"__CppXcptFilter","symbol_ids":["__CppXcptFilter","__CppXcptFilter_Export"]}
+{"@id":"__CppXcptFilter","symbol_ids":["__CppXcptFilter"]}
 {"@id":"_islower_l","symbol_ids":["_islower_l"]}
 {"@id":"_mbsnextc_l","symbol_ids":["_mbsnextc_l"]}
-{"@id":"`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0","symbol_ids":["`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0"]}
+{"@id":"sub_0000ECEC","symbol_ids":["sub_0000ECEC"]}
+{"@id":"sub_0001693C","symbol_ids":["sub_0001693C"]}
+{"@id":"sub_00020BE8","symbol_ids":["sub_00020BE8"]}
 {"@id":"ungetwc","symbol_ids":["ungetwc"]}
-{"@id":"wparse_cmdline","symbol_ids":["wparse_cmdline"]}

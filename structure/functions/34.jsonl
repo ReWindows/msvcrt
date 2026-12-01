@@ -1,8 +1,5 @@
-{"@id":"ExFilterRethrow","symbol_ids":["ExFilterRethrow"]}
-{"@id":"__check_float_string#1","symbol_ids":["__check_float_string"]}
-{"@id":"__memset_spec_alt_repmovs","symbol_ids":["__memset_spec_alt_repmovs"]}
-{"@id":"__onexitinit","symbol_ids":["__onexitinit"]}
 {"@id":"_ismbckata","symbol_ids":["_ismbckata"]}
-{"@id":"_tempnam$fin$0","symbol_ids":["_tempnam$fin$0","_wtempnam$fin$0"]}
-{"@id":"_vswprintf_helper","symbol_ids":["_vswprintf_helper"]}
 {"@id":"_wctime32_s","symbol_ids":["_wctime32_s"]}
+{"@id":"sub_000081DC","symbol_ids":["sub_000081DC"]}
+{"@id":"sub_0004176C","symbol_ids":["sub_0004176C"]}
+{"@id":"sub_0006E3B0","symbol_ids":["sub_0006E3B0"]}

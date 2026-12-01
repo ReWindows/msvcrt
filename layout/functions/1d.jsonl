@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88312,"/size":20,"@id":"?__SetState@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180304,"/size":512,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":32,"@id":"__CppXcptFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5488,"/size":112,"@id":"_islower_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173184,"/size":144,"@id":"_mbsnextc_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513079,"/size":12,"@id":"`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":345088,"/size":116,"@id":"ungetwc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":262520,"/size":558,"@id":"wparse_cmdline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180304,"/size":500,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180272,"/size":19,"@id":"__CppXcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5488,"/size":95,"@id":"_islower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173184,"/size":131,"@id":"_mbsnextc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60652,"/size":44,"@id":"sub_0000ECEC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92476,"/size":679,"@id":"sub_0001693C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134120,"/size":38,"@id":"sub_00020BE8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345120,"/size":109,"@id":"ungetwc"}

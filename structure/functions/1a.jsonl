@@ -1,8 +1,8 @@
-{"@id":"?getVfTableType@UnDecorator@@CA?AVDName@@AEBV2@@Z","symbol_ids":["?getVfTableType@UnDecorator@@CA?AVDName@@AEBV2@@Z"]}
-{"@id":"?get_crtdouble_arg@@YA?AU_CRT_DOUBLE@@PEAPEAD@Z","symbol_ids":["?get_crtdouble_arg@@YA?AU_CRT_DOUBLE@@PEAPEAD@Z"]}
-{"@id":"_GetImageBase","symbol_ids":["_GetImageBase"]}
 {"@id":"_ctime32_s","symbol_ids":["_ctime32_s"]}
 {"@id":"_initterm_e","symbol_ids":["_initterm_e"]}
 {"@id":"_iswalnum_l","symbol_ids":["_iswalnum_l"]}
-{"@id":"_wcslwr_s_l_stat","symbol_ids":["_wcslwr_s_l_stat"]}
+{"@id":"sub_00015890","symbol_ids":["sub_00015890"]}
+{"@id":"sub_0003D3F4","symbol_ids":["sub_0003D3F4"]}
+{"@id":"sub_0007CD00","symbol_ids":["sub_0007CD00"]}
+{"@id":"sub_0007DD8A","symbol_ids":["sub_0007DD8A"]}
 {"@id":"wcsrtombs_s","symbol_ids":["wcsrtombs_s"]}

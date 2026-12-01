@@ -1,4 +1,9 @@
-{"@id":"__memset_spec_ermsb_repmovsb","symbol_ids":["__memset_spec_ermsb_repmovsb"]}
+{"@id":"__ExceptionPtrToBool","symbol_ids":["__ExceptionPtrToBool"]}
 {"@id":"_fstat","symbol_ids":["_fstat"]}
 {"@id":"_fwprintf_s_l","symbol_ids":["_fwprintf_s_l"]}
 {"@id":"_wgetcwd","symbol_ids":["_wgetcwd"]}
+{"@id":"sub_0001BC10","symbol_ids":["sub_0001BC10"]}
+{"@id":"sub_000376BC","symbol_ids":["sub_000376BC"]}
+{"@id":"sub_000452B0","symbol_ids":["sub_000452B0"]}
+{"@id":"sub_000588A0","symbol_ids":["sub_000588A0"]}
+{"@id":"sub_0007CD40","symbol_ids":["sub_0007CD40"]}

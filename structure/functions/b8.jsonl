@@ -1,4 +1,3 @@
-{"@id":"__FrameUnwindFilter","symbol_ids":["__FrameUnwindFilter"]}
 {"@id":"_lseeki64","symbol_ids":["_lseeki64"]}
 {"@id":"_mbcjistojms_l","symbol_ids":["_mbcjistojms_l"]}
 {"@id":"_mbsnbicoll","symbol_ids":["_mbsnbicoll"]}
@@ -8,3 +7,5 @@
 {"@id":"_wprintf_l","symbol_ids":["_wprintf_l"]}
 {"@id":"_wunlink","symbol_ids":["_wunlink"]}
 {"@id":"getenv_s","symbol_ids":["getenv_s"]}
+{"@id":"sub_00002C4C","symbol_ids":["sub_00002C4C"]}
+{"@id":"sub_00006688","symbol_ids":["sub_00006688"]}

@@ -1,4 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":510208,"/size":128,"@id":"__memset_spec_ermsb_repmovsb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130176,"/size":16,"@id":"_fstat"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313456,"/size":48,"@id":"_fwprintf_s_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":80,"@id":"_wgetcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97280,"/size":8,"@id":"__ExceptionPtrToBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130176,"/size":5,"@id":"_fstat"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313488,"/size":37,"@id":"_fwprintf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":66,"@id":"_wgetcwd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113680,"/size":152,"@id":"sub_0001BC10"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227004,"/size":636,"@id":"sub_000376BC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283312,"/size":538,"@id":"sub_000452B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362656,"/size":64,"@id":"sub_000588A0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511296,"/size":24,"@id":"sub_0007CD40"}

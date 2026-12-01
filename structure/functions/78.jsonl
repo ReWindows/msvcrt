@@ -1,12 +1,10 @@
-{"@id":"??0DName@@QEAA@PEBD@Z","symbol_ids":["??0DName@@QEAA@PEBD@Z"]}
-{"@id":"ReadStringDelimited#4","symbol_ids":["ReadStringDelimited"]}
-{"@id":"_W_store_num","symbol_ids":["_W_store_num"]}
-{"@id":"__free_lc_time","symbol_ids":["__free_lc_time"]}
-{"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
 {"@id":"_cgets","symbol_ids":["_cgets"]}
 {"@id":"_getmaxstdio","symbol_ids":["_getmaxstdio"]}
-{"@id":"_matherr","symbol_ids":["_matherr"]}
 {"@id":"_mbctolower","symbol_ids":["_mbctolower"]}
 {"@id":"_time32","symbol_ids":["_time32"]}
 {"@id":"abs","symbol_ids":["abs","labs"]}
-{"@id":"getSystemCP","symbol_ids":["getSystemCP"]}
+{"@id":"sub_00014060","symbol_ids":["sub_00014060"]}
+{"@id":"sub_0002D0A4","symbol_ids":["sub_0002D0A4"]}
+{"@id":"sub_00040A34","symbol_ids":["sub_00040A34"]}
+{"@id":"sub_00059EB0","symbol_ids":["sub_00059EB0"]}
+{"@id":"sub_0007C440","symbol_ids":["sub_0007C440"]}

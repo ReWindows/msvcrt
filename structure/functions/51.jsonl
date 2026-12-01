@@ -1,11 +1,9 @@
-{"@id":"??_E__non_rtti_object@@UEAAPEAXI@Z","symbol_ids":["??_E__non_rtti_object@@UEAAPEAXI@Z","??_Ebad_typeid@@UEAAPEAXI@Z"]}
-{"@id":"?getTemplateConstant@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getTemplateConstant@UnDecorator@@CA?AVDName@@XZ"]}
-{"@id":"ReadString#1","symbol_ids":["ReadString"]}
-{"@id":"__longjmp_internal","symbol_ids":["__longjmp_internal"]}
 {"@id":"_atoi_l","symbol_ids":["_atoi_l","_atol_l"]}
 {"@id":"_cexit","symbol_ids":["_cexit"]}
 {"@id":"_locking","symbol_ids":["_locking"]}
 {"@id":"_mbstrlen","symbol_ids":["_mbstrlen"]}
 {"@id":"_open","symbol_ids":["_open"]}
 {"@id":"_strtod_l","symbol_ids":["_strtod_l"]}
-{"@id":"vprintf_helper","symbol_ids":["vprintf_helper","vwprintf_helper"]}
+{"@id":"sub_000189B0","symbol_ids":["sub_000189B0"]}
+{"@id":"sub_0007D5F2","symbol_ids":["sub_0007D5F2"]}
+{"@id":"sub_0007D98A","symbol_ids":["sub_0007D98A"]}

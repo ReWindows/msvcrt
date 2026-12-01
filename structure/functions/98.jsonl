@@ -1,7 +1,9 @@
-{"@id":"LangCountryEnumProc","symbol_ids":["LangCountryEnumProc"]}
-{"@id":"_fcloseall$fin$0","symbol_ids":["_fcloseall$fin$0","_getstream$fin$0"]}
 {"@id":"_findnext64","symbol_ids":["_findnext64"]}
 {"@id":"_mbscpy","symbol_ids":["_mbscpy","strcpy"]}
 {"@id":"_mbsnbcmp_l","symbol_ids":["_mbsnbcmp_l"]}
-{"@id":"_pclose$fin$0","symbol_ids":["_pclose$fin$0"]}
-{"@id":"flsall","symbol_ids":["flsall"]}
+{"@id":"sub_0000A7D0","symbol_ids":["sub_0000A7D0"]}
+{"@id":"sub_000128E8","symbol_ids":["sub_000128E8"]}
+{"@id":"sub_00015968","symbol_ids":["sub_00015968"]}
+{"@id":"sub_00018834","symbol_ids":["sub_00018834"]}
+{"@id":"sub_0007CD21","symbol_ids":["sub_0007CD21"]}
+{"@id":"sub_0007D105","symbol_ids":["sub_0007D105"]}

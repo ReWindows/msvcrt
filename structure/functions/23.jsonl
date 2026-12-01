@@ -1,10 +1,10 @@
-{"@id":"__crtCompareStringA_stat","symbol_ids":["__crtCompareStringA_stat"]}
-{"@id":"__crtExitProcess","symbol_ids":["__crtExitProcess"]}
-{"@id":"_cinit","symbol_ids":["_cinit"]}
 {"@id":"_commit","symbol_ids":["_commit"]}
-{"@id":"_fdopen$fin$0","symbol_ids":["_fdopen$fin$0","_wfdopen$fin$0","_wfreopen_helper$fin$0","fputws$fin$0"]}
 {"@id":"_fgetwchar","symbol_ids":["_fgetwchar","getwchar"]}
 {"@id":"_vswprintf_s_l","symbol_ids":["_vswprintf_s_l"]}
 {"@id":"acosf","symbol_ids":["acosf"]}
 {"@id":"modff","symbol_ids":["modff"]}
+{"@id":"sub_0001726C","symbol_ids":["sub_0001726C"]}
+{"@id":"sub_0001DC5C","symbol_ids":["sub_0001DC5C"]}
+{"@id":"sub_0003CFDC","symbol_ids":["sub_0003CFDC"]}
+{"@id":"sub_00057190","symbol_ids":["sub_00057190"]}
 {"@id":"vswprintf_s","symbol_ids":["vswprintf_s"]}

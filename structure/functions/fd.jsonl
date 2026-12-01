@@ -1,8 +1,11 @@
 {"@id":"?before@type_info@@QEBAHAEBV1@@Z","symbol_ids":["?before@type_info@@QEBAHAEBV1@@Z"]}
-{"@id":"?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z","symbol_ids":["?getReturnType@UnDecorator@@CA?AVDName@@PEAV2@@Z"]}
 {"@id":"_ltoa","symbol_ids":["_ltoa"]}
-{"@id":"_threadstartex","symbol_ids":["_threadstartex"]}
-{"@id":"_umatherr","symbol_ids":["_umatherr"]}
 {"@id":"_vswprintf_p_l","symbol_ids":["_vswprintf_p_l"]}
 {"@id":"_wmktemp_s","symbol_ids":["_wmktemp_s"]}
+{"@id":"sub_0000C090","symbol_ids":["sub_0000C090"]}
+{"@id":"sub_0000DC64","symbol_ids":["sub_0000DC64"]}
+{"@id":"sub_0002C980","symbol_ids":["sub_0002C980"]}
+{"@id":"sub_000416F4","symbol_ids":["sub_000416F4"]}
+{"@id":"sub_0006C090","symbol_ids":["sub_0006C090"]}
+{"@id":"sub_0006C590","symbol_ids":["sub_0006C590"]}
 {"@id":"wcsftime","symbol_ids":["wcsftime"]}
