@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":236328,"/size":56,"@id":"__crtdll_callstaticterminators"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473417,"/size":23,"@id":"_chsize_s$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":365616,"/size":196,"@id":"_stricoll_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":367840,"/size":144,"@id":"_strnset_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368816,"/size":48,"@id":"_strupr_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211516,"/size":135,"@id":"copy_environ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13808,"/size":16,"@id":"is_wctype"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236776,"/size":56,"@id":"__crtdll_callstaticterminators"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478407,"/size":23,"@id":"_chsize_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":370432,"/size":196,"@id":"_stricoll_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372672,"/size":144,"@id":"_strnset_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":373680,"/size":48,"@id":"_strupr_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477931,"/size":37,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211640,"/size":135,"@id":"copy_environ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13776,"/size":16,"@id":"is_wctype"}

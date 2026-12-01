@@ -1,11 +1,12 @@
-{"/rva":236328,"/size":56,"/vaddr":4564687656,"@id":"__crtdll_callstaticterminators"}
-{"/rva":484072,"/size":0,"/vaddr":4564935400,"@id":"__imp_GetStartupInfoW"}
-{"/rva":526520,"/size":0,"/vaddr":4564977848,"@id":"__real@3ff1dfcb8caa40b8"}
-{"/rva":518864,"/size":0,"/vaddr":4564970192,"@id":"__real@c0874910d52d3051"}
-{"/procedure_size":23,"/rva":473417,"/size":23,"/vaddr":4564924745,"@id":"_chsize_s$fin$0"}
-{"/procedure_size":25,"/rva":473986,"/size":25,"/vaddr":4564925314,"@id":"_freefls$fin$0"}
-{"/rva":365616,"/size":196,"/vaddr":4564816944,"@id":"_stricoll_l"}
-{"/rva":367840,"/size":144,"/vaddr":4564819168,"@id":"_strnset_s"}
-{"/rva":368816,"/size":48,"/vaddr":4564820144,"@id":"_strupr_l"}
-{"/procedure_size":135,"/rva":211516,"/size":135,"/vaddr":4564662844,"@id":"copy_environ"}
-{"/rva":13808,"/size":16,"/vaddr":4564465136,"@id":"is_wctype"}
+{"/rva":236776,"/size":56,"/vaddr":4564688104,"@id":"__crtdll_callstaticterminators"}
+{"/rva":488200,"/size":0,"/vaddr":4564939528,"@id":"__imp_GetStartupInfoW"}
+{"/rva":530880,"/size":0,"/vaddr":4564982208,"@id":"__real@3ff1dfcb8caa40b8"}
+{"/rva":523200,"/size":0,"/vaddr":4564974528,"@id":"__real@c0874910d52d3051"}
+{"/procedure_size":23,"/rva":478407,"/size":23,"/vaddr":4564929735,"@id":"_chsize_s$fin$0"}
+{"/procedure_size":25,"/rva":479462,"/size":25,"/vaddr":4564930790,"@id":"_freefls$fin$0"}
+{"/rva":370432,"/size":196,"/vaddr":4564821760,"@id":"_stricoll_l"}
+{"/rva":372672,"/size":144,"/vaddr":4564824000,"@id":"_strnset_s"}
+{"/rva":373680,"/size":48,"/vaddr":4564825008,"@id":"_strupr_l"}
+{"/procedure_size":37,"/rva":477931,"/size":37,"/vaddr":4564929259,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$5"}
+{"/procedure_size":135,"/rva":211640,"/size":135,"/vaddr":4564662968,"@id":"copy_environ"}
+{"/rva":13776,"/size":16,"/vaddr":4564465104,"@id":"is_wctype"}
