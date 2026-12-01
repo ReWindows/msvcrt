@@ -5,7 +5,7 @@
 {"/rva":644128,"/size":0,"/vaddr":4565095456,"@id":"_CrtLock_Heap_DEBUG"}
 {"/rva":32208,"/size":0,"/vaddr":4564483536,"@id":"_CrtSetAllocHook"}
 {"/rva":214036,"/size":144,"/vaddr":4564665364,"@id":"__crtGetStringTypeA"}
-{"/rva":661376,"/size":0,"/vaddr":4565112704,"@id":"__piob"}
+{"/rva":661312,"/size":0,"/vaddr":4565112640,"@id":"__piob"}
 {"/rva":557936,"/size":0,"/vaddr":4565009264,"@id":"__real@3ec6dbe4ad1572d5"}
 {"/rva":516128,"/size":16,"/vaddr":4564967456,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
 {"/rva":154784,"/size":176,"/vaddr":4564606112,"@id":"_ismbslead_l"}

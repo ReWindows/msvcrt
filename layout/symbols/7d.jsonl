@@ -6,7 +6,7 @@
 {"/rva":525296,"/size":0,"/vaddr":4564976624,"@id":"__imp_GetLocaleInfoA"}
 {"/rva":583340,"/size":0,"/vaddr":4565034668,"@id":"__real@3e9058e0"}
 {"/rva":123628,"/size":420,"/vaddr":4564574956,"@id":"_chsize_nolock"}
-{"/rva":651712,"/size":0,"/vaddr":4565103040,"@id":"_core_crt_dll_init_completed"}
+{"/rva":651648,"/size":0,"/vaddr":4565102976,"@id":"_core_crt_dll_init_completed"}
 {"/rva":151520,"/size":32,"/vaddr":4564602848,"@id":"_ismbbkpunct_l"}
 {"/rva":255780,"/size":16,"/vaddr":4564707108,"@id":"_unlockexit"}
 {"/rva":34732,"/size":84,"/vaddr":4564486060,"@id":"_validdrive"}

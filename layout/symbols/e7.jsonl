@@ -4,7 +4,7 @@
 {"/rva":117616,"/size":96,"/vaddr":4564568944,"@id":"?_set_new_handler@@YAP6AH_K@ZP6AH0@Z@Z"}
 {"/procedure_size":186,"/rva":39068,"/size":186,"/vaddr":4564490396,"@id":"MapFileInfoTime64"}
 {"/rva":607520,"/size":0,"/vaddr":4565058848,"@id":"_CTA3?AV__non_rtti_object@@"}
-{"/rva":650160,"/size":0,"/vaddr":4565101488,"@id":"_HUGE"}
+{"/rva":650144,"/size":0,"/vaddr":4565101472,"@id":"_HUGE"}
 {"/rva":503667,"/size":0,"/vaddr":4564954995,"@id":"___entry_from_strcat_in_strcpy"}
 {"/rva":525536,"/size":0,"/vaddr":4564976864,"@id":"__imp_CreateThread"}
 {"/rva":524512,"/size":0,"/vaddr":4564975840,"@id":"__imp_GetTimeZoneInformation"}

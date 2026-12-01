@@ -6,7 +6,7 @@
 {"/rva":209712,"/size":260,"/vaddr":4564661040,"@id":"_dupenv_s"}
 {"/rva":28608,"/size":16,"/vaddr":4564479936,"@id":"_findnexti64"}
 {"/rva":503264,"/size":48,"/vaddr":4564954592,"@id":"_guard_dispatch_icall_nop"}
-{"/rva":653520,"/size":0,"/vaddr":4565104848,"@id":"_umaskval"}
+{"/rva":653456,"/size":0,"/vaddr":4565104784,"@id":"_umaskval"}
 {"/rva":323152,"/size":32,"/vaddr":4564774480,"@id":"_vprintf_p"}
 {"/rva":203260,"/size":276,"/vaddr":4564654588,"@id":"_wdupenv_s"}
 {"/rva":481312,"/size":560,"/vaddr":4564932640,"@id":"log10f"}

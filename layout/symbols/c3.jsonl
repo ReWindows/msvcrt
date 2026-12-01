@@ -6,7 +6,7 @@
 {"/rva":99640,"/size":376,"/vaddr":4564550968,"@id":"?_CurrentException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
 {"/rva":66412,"/size":280,"/vaddr":4564517740,"@id":"?getArgumentList@UnDecorator@@CA?AVDName@@XZ"}
 {"/rva":525960,"/size":0,"/vaddr":4564977288,"@id":"__guard_xfg_check_icall_fptr"}
-{"/rva":657224,"/size":0,"/vaddr":4565108552,"@id":"__onexitend"}
+{"/rva":657160,"/size":0,"/vaddr":4565108488,"@id":"__onexitend"}
 {"/rva":256352,"/size":16,"/vaddr":4564707680,"@id":"_decode_pointer"}
 {"/rva":151424,"/size":32,"/vaddr":4564602752,"@id":"_ismbbkprint"}
 {"/rva":11808,"/size":0,"/vaddr":4564463136,"@id":"_itow"}

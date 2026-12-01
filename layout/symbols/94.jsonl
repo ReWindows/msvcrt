@@ -1,5 +1,5 @@
 {"/rva":584192,"/size":0,"/vaddr":4565035520,"@id":"??_R4bad_exception@std@@6B@"}
-{"/rva":661408,"/size":0,"/vaddr":4565112736,"@id":"HotPatchSpareGlobals"}
+{"/rva":661344,"/size":0,"/vaddr":4565112672,"@id":"HotPatchSpareGlobals"}
 {"/rva":607384,"/size":0,"/vaddr":4565058712,"@id":"_CTA2?AVbad_exception@std@@"}
 {"/rva":525008,"/size":0,"/vaddr":4564976336,"@id":"__imp_GetDriveTypeW"}
 {"/rva":582920,"/size":0,"/vaddr":4565034248,"@id":"__real@3e48cc5a847e6cec"}
