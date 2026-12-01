@@ -5,4 +5,5 @@
 {"@id":"_rotl64","symbol_ids":["_rotl64"]}
 {"@id":"_strerror_s","symbol_ids":["_strerror_s"]}
 {"@id":"_wfullpath_dbg","symbol_ids":["_wfullpath_dbg"]}
+{"@id":"splitexp#1","symbol_ids":["splitexp"]}
 {"@id":"vfscanf","symbol_ids":["vfscanf"]}

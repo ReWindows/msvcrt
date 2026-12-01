@@ -1,3 +1,6 @@
 {"@id":"?_Destroy@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ","symbol_ids":["?_Destroy@?$_Ref_count_del_alloc@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@std@@EEAAXXZ"]}
 {"@id":"?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z","symbol_ids":["?getPtrRefDataType@UnDecorator@@CA?AVDName@@AEBV2@H@Z"]}
+{"@id":"__CxxCallCatchBlock$fin$1","symbol_ids":["__CxxCallCatchBlock$fin$1"]}
+{"@id":"_mbrtowc_s_l","symbol_ids":["_mbrtowc_s_l"]}
 {"@id":"fputc","symbol_ids":["fputc","putc"]}
+{"@id":"x64tow","symbol_ids":["x64tow"]}

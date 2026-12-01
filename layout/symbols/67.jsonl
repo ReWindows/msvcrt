@@ -5,7 +5,8 @@
 {"/rva":603760,"/size":0,"/vaddr":4565055088,"@id":"__locale_changed"}
 {"/rva":517000,"/size":0,"/vaddr":4564968328,"@id":"__real@3e5ae6460fbe61c0"}
 {"/rva":33744,"/size":80,"/vaddr":4564485072,"@id":"_getcwd"}
-{"/rva":412880,"/size":0,"/vaddr":4564864208,"@id":"_initp_misc_except"}
-{"/rva":159824,"/size":16,"/vaddr":4564611152,"@id":"_mbsrev"}
-{"/rva":302944,"/size":56,"/vaddr":4564754272,"@id":"_vsnprintf_c_l"}
+{"/rva":199456,"/size":0,"/vaddr":4564650784,"@id":"_initp_misc_except"}
+{"/rva":159840,"/size":16,"/vaddr":4564611168,"@id":"_mbsrev"}
+{"/rva":302864,"/size":56,"/vaddr":4564754192,"@id":"_vsnprintf_c_l"}
 {"/rva":41060,"/size":1020,"/vaddr":4564492388,"@id":"_wstat64i32"}
+{"/procedure_size":34,"/rva":476404,"/size":34,"/vaddr":4564927732,"@id":"puts$fin$0"}

@@ -1,3 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":52188,"/size":44,"@id":"??_5DName@@QEAAAEAV0@AEBV0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199488,"/size":16,"@id":"__NLG_Dispatch2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97088,"/size":288,"@id":"system"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40880,"/size":177,"@id":"IsRootUNCName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199520,"/size":16,"@id":"__NLG_Dispatch2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97120,"/size":288,"@id":"system"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11968,"/size":110,"@id":"xtow"}

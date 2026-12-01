@@ -3,6 +3,7 @@
 {"@id":"__lock_fhandle","symbol_ids":["__lock_fhandle"]}
 {"@id":"_get_winmajor","symbol_ids":["_get_winmajor"]}
 {"@id":"_swprintf_p_l","symbol_ids":["_swprintf_p_l"]}
+{"@id":"`__ArrayUnwind'::`1'::filt$0","symbol_ids":["`__ArrayUnwind'::`1'::filt$0"]}
 {"@id":"div","symbol_ids":["div","ldiv"]}
 {"@id":"scanf_s","symbol_ids":["scanf_s"]}
 {"@id":"swscanf_s","symbol_ids":["swscanf_s"]}

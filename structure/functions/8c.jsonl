@@ -1,5 +1,7 @@
 {"@id":"??0exception@@QEAA@AEBV0@@Z","symbol_ids":["??0exception@@QEAA@AEBV0@@Z"]}
+{"@id":"ReadString#3","symbol_ids":["ReadString"]}
 {"@id":"__InternalCxxFrameHandler","symbol_ids":["__InternalCxxFrameHandler"]}
 {"@id":"_ismbcl0","symbol_ids":["_ismbcl0"]}
 {"@id":"_mbscspn_l","symbol_ids":["_mbscspn_l"]}
+{"@id":"`__ExceptionPtr::_CurrentException'::`1'::dtor$0","symbol_ids":["`__ExceptionPtr::_CurrentException'::`1'::dtor$0"]}
 {"@id":"wcstod","symbol_ids":["wcstod"]}

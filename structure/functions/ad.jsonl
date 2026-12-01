@@ -3,3 +3,4 @@
 {"@id":"_heapchk","symbol_ids":["_heapchk"]}
 {"@id":"_mktemp_s","symbol_ids":["_mktemp_s"]}
 {"@id":"free","symbol_ids":["free"]}
+{"@id":"setvbuf$fin$0","symbol_ids":["setvbuf$fin$0"]}

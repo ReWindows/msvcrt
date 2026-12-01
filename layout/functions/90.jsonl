@@ -1,8 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":244492,"/size":872,"@id":"__wsetargv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256640,"/size":48,"@id":"_cprintf_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87216,"/size":96,"@id":"_execv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103792,"/size":16,"@id":"_heapset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136144,"/size":32,"@id":"_ismbbpunct_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397040,"/size":164,"@id":"_setsystime"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368416,"/size":240,"@id":"_strnicmp_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381904,"/size":3312,"@id":"wcstok_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244604,"/size":248,"@id":"__wsetargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474815,"/size":27,"@id":"_cgetws_s$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":256768,"/size":48,"@id":"_cprintf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87248,"/size":96,"@id":"_execv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103808,"/size":16,"@id":"_heapset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136160,"/size":32,"@id":"_ismbbpunct_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475182,"/size":71,"@id":"_open$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397120,"/size":164,"@id":"_setsystime"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368496,"/size":240,"@id":"_strnicmp_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":32,"@id":"`dynamic initializer for '__ExceptionPtr::m_badAllocExceptionPtr''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381984,"/size":212,"@id":"wcstok_s"}

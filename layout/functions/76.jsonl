@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64720,"/size":128,"@id":"?getLastChar@DName@@QEBADXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":466032,"/size":16,"@id":"RtlUnwindEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466096,"/size":16,"@id":"RtlUnwindEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45748,"/size":28,"@id":"_SetImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391680,"/size":8,"@id":"_W_Gettnames"}
-{"/cfg_edges":[],"/instructions":[],"/rva":337344,"/size":56,"@id":"_ftbuf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179408,"/size":208,"@id":"_lsearch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96096,"/size":16,"@id":"_wspawnvp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391760,"/size":8,"@id":"_W_Gettnames"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337632,"/size":56,"@id":"_ftbuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179424,"/size":208,"@id":"_lsearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96128,"/size":16,"@id":"_wspawnvp"}

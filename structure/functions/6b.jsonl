@@ -7,3 +7,4 @@
 {"@id":"_safecrt_cfltcvt","symbol_ids":["_safecrt_cfltcvt"]}
 {"@id":"_setjmpex","symbol_ids":["_setjmpex"]}
 {"@id":"_wtempnam","symbol_ids":["_wtempnam"]}
+{"@id":"wcomexecmd#1","symbol_ids":["wcomexecmd"]}

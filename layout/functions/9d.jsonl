@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71748,"/size":564,"@id":"?getTemplateName@UnDecorator@@CA?AVDName@@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155504,"/size":480,"@id":"_mbsncpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462348,"/size":772,"@id":"_raise_exc_ex"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113776,"/size":32,"@id":"_ungetch_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":374464,"/size":32,"@id":"_wcsset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306160,"/size":240,"@id":"_wfreopen_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155520,"/size":480,"@id":"_mbsncpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462412,"/size":772,"@id":"_raise_exc_ex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113792,"/size":32,"@id":"_ungetch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":374544,"/size":32,"@id":"_wcsset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":306256,"/size":240,"@id":"_wfreopen_helper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24928,"/size":112,"@id":"btowc"}

@@ -1,6 +1,7 @@
 {"@id":"??0bad_alloc@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_alloc@std@@QEAA@AEBV01@@Z"]}
 {"@id":"??0bad_alloc@std@@QEAA@XZ","symbol_ids":["??0bad_alloc@std@@QEAA@XZ"]}
 {"@id":"??0bad_exception@std@@QEAA@AEBV01@@Z","symbol_ids":["??0bad_exception@std@@QEAA@AEBV01@@Z"]}
+{"@id":"_alloc_osfhnd$fin$0","symbol_ids":["_alloc_osfhnd$fin$0"]}
 {"@id":"_ftime32","symbol_ids":["_ftime32"]}
 {"@id":"_putch_nolock","symbol_ids":["_putch_nolock"]}
 {"@id":"_snscanf_s","symbol_ids":["_snscanf_s"]}

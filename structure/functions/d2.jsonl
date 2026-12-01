@@ -2,4 +2,5 @@
 {"@id":"_read","symbol_ids":["_read"]}
 {"@id":"_set_fileinfo","symbol_ids":["_set_fileinfo"]}
 {"@id":"_swprintf","symbol_ids":["_swprintf","swprintf"]}
+{"@id":"_wcrtomb_s_l","symbol_ids":["_wcrtomb_s_l"]}
 {"@id":"floorf","symbol_ids":["floorf"]}

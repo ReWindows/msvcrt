@@ -5,3 +5,4 @@
 {"@id":"_wcstombs_l","symbol_ids":["_wcstombs_l"]}
 {"@id":"mbtowc","symbol_ids":["mbtowc"]}
 {"@id":"strerror_s","symbol_ids":["strerror_s"]}
+{"@id":"vscan_fn#2","symbol_ids":["vscan_fn"]}

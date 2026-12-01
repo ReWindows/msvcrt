@@ -6,8 +6,9 @@
 {"/rva":480944,"/size":0,"/vaddr":4564932272,"@id":"__rg_language"}
 {"/rva":27376,"/size":16,"/vaddr":4564478704,"@id":"_beep"}
 {"/rva":605360,"/size":0,"/vaddr":4565056688,"@id":"_environ"}
-{"/rva":462112,"/size":96,"/vaddr":4564913440,"@id":"_handle_qnan1"}
-{"/rva":136240,"/size":16,"/vaddr":4564587568,"@id":"_ismbcalnum"}
-{"/rva":184288,"/size":2112,"/vaddr":4564635616,"@id":"_wassert"}
+{"/rva":462176,"/size":96,"/vaddr":4564913504,"@id":"_handle_qnan1"}
+{"/rva":136256,"/size":16,"/vaddr":4564587584,"@id":"_ismbcalnum"}
+{"/rva":184304,"/size":2112,"/vaddr":4564635632,"@id":"_wassert"}
 {"/rva":22672,"/size":272,"/vaddr":4564474000,"@id":"_wcstombs_s_l"}
-{"/rva":380704,"/size":272,"/vaddr":4564832032,"@id":"wcsncat_s"}
+{"/procedure_size":24,"/rva":476629,"/size":24,"/vaddr":4564927957,"@id":"putc$fin$0"}
+{"/rva":380784,"/size":272,"/vaddr":4564832112,"@id":"wcsncat_s"}

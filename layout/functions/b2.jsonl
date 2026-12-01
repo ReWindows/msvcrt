@@ -1,3 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43920,"/size":64,"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":369888,"/size":112,"@id":"_strupr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369968,"/size":112,"@id":"_strupr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18416,"/size":352,"@id":"_tolower_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133224,"/size":140,"@id":"setSBCS"}

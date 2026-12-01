@@ -1,3 +1,4 @@
+{"@id":"__check_float_string#3","symbol_ids":["__check_float_string"]}
 {"@id":"_get_doserrno","symbol_ids":["_get_doserrno"]}
 {"@id":"_initptd","symbol_ids":["_initptd"]}
 {"@id":"_mbsdup","symbol_ids":["_mbsdup","_strdup"]}

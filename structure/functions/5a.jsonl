@@ -1,4 +1,7 @@
+{"@id":"ReadString","symbol_ids":["ReadString"]}
+{"@id":"_free_locale$fin$0","symbol_ids":["_free_locale$fin$0","_freefls$fin$0","_initptd$fin$0"]}
 {"@id":"_mbsnbicmp_l","symbol_ids":["_mbsnbicmp_l"]}
 {"@id":"_searchenv_s","symbol_ids":["_searchenv_s"]}
 {"@id":"_wcsicoll_l","symbol_ids":["_wcsicoll_l"]}
 {"@id":"expf","symbol_ids":["expf"]}
+{"@id":"write_char#2","symbol_ids":["write_char"]}

@@ -1,4 +1,5 @@
 {"@id":"?getNumberOfDimensions@UnDecorator@@CAHXZ","symbol_ids":["?getNumberOfDimensions@UnDecorator@@CAHXZ"]}
+{"@id":"ReadStringDelimited#8","symbol_ids":["ReadStringDelimited"]}
 {"@id":"_cenvarg","symbol_ids":["_cenvarg"]}
 {"@id":"_fflush_nolock","symbol_ids":["_fflush_nolock"]}
 {"@id":"_fsopen","symbol_ids":["_fsopen"]}
@@ -8,3 +9,4 @@
 {"@id":"_printf_l","symbol_ids":["_printf_l"]}
 {"@id":"_write_nolock","symbol_ids":["_write_nolock"]}
 {"@id":"strnlen","symbol_ids":["strnlen"]}
+{"@id":"xtoa","symbol_ids":["xtoa"]}

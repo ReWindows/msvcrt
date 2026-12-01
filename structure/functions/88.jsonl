@@ -1,4 +1,5 @@
 {"@id":"?getArgumentTypes@UnDecorator@@CA?AVDName@@XZ","symbol_ids":["?getArgumentTypes@UnDecorator@@CA?AVDName@@XZ"]}
+{"@id":"_chdrive$fin$0","symbol_ids":["_chdrive$fin$0"]}
 {"@id":"_fullpath","symbol_ids":["_fullpath"]}
 {"@id":"_get_heap_handle","symbol_ids":["_get_heap_handle"]}
 {"@id":"_ismbbkprint_l","symbol_ids":["_ismbbkprint_l"]}
@@ -9,3 +10,4 @@
 {"@id":"_wctime64","symbol_ids":["_wctime64"]}
 {"@id":"_wfindnext64","symbol_ids":["_wfindnext64"]}
 {"@id":"_wfsopen","symbol_ids":["_wfsopen"]}
+{"@id":"write_string#3","symbol_ids":["write_string"]}

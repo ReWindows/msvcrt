@@ -1,5 +1,6 @@
 {"@id":"__ascii_strnicmp","symbol_ids":["__ascii_strnicmp"]}
 {"@id":"_abs64","symbol_ids":["_abs64"]}
 {"@id":"_invalid_parameter","symbol_ids":["_invalid_parameter"]}
+{"@id":"doexit","symbol_ids":["doexit"]}
 {"@id":"strcspn","symbol_ids":["strcspn"]}
 {"@id":"wprintf_s","symbol_ids":["wprintf_s"]}

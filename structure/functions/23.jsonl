@@ -1,7 +1,9 @@
+{"@id":"__crtCompareStringA_stat","symbol_ids":["__crtCompareStringA_stat"]}
 {"@id":"__crtExitProcess","symbol_ids":["__crtExitProcess"]}
 {"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}
 {"@id":"_cinit","symbol_ids":["_cinit"]}
 {"@id":"_commit","symbol_ids":["_commit"]}
+{"@id":"_fdopen$fin$0","symbol_ids":["_fdopen$fin$0","_wfdopen$fin$0","fputc$fin$0","fputs$fin$0","fputwc$fin$0","putc$fin$0","ungetc$fin$0","ungetwc$fin$0","vfwscanf$fin$0"]}
 {"@id":"_fgetwchar","symbol_ids":["_fgetwchar","getwchar"]}
 {"@id":"_vswprintf_s_l","symbol_ids":["_vswprintf_s_l"]}
 {"@id":"acosf","symbol_ids":["acosf"]}

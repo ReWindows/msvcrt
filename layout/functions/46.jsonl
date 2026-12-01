@@ -1,4 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":51676,"/size":200,"@id":"??YDName@@QEAAAEAV0@W4DNameStatus@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394416,"/size":64,"@id":"_difftime32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155248,"/size":256,"@id":"_mbsncpy_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46280,"/size":394,"@id":"FindMITargetTypeInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394496,"/size":64,"@id":"_difftime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155264,"/size":256,"@id":"_mbsncpy_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475281,"/size":28,"@id":"_pipe$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":48,"@id":"_wrmdir"}

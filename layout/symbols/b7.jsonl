@@ -3,4 +3,5 @@
 {"/rva":502104,"/size":0,"/vaddr":4564953432,"@id":"??_C@_0BA@ONHGJCLH@english?9jamaica?$AA@"}
 {"/rva":60692,"/size":244,"/vaddr":4564512020,"@id":"?getDataType@UnDecorator@@CA?AVDName@@PEAV2@@Z"}
 {"/rva":483200,"/size":0,"/vaddr":4564934528,"@id":"__imp_RaiseException"}
-{"/rva":117612,"/size":100,"/vaddr":4564568940,"@id":"_getwche_nolock"}
+{"/procedure_size":30,"/rva":475990,"/size":30,"/vaddr":4564927318,"@id":"_callthreadstartex$filt$0"}
+{"/rva":117628,"/size":100,"/vaddr":4564568956,"@id":"_getwche_nolock"}

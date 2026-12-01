@@ -3,4 +3,6 @@
 {"@id":"_cwprintf_s_l","symbol_ids":["_cwprintf_s_l"]}
 {"@id":"_flsbuf_s","symbol_ids":["_flsbuf_s"]}
 {"@id":"_get_fmode","symbol_ids":["_get_fmode"]}
+{"@id":"_getw$fin$0","symbol_ids":["_getw$fin$0","_putw$fin$0"]}
+{"@id":"_wputenv_helper","symbol_ids":["_wputenv_helper"]}
 {"@id":"wcscat","symbol_ids":["wcscat"]}
