@@ -5,8 +5,8 @@
 {"/rva":479544,"/size":0,"/vaddr":4564930872,"@id":"__imp_FindFirstFileA"}
 {"/rva":479744,"/size":0,"/vaddr":4564931072,"@id":"__imp_FlushFileBuffers"}
 {"/rva":585288,"/size":0,"/vaddr":4565036616,"@id":"__security_cookie"}
-{"/rva":109632,"/size":192,"/vaddr":4564560960,"@id":"_close_nolock"}
+{"/rva":109680,"/size":192,"/vaddr":4564561008,"@id":"_close_nolock"}
 {"/procedure_size":153,"/rva":8940,"/size":153,"/vaddr":4564460268,"@id":"_fpcvt"}
-{"/rva":134488,"/size":648,"/vaddr":4564585816,"@id":"_setmbcp_nolock"}
-{"/procedure_size":24,"/rva":478086,"/size":24,"/vaddr":4564929414,"@id":"getc$fin$0"}
-{"/rva":306432,"/size":32,"/vaddr":4564757760,"@id":"vwprintf_s"}
+{"/rva":134536,"/size":648,"/vaddr":4564585864,"@id":"_setmbcp_nolock"}
+{"/procedure_size":24,"/rva":478126,"/size":24,"/vaddr":4564929454,"@id":"getc$fin$0"}
+{"/rva":306576,"/size":32,"/vaddr":4564757904,"@id":"vwprintf_s"}

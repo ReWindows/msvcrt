@@ -4,10 +4,10 @@
 {"/procedure_size":210,"/rva":46216,"/size":210,"/vaddr":4564497544,"@id":"IsInExceptionSpec"}
 {"/rva":514760,"/size":0,"/vaddr":4564966088,"@id":"__real@3de5e0b2f9a43bb8"}
 {"/rva":512656,"/size":0,"/vaddr":4564963984,"@id":"__real@8000000000000000"}
-{"/rva":115828,"/size":224,"/vaddr":4564567156,"@id":"_setmode_nolock"}
-{"/rva":302272,"/size":48,"/vaddr":4564753600,"@id":"_vfwprintf_p_l"}
+{"/rva":115876,"/size":224,"/vaddr":4564567204,"@id":"_setmode_nolock"}
+{"/rva":302384,"/size":48,"/vaddr":4564753712,"@id":"_vfwprintf_p_l"}
 {"/rva":20944,"/size":48,"/vaddr":4564472272,"@id":"_wcstoi64_l"}
-{"/rva":333808,"/size":4568,"/vaddr":4564785136,"@id":"_woutput_p_l"}
-{"/rva":377344,"/size":224,"/vaddr":4564828672,"@id":"memcmp"}
-{"/rva":380480,"/size":208,"/vaddr":4564831808,"@id":"strspn"}
-{"/procedure_size":141,"/rva":298952,"/size":141,"/vaddr":4564750280,"@id":"vscan_fn"}
+{"/rva":333920,"/size":4568,"/vaddr":4564785248,"@id":"_woutput_p_l"}
+{"/rva":377376,"/size":224,"/vaddr":4564828704,"@id":"memcmp"}
+{"/rva":380512,"/size":208,"/vaddr":4564831840,"@id":"strspn"}
+{"/procedure_size":141,"/rva":299064,"/size":141,"/vaddr":4564750392,"@id":"vscan_fn"}
