@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":164080,"/size":80,"@id":"___lc_codepage_func"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":28,"@id":"__fpecode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":296912,"/size":48,"@id":"_printf_p_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":253216,"/size":16,"@id":"_vcprintf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297008,"/size":48,"@id":"_printf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253408,"/size":16,"@id":"_vcprintf_p"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434848,"/size":2000,"@id":"atan2"}

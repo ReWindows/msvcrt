@@ -8,10 +8,10 @@
 {"/rva":488304,"/size":0,"/vaddr":4564939632,"@id":"__imp_GetLocalTime"}
 {"/rva":176288,"/size":80,"/vaddr":4564627616,"@id":"__pctype_func"}
 {"/rva":521032,"/size":0,"/vaddr":4564972360,"@id":"__real@3ec71de3a4e13e7d"}
-{"/rva":289520,"/size":0,"/vaddr":4564740848,"@id":"_fgetchar"}
-{"/rva":179728,"/size":48,"/vaddr":4564631056,"@id":"_local_unwind"}
-{"/rva":231768,"/size":260,"/vaddr":4564683096,"@id":"_safecrt_cfltcvt"}
+{"/rva":289616,"/size":0,"/vaddr":4564740944,"@id":"_fgetchar"}
+{"/rva":179712,"/size":48,"/vaddr":4564631040,"@id":"_local_unwind"}
+{"/rva":231880,"/size":260,"/vaddr":4564683208,"@id":"_safecrt_cfltcvt"}
 {"/rva":468672,"/size":160,"/vaddr":4564920000,"@id":"_setjmpex"}
-{"/rva":310688,"/size":688,"/vaddr":4564762016,"@id":"_wtempnam"}
-{"/procedure_size":149,"/rva":94844,"/size":149,"/vaddr":4564546172,"@id":"wcomexecmd#1"}
+{"/rva":310816,"/size":688,"/vaddr":4564762144,"@id":"_wtempnam"}
+{"/procedure_size":149,"/rva":94860,"/size":149,"/vaddr":4564546188,"@id":"wcomexecmd#1"}
 {"/rva":487312,"/size":0,"/vaddr":4564938640,"@id":"api-ms-win-core-fibers-l1-1-1_NULL_THUNK_DATA"}

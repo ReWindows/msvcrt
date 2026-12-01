@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54596,"/size":144,"@id":"??0DName@@QEAA@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46348,"/size":210,"@id":"IsInExceptionSpec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116372,"/size":224,"@id":"_setmode_nolock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":302752,"/size":48,"@id":"_vfwprintf_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116404,"/size":224,"@id":"_setmode_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303008,"/size":48,"@id":"_vfwprintf_p_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20944,"/size":48,"@id":"_wcstoi64_l"}
-{"/cfg_edges":[],"/instructions":[],"/rva":334752,"/size":4592,"@id":"_woutput_p_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334544,"/size":4592,"@id":"_woutput_p_l"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378016,"/size":224,"@id":"memcmp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381152,"/size":208,"@id":"strspn"}
-{"/cfg_edges":[],"/instructions":[],"/rva":299496,"/size":130,"@id":"vscan_fn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299752,"/size":130,"@id":"vscan_fn"}

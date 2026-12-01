@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80488,"/size":856,"@id":"?getZName@UnDecorator@@CA?AVDName@@_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423968,"/size":96,"@id":"_clearfp"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34184,"/size":288,"@id":"_getdcwd_lk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243104,"/size":236,"@id":"_setargv"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188080,"/size":48,"@id":"_wmakepath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243216,"/size":236,"@id":"_setargv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188064,"/size":48,"@id":"_wmakepath"}

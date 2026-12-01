@@ -4,10 +4,10 @@
 {"/rva":487760,"/size":0,"/vaddr":4564939088,"@id":"__imp_FreeLibrary"}
 {"/rva":487096,"/size":0,"/vaddr":4564938424,"@id":"__imp_GetConsoleMode"}
 {"/rva":511288,"/size":0,"/vaddr":4564962616,"@id":"_days"}
-{"/rva":317916,"/size":500,"/vaddr":4564769244,"@id":"_ftell_nolock"}
-{"/rva":90352,"/size":80,"/vaddr":4564541680,"@id":"_get_fileinfo"}
-{"/rva":138592,"/size":16,"/vaddr":4564589920,"@id":"_ismbcprint"}
-{"/rva":116096,"/size":276,"/vaddr":4564567424,"@id":"_setmode"}
+{"/rva":318044,"/size":500,"/vaddr":4564769372,"@id":"_ftell_nolock"}
+{"/rva":90368,"/size":80,"/vaddr":4564541696,"@id":"_get_fileinfo"}
+{"/rva":138624,"/size":16,"/vaddr":4564589952,"@id":"_ismbcprint"}
+{"/rva":116128,"/size":276,"/vaddr":4564567456,"@id":"_setmode"}
 {"/rva":370672,"/size":32,"/vaddr":4564822000,"@id":"_strnicoll"}
 {"/rva":362752,"/size":2740,"/vaddr":4564814080,"@id":"_woutput_s_l"}
 {"/rva":23824,"/size":16,"/vaddr":4564475152,"@id":"_wtof"}

@@ -4,6 +4,6 @@
 {"/procedure_size":1252,"/rva":391664,"/size":1252,"/vaddr":4564842992,"@id":"_W_store_winword"}
 {"/rva":488320,"/size":0,"/vaddr":4564939648,"@id":"__imp_GetSystemInfo"}
 {"/rva":488552,"/size":0,"/vaddr":4564939880,"@id":"__xt_a"}
-{"/rva":144832,"/size":16,"/vaddr":4564596160,"@id":"_mbscspn"}
-{"/rva":93856,"/size":240,"/vaddr":4564545184,"@id":"_wexeclpe"}
-{"/procedure_size":24,"/rva":478813,"/size":24,"/vaddr":4564930141,"@id":"rewind$fin$0"}
+{"/rva":144864,"/size":16,"/vaddr":4564596192,"@id":"_mbscspn"}
+{"/rva":93872,"/size":240,"/vaddr":4564545200,"@id":"_wexeclpe"}
+{"/procedure_size":24,"/rva":478854,"/size":24,"/vaddr":4564930182,"@id":"rewind$fin$0"}

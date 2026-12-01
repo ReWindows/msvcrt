@@ -5,8 +5,8 @@
 {"/rva":608456,"/size":0,"/vaddr":4565059784,"@id":"__locale_changed"}
 {"/rva":521016,"/size":0,"/vaddr":4564972344,"@id":"__real@3e5ae6460fbe61c0"}
 {"/rva":34016,"/size":80,"/vaddr":4564485344,"@id":"_getcwd"}
-{"/rva":199984,"/size":0,"/vaddr":4564651312,"@id":"_initp_misc_except"}
-{"/rva":160160,"/size":16,"/vaddr":4564611488,"@id":"_mbsrev"}
-{"/rva":304256,"/size":60,"/vaddr":4564755584,"@id":"_vsnprintf_c_l"}
+{"/rva":200000,"/size":0,"/vaddr":4564651328,"@id":"_initp_misc_except"}
+{"/rva":160192,"/size":16,"/vaddr":4564611520,"@id":"_mbsrev"}
+{"/rva":304736,"/size":60,"/vaddr":4564756064,"@id":"_vsnprintf_c_l"}
 {"/rva":41416,"/size":1016,"/vaddr":4564492744,"@id":"_wstat64i32"}
-{"/procedure_size":34,"/rva":478906,"/size":34,"/vaddr":4564930234,"@id":"puts$fin$0"}
+{"/procedure_size":34,"/rva":478550,"/size":34,"/vaddr":4564929878,"@id":"puts$fin$0"}
