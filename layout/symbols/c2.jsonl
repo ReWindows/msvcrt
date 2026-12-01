@@ -3,7 +3,7 @@
 {"/rva":61432,"/size":772,"/vaddr":4564512760,"@id":"?getDecoratedName@UnDecorator@@CA?AVDName@@XZ"}
 {"/rva":31824,"/size":0,"/vaddr":4564483152,"@id":"_CrtDbgReportWV"}
 {"/rva":207192,"/size":72,"/vaddr":4564658520,"@id":"__raise_securityfailure"}
-{"/rva":593104,"/size":0,"/vaddr":4565044432,"@id":"_daylight"}
+{"/rva":592976,"/size":0,"/vaddr":4565044304,"@id":"_daylight"}
 {"/procedure_size":2927,"/rva":204256,"/size":2927,"/vaddr":4564655584,"@id":"_get_lc_time"}
 {"/rva":162800,"/size":368,"/vaddr":4564614128,"@id":"_mbsupr_s_l"}
 {"/rva":469128,"/size":40,"/vaddr":4564920456,"@id":"_set_statfp"}

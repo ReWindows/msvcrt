@@ -1,7 +1,7 @@
 {"/rva":496436,"/size":0,"/vaddr":4564947764,"@id":"??_C@_01PJKLJHI@?$HO?$AA@"}
 {"/rva":498104,"/size":0,"/vaddr":4564949432,"@id":"??_C@_08NIEOINHE@virtual?5?$AA@"}
-{"/rva":507104,"/size":0,"/vaddr":4564958432,"@id":"??_C@_0BB@HMHLPGPH@spanish?9paraguay?$AA@"}
-{"/rva":506352,"/size":0,"/vaddr":4564957680,"@id":"??_C@_0BC@LFEKMIFB@english?9caribbean?$AA@"}
+{"/rva":506640,"/size":0,"/vaddr":4564957968,"@id":"??_C@_0BB@HMHLPGPH@spanish?9paraguay?$AA@"}
+{"/rva":507384,"/size":0,"/vaddr":4564958712,"@id":"??_C@_0BC@LFEKMIFB@english?9caribbean?$AA@"}
 {"/rva":44256,"/size":64,"/vaddr":4564495584,"@id":"?set_terminate@@YAP6AXXZP6AXXZ@Z"}
 {"/rva":163760,"/size":32,"/vaddr":4564615088,"@id":"__CppXcptFilter_Export"}
 {"/rva":488096,"/size":0,"/vaddr":4564939424,"@id":"__imp_SetEnvironmentVariableW"}

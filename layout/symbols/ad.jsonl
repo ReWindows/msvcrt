@@ -3,7 +3,7 @@
 {"/rva":57264,"/size":560,"/vaddr":4564508592,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
 {"/rva":488056,"/size":0,"/vaddr":4564939384,"@id":"__imp_FreeEnvironmentStringsW"}
 {"/rva":488120,"/size":0,"/vaddr":4564939448,"@id":"__imp_GetStdHandle"}
-{"/rva":607976,"/size":0,"/vaddr":4565059304,"@id":"__lc_codepage"}
+{"/rva":607968,"/size":0,"/vaddr":4565059296,"@id":"__lc_codepage"}
 {"/rva":177424,"/size":1904,"/vaddr":4564628752,"@id":"_assert"}
 {"/rva":104624,"/size":96,"/vaddr":4564555952,"@id":"_heapchk"}
 {"/rva":120176,"/size":20,"/vaddr":4564571504,"@id":"_mktemp_s"}

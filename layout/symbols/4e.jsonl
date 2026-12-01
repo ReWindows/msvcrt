@@ -1,4 +1,4 @@
-{"/rva":506600,"/size":0,"/vaddr":4564957928,"@id":"??_C@_0BA@HKKBIBKL@german?9austrian?$AA@"}
+{"/rva":506136,"/size":0,"/vaddr":4564957464,"@id":"??_C@_0BA@HKKBIBKL@german?9austrian?$AA@"}
 {"/rva":497792,"/size":0,"/vaddr":4564949120,"@id":"??_C@_0BG@JNJLAMPM@?$GAanonymous?5namespace?8?$AA@"}
 {"/rva":510864,"/size":0,"/vaddr":4564962192,"@id":"??_C@_17KBOMKBF@?$AAM?$AAo?$AAn?$AA?$AA@"}
 {"/rva":76720,"/size":16,"/vaddr":4564528048,"@id":"?__StateFromControlPc@@YAHPEBU_s_FuncInfo@@PEAU_xDISPATCHER_CONTEXT@@@Z"}
@@ -6,7 +6,7 @@
 {"/procedure_size":235,"/rva":47112,"/size":235,"/vaddr":4564498440,"@id":"FindSITargetTypeInstance"}
 {"/procedure_size":426,"/rva":261116,"/size":426,"/vaddr":4564712444,"@id":"ReadString#7"}
 {"/rva":487552,"/size":0,"/vaddr":4564938880,"@id":"__imp_GetFileAttributesW"}
-{"/rva":607952,"/size":0,"/vaddr":4565059280,"@id":"__lc_handle"}
+{"/rva":607944,"/size":0,"/vaddr":4565059272,"@id":"__lc_handle"}
 {"/procedure_size":25,"/rva":480995,"/size":25,"/vaddr":4564932323,"@id":"__updatetmbcinfo$fin$0"}
 {"/rva":467700,"/size":108,"/vaddr":4564919028,"@id":"_handle_qnan2"}
 {"/rva":135600,"/size":32,"/vaddr":4564586928,"@id":"_ismbbalnum"}
