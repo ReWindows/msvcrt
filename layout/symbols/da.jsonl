@@ -1,7 +1,7 @@
 {"/rva":50188,"/size":172,"/vaddr":4564501516,"@id":"??4DName@@QEAAAEAV0@W4DNameStatus@@@Z"}
-{"/rva":504576,"/size":0,"/vaddr":4564955904,"@id":"??_C@_0M@NAAJNNGH@File?5exists@"}
-{"/rva":579120,"/size":0,"/vaddr":4565030448,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":579580,"/size":0,"/vaddr":4565030908,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":504736,"/size":0,"/vaddr":4564956064,"@id":"??_C@_0M@NAAJNNGH@File?5exists@"}
+{"/rva":579328,"/size":0,"/vaddr":4565030656,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":579788,"/size":0,"/vaddr":4565031116,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":214108,"/size":132,"/vaddr":4564665436,"@id":"__crtGetLocaleInfoA"}
 {"/rva":487856,"/size":0,"/vaddr":4564939184,"@id":"__imp_GetModuleFileNameA"}
 {"/procedure_size":25,"/rva":478899,"/size":25,"/vaddr":4564930227,"@id":"_fstat64i32$fin$0"}

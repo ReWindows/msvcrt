@@ -1,11 +1,11 @@
-{"/rva":510656,"/size":0,"/vaddr":4564961984,"@id":"??_C@_03BMAOKBAD@Oct@"}
-{"/rva":496224,"/size":0,"/vaddr":4564947552,"@id":"??_C@_09IFJBGAPI@__stdcall@"}
-{"/rva":510904,"/size":0,"/vaddr":4564962232,"@id":"??_C@_17GGIBDPIH@?$AAS?$AAa?$AAt@"}
-{"/rva":579200,"/size":0,"/vaddr":4565030528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
+{"/rva":510816,"/size":0,"/vaddr":4564962144,"@id":"??_C@_03BMAOKBAD@Oct@"}
+{"/rva":496384,"/size":0,"/vaddr":4564947712,"@id":"??_C@_09IFJBGAPI@__stdcall@"}
+{"/rva":511064,"/size":0,"/vaddr":4564962392,"@id":"??_C@_17GGIBDPIH@?$AAS?$AAa?$AAt@"}
+{"/rva":579408,"/size":0,"/vaddr":4565030736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-debug-l1-1-0"}
 {"/rva":31968,"/size":40,"/vaddr":4564483296,"@id":"__doserrno"}
 {"/rva":586304,"/size":0,"/vaddr":4565037632,"@id":"__lconv"}
-{"/rva":523460,"/size":0,"/vaddr":4564974788,"@id":"__real@3ab60b61"}
-{"/rva":513200,"/size":0,"/vaddr":4564964528,"@id":"__real@3fdca6be4c993b3c"}
+{"/rva":523620,"/size":0,"/vaddr":4564974948,"@id":"__real@3ab60b61"}
+{"/rva":513360,"/size":0,"/vaddr":4564964688,"@id":"__real@3fdca6be4c993b3c"}
 {"/rva":33376,"/size":144,"/vaddr":4564484704,"@id":"_chmod"}
 {"/procedure_size":44,"/rva":480834,"/size":44,"/vaddr":4564932162,"@id":"_ctrlfp$filt$0"}
 {"/rva":399200,"/size":64,"/vaddr":4564850528,"@id":"_difftime64"}
