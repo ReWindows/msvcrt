@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48612,"/size":252,"@id":"??0DName@@QEAA@AEAPEBDD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65280,"/size":32,"@id":"?getLastChar@DNameStatusNode@@UEBADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172864,"/size":108,"@id":"__crtGetStringTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176480,"/size":80,"@id":"__pctype_func"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290976,"/size":32,"@id":"_fgetchar"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179936,"/size":48,"@id":"_local_unwind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231404,"/size":268,"@id":"_safecrt_cfltcvt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471536,"/size":160,"@id":"_setjmpex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312176,"/size":688,"@id":"_wtempnam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96828,"/size":157,"@id":"wcomexecmd#1"}

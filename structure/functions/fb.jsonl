@@ -1,0 +1,9 @@
+{"@id":"__doserrno","symbol_ids":["__doserrno"]}
+{"@id":"_chmod","symbol_ids":["_chmod"]}
+{"@id":"_difftime64","symbol_ids":["_difftime64"]}
+{"@id":"_eof","symbol_ids":["_eof"]}
+{"@id":"_j0","symbol_ids":["_j0"]}
+{"@id":"_vcwprintf_s","symbol_ids":["_vcwprintf_s"]}
+{"@id":"_wspawnl","symbol_ids":["_wspawnl"]}
+{"@id":"iswalpha","symbol_ids":["iswalpha"]}
+{"@id":"tanh","symbol_ids":["tanh"]}

@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":290192,"/size":48,"@id":"_cwscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480005,"/size":25,"@id":"_getch$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184896,"/size":96,"@id":"_umask_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446320,"/size":1104,"@id":"sinf"}

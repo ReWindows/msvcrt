@@ -1,0 +1,13 @@
+{"/rva":499000,"/size":0,"/vaddr":4564950328,"@id":"??_C@_02CEGDFPFP@?4?2?$AA@"}
+{"/rva":504624,"/size":0,"/vaddr":4564955952,"@id":"??_C@_0P@NDHGCGKE@Is?5a?5directory?$AA@"}
+{"/rva":213200,"/size":548,"/vaddr":4564664528,"@id":"__crtMessageBoxW"}
+{"/rva":8352,"/size":32,"/vaddr":4564459680,"@id":"_atoi64"}
+{"/rva":26916,"/size":244,"/vaddr":4564478244,"@id":"_fptostr"}
+{"/procedure_size":25,"/rva":478352,"/size":25,"/vaddr":4564929680,"@id":"_getdcwd$fin$0"}
+{"/rva":469192,"/size":64,"/vaddr":4564920520,"@id":"_set_exp"}
+{"/rva":402160,"/size":160,"/vaddr":4564853488,"@id":"_utime64"}
+{"/rva":305228,"/size":0,"/vaddr":4564756556,"@id":"_vscprintf_helper"}
+{"/rva":412464,"/size":192,"/vaddr":4564863792,"@id":"_wctime64_s"}
+{"/procedure_size":145,"/rva":434372,"/size":145,"/vaddr":4564885700,"@id":"evaluate"}
+{"/rva":406624,"/size":12,"/vaddr":4564857952,"@id":"mktime"}
+{"/rva":487304,"/size":0,"/vaddr":4564938632,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

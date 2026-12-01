@@ -1,0 +1,10 @@
+{"@id":"ReadString#9","symbol_ids":["ReadString"]}
+{"@id":"__free_lconv_num","symbol_ids":["__free_lconv_num"]}
+{"@id":"_callnewh","symbol_ids":["_callnewh"]}
+{"@id":"_commit$fin$0","symbol_ids":["_commit$fin$0"]}
+{"@id":"_flsbuf","symbol_ids":["_flsbuf"]}
+{"@id":"_iswupper_l","symbol_ids":["_iswupper_l"]}
+{"@id":"_open_osfhandle","symbol_ids":["_open_osfhandle"]}
+{"@id":"_tzset","symbol_ids":["_tzset"]}
+{"@id":"_wspawnlp","symbol_ids":["_wspawnlp"]}
+{"@id":"fwscanf","symbol_ids":["fwscanf"]}

@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76884,"/size":48,"@id":"??0bad_exception@std@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157712,"/size":48,"@id":"_mbsninc_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157776,"/size":160,"@id":"_mbsnlen_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110840,"/size":104,"@id":"_putwch_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":372720,"/size":112,"@id":"_strncoll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479466,"/size":19,"@id":"`__ExceptionPtr::_CallCopyCtor'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":293216,"/size":60,"@id":"fscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":16,"@id":"iswcntrl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317568,"/size":16,"@id":"putwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249204,"/size":698,"@id":"wmatch"}

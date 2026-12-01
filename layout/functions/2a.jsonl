@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":47356,"/size":550,"@id":"FindVITargetTypeInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":68,"@id":"_CRTDLL_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369952,"/size":64,"@id":"__wcsncnt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116544,"/size":524,"@id":"_alloc_osfhnd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106780,"/size":200,"@id":"_calloc_impl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24724,"/size":348,"@id":"_mbsrtowcs_helper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6640,"/size":160,"@id":"isgraph"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13600,"/size":16,"@id":"iswpunct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298400,"/size":176,"@id":"printf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383456,"/size":368,"@id":"strncpy"}

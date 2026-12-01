@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":134160,"/size":64,"@id":"_getmbcp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104532,"/size":44,"@id":"_heap_term"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138880,"/size":224,"@id":"_ismbcspace_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119476,"/size":156,"@id":"_lseek_nolock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298256,"/size":48,"@id":"_printf_p"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180912,"/size":32,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95824,"/size":256,"@id":"_wspawnlpe"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433616,"/size":432,"@id":"_y1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239428,"/size":104,"@id":"check_managed_app"}
+{"/cfg_edges":[],"/instructions":[],"/rva":382576,"/size":416,"@id":"strncat"}

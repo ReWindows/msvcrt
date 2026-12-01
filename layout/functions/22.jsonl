@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43952,"/size":32,"@id":"?__uncaught_exception@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65688,"/size":1884,"@id":"?getOperatorName@UnDecorator@@CA?AVDName@@_NPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":351664,"/size":1056,"@id":"_openfile"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91824,"/size":16,"@id":"_spawnvp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319328,"/size":76,"@id":"fsetpos"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196992,"/size":28,"@id":"srand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21836,"/size":68,"@id":"wcstolX"}

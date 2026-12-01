@@ -1,0 +1,3 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":84800,"/size":64,"@id":"?_BadAllocException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197824,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400480,"/size":432,"@id":"_ftime64_s"}

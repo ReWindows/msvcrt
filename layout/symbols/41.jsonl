@@ -1,0 +1,16 @@
+{"/rva":496408,"/size":0,"/vaddr":4564947736,"@id":"??_C@_01FGNFDNOH@?$CF?$AA@"}
+{"/rva":609472,"/size":0,"/vaddr":4565060800,"@id":"_C_Exit_Done"}
+{"/rva":587576,"/size":0,"/vaddr":4565038904,"@id":"_CrtLock_Stdout_DEBUG"}
+{"/rva":79436,"/size":200,"/vaddr":4564530764,"@id":"__BuildCatchObject"}
+{"/rva":592176,"/size":0,"/vaddr":4565043504,"@id":"__security_cookie_complement"}
+{"/rva":132016,"/size":64,"/vaddr":4564583344,"@id":"__termcon"}
+{"/rva":420216,"/size":276,"/vaddr":4564871544,"@id":"_cftoe_l"}
+{"/rva":369084,"/size":68,"/vaddr":4564820412,"@id":"_freebuf"}
+{"/rva":320008,"/size":456,"/vaddr":4564771336,"@id":"_fwrite_nolock"}
+{"/rva":135696,"/size":32,"/vaddr":4564587024,"@id":"_ismbbalpha_l"}
+{"/rva":106372,"/size":132,"/vaddr":4564557700,"@id":"_malloc_crt"}
+{"/rva":160208,"/size":16,"/vaddr":4564611536,"@id":"_mbsset"}
+{"/procedure_size":83,"/rva":480447,"/size":83,"/vaddr":4564931775,"@id":"_sopen_helper$fin$0"}
+{"/rva":183520,"/size":704,"/vaddr":4564634848,"@id":"_splitpath_s"}
+{"/rva":304512,"/size":48,"/vaddr":4564755840,"@id":"_vfwprintf_s_l"}
+{"/procedure_size":121,"/rva":135464,"/size":121,"/vaddr":4564586792,"@id":"x_ismbbtype_l"}

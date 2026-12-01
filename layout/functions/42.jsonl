@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":43040,"/size":32,"@id":"??1bad_cast@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76336,"/size":112,"@id":"??_M@YAXPEAX_KHP6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461856,"/size":606,"@id":"__remainder_piby2f_inline#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428800,"/size":48,"@id":"_finite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301360,"/size":240,"@id":"_snwprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316096,"/size":16,"@id":"getwc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26560,"/size":16,"@id":"wcsrtombs"}

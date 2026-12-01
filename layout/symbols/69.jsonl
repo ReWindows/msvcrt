@@ -1,0 +1,12 @@
+{"/rva":531940,"/size":0,"/vaddr":4564983268,"@id":"??_C@_03ONILCKOB@_yn?$AA@"}
+{"/rva":506112,"/size":0,"/vaddr":4564957440,"@id":"??_C@_0L@OEKOPBEL@australian?$AA@"}
+{"/rva":609488,"/size":0,"/vaddr":4565060816,"@id":"__argv"}
+{"/rva":487520,"/size":0,"/vaddr":4564938848,"@id":"__imp_GetDriveTypeA"}
+{"/rva":487192,"/size":0,"/vaddr":4564938520,"@id":"__imp_ReadConsoleW"}
+{"/rva":75776,"/size":272,"/vaddr":4564527104,"@id":"__unDName"}
+{"/rva":400912,"/size":16,"/vaddr":4564852240,"@id":"_futime"}
+{"/rva":161728,"/size":16,"/vaddr":4564613056,"@id":"_mbsstr"}
+{"/rva":246300,"/size":312,"/vaddr":4564697628,"@id":"_setenvp"}
+{"/rva":237224,"/size":112,"/vaddr":4564688552,"@id":"_sinput_s"}
+{"/rva":250372,"/size":84,"/vaddr":4564701700,"@id":"_unlock_file"}
+{"/rva":190064,"/size":32,"/vaddr":4564641392,"@id":"_wsearchenv"}

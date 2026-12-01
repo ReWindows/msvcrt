@@ -1,0 +1,13 @@
+{"/rva":511552,"/size":0,"/vaddr":4564962880,"@id":"??_C@_02CLFPBFFP@TZ?$AA@"}
+{"/rva":498400,"/size":0,"/vaddr":4564949728,"@id":"??_C@_07LFCOJCAC@__int64?$AA@"}
+{"/rva":76632,"/size":20,"/vaddr":4564527960,"@id":"?__SetState@@YAXPEA_KPEAU_xDISPATCHER_CONTEXT@@PEBU_s_FuncInfo@@H@Z"}
+{"/rva":163792,"/size":496,"/vaddr":4564615120,"@id":"__C_specific_handler"}
+{"/rva":163760,"/size":0,"/vaddr":4564615088,"@id":"__CppXcptFilter"}
+{"/rva":523432,"/size":0,"/vaddr":4564974760,"@id":"__real@00000000"}
+{"/procedure_size":24,"/rva":481350,"/size":24,"/vaddr":4564932678,"@id":"_ftelli64$fin$0"}
+{"/rva":5472,"/size":112,"/vaddr":4564456800,"@id":"_islower_l"}
+{"/rva":156720,"/size":144,"/vaddr":4564608048,"@id":"_mbsnextc_l"}
+{"/procedure_size":12,"/rva":479865,"/size":12,"/vaddr":4564931193,"@id":"`__ExceptionPtr::_InitBadAllocException'::`1'::dtor$0"}
+{"/rva":324944,"/size":116,"/vaddr":4564776272,"@id":"ungetwc"}
+{"/procedure_size":574,"/rva":244800,"/size":574,"/vaddr":4564696128,"@id":"wparse_cmdline"}
+{"/rva":487400,"/size":0,"/vaddr":4564938728,"@id":"api-ms-win-core-fibers-l1-1-0_NULL_THUNK_DATA"}

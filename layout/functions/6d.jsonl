@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50244,"/size":60,"@id":"??4DName@@QEAAAEAV0@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62772,"/size":376,"@id":"?getECSUDataType@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250704,"/size":48,"@id":"_cprintf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480036,"/size":71,"@id":"_dup_nolock$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400064,"/size":416,"@id":"_ftime32_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162144,"/size":512,"@id":"_mbstok_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215056,"/size":80,"@id":"_snwscanf_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":160,"@id":"isalpha"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381088,"/size":16,"@id":"wcsxfrm"}

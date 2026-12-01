@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86520,"/size":488,"@id":"?_RethrowException@__ExceptionPtr@@QEBAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103408,"/size":208,"@id":"_aligned_offset_malloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427392,"/size":32,"@id":"_cabs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87664,"/size":224,"@id":"_execlp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115776,"/size":96,"@id":"_set_fmode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216456,"/size":116,"@id":"_swinput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386784,"/size":64,"@id":"wcsrchr"}

@@ -1,0 +1,10 @@
+{"/rva":511144,"/size":0,"/vaddr":4564962472,"@id":"??_C@_1BA@EFMEIEBA@?$AAJ?$AAa?$AAn?$AAu?$AAa?$AAr?$AAy?$AA?$AA@"}
+{"/rva":587312,"/size":0,"/vaddr":4565038640,"@id":"_CrtLock_Mbcp_DEBUG"}
+{"/rva":531844,"/size":0,"/vaddr":4564983172,"@id":"__real@3eaf769c"}
+{"/rva":512768,"/size":0,"/vaddr":4564964096,"@id":"__real@3fe921fb54442d18"}
+{"/rva":38248,"/size":248,"/vaddr":4564489576,"@id":"__wdtoxmode"}
+{"/rva":104112,"/size":0,"/vaddr":4564555440,"@id":"_aligned_realloc"}
+{"/rva":404976,"/size":80,"/vaddr":4564856304,"@id":"_localtime64"}
+{"/procedure_size":98,"/rva":170896,"/size":98,"/vaddr":4564622224,"@id":"_updatetlocinfoEx_nolock"}
+{"/rva":239920,"/size":16,"/vaddr":4564691248,"@id":"exit"}
+{"/rva":19520,"/size":16,"/vaddr":4564470848,"@id":"towlower"}

@@ -1,0 +1,11 @@
+{"/rva":510928,"/size":0,"/vaddr":4564962256,"@id":"??_C@_1O@MMNBFLIA@?$AAM?$AAo?$AAn?$AAd?$AAa?$AAy?$AA?$AA@"}
+{"/rva":487688,"/size":0,"/vaddr":4564939016,"@id":"__imp_WriteFile"}
+{"/rva":428688,"/size":64,"/vaddr":4564880016,"@id":"_copysign"}
+{"/rva":269936,"/size":48,"/vaddr":4564721264,"@id":"_cwprintf_l"}
+{"/rva":240016,"/size":16,"/vaddr":4564691344,"@id":"_encoded_null"}
+{"/rva":113392,"/size":48,"/vaddr":4564564720,"@id":"_freea_s"}
+{"/rva":27600,"/size":32,"/vaddr":4564478928,"@id":"_sleep"}
+{"/rva":96176,"/size":652,"/vaddr":4564547504,"@id":"_wspawnve"}
+{"/rva":319200,"/size":128,"/vaddr":4564770528,"@id":"fseek"}
+{"/rva":299344,"/size":56,"/vaddr":4564750672,"@id":"scanf"}
+{"/procedure_size":24,"/rva":481545,"/size":24,"/vaddr":4564932873,"@id":"vfwscanf$fin$0"}

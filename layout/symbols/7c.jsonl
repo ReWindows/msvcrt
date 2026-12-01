@@ -1,0 +1,4 @@
+{"/rva":84800,"/size":64,"/vaddr":4564536128,"@id":"?_BadAllocException@__ExceptionPtr@@SA?AV?$shared_ptr@V__ExceptionPtr@@@std@@XZ"}
+{"/rva":519288,"/size":0,"/vaddr":4564970616,"@id":"__real@3ba3198a2e037073"}
+{"/rva":197824,"/size":36,"/vaddr":4564649152,"@id":"__security_check_cookie"}
+{"/rva":400480,"/size":432,"/vaddr":4564851808,"@id":"_ftime64_s"}

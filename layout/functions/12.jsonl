@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":51180,"/size":216,"@id":"??HDName@@QEBA?AV0@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471196,"/size":20,"@id":"__crtInitCritSecAndSpinCountEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149296,"/size":16,"@id":"_mbsnbcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308240,"/size":32,"@id":"_vwprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386288,"/size":64,"@id":"wcsncmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313736,"/size":295,"@id":"winit_namebuf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223604,"/size":133,"@id":"write_string"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":48864,"/size":60,"@id":"??0DName@@QEAA@D@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398960,"/size":16,"@id":"__daylight"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250144,"/size":48,"@id":"__endstdio"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132080,"/size":68,"@id":"__initconin"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32400,"/size":80,"@id":"_get_errno_from_oserr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478352,"/size":25,"@id":"_getcwd$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117984,"/size":52,"@id":"_getwch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142320,"/size":400,"@id":"_mbscat_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17328,"/size":64,"@id":"_strtoui64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25392,"/size":236,"@id":"mbsrtowcs_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381888,"/size":192,"@id":"strcmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94260,"/size":149,"@id":"wcomexecmd"}
