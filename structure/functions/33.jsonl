@@ -1,0 +1,5 @@
+{"@id":"_cprintf_l","symbol_ids":["_cprintf_l"]}
+{"@id":"_ltow_s","symbol_ids":["_ltow_s"]}
+{"@id":"_ungetwc_nolock","symbol_ids":["_ungetwc_nolock"]}
+{"@id":"time","symbol_ids":["time"]}
+{"@id":"wcscpy_s","symbol_ids":["wcscpy_s"]}

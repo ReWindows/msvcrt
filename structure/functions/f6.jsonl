@@ -1,0 +1,15 @@
+{"@id":"?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z","symbol_ids":["?getFunctionIndirectType@UnDecorator@@CA?AVDName@@AEBV2@@Z"]}
+{"@id":"_FindPESection","symbol_ids":["_FindPESection"]}
+{"@id":"_W_Getmonths","symbol_ids":["_W_Getmonths"]}
+{"@id":"__removelocaleref","symbol_ids":["__removelocaleref"]}
+{"@id":"_futime64","symbol_ids":["_futime64"]}
+{"@id":"_getpid","symbol_ids":["_getpid"]}
+{"@id":"_ismbbpunct","symbol_ids":["_ismbbpunct"]}
+{"@id":"_make__time64_t","symbol_ids":["_make__time64_t"]}
+{"@id":"_ungetwch","symbol_ids":["_ungetwch"]}
+{"@id":"_vcprintf_p_l","symbol_ids":["_vcprintf_p_l"]}
+{"@id":"_wstrtime","symbol_ids":["_wstrtime"]}
+{"@id":"fwprintf","symbol_ids":["fwprintf"]}
+{"@id":"rand_s","symbol_ids":["rand_s"]}
+{"@id":"vwprintf","symbol_ids":["vwprintf"]}
+{"@id":"write_multi_char#5","symbol_ids":["write_multi_char"]}

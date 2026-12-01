@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":264476,"/size":351,"@id":"ReadStringDelimited#3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136528,"/size":224,"@id":"_ismbcdigit_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104848,"/size":80,"@id":"_msize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":297168,"/size":64,"@id":"_scanf_s_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126480,"/size":112,"@id":"_wmktemp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315600,"/size":128,"@id":"fputwc"}

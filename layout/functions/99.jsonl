@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":74044,"/size":908,"@id":"?getScope@UnDecorator@@CA?AVDName@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171680,"/size":224,"@id":"__crtCompareStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":290224,"/size":48,"@id":"_fprintf_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5568,"/size":112,"@id":"_isprint_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216440,"/size":36,"@id":"_stdin_winput_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174208,"/size":150,"@id":"ctrlevent_capture"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289904,"/size":76,"@id":"fflush"}

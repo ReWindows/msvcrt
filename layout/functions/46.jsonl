@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":57328,"/size":208,"@id":"??YDName@@QEAAAEAV0@W4DNameStatus@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50272,"/size":304,"@id":"?_GetRangeOfTrysToCheck@@YAPEBU_s_TryBlockMapEntry@@PEA_KPEBU_s_FuncInfo@@HHPEAI2PEAU_DISPATCHER_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51764,"/size":395,"@id":"FindMITargetTypeInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395904,"/size":64,"@id":"_difftime32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":256,"@id":"_mbsncpy_l"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476840,"/size":28,"@id":"_pipe$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38272,"/size":56,"@id":"_wrmdir"}
