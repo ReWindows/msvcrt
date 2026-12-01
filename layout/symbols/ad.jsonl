@@ -1,17 +1,17 @@
 {"/rva":498416,"/size":0,"/vaddr":4564949744,"@id":"??_C@_04OKOHEJBO@?5?$DP?$DP?5?$AA@"}
 {"/rva":496456,"/size":0,"/vaddr":4564947784,"@id":"??_C@_0BN@IMDCHIKM@?$GAscalar?5deleting?5destructor?8?$AA@"}
-{"/rva":62396,"/size":556,"/vaddr":4564513724,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
+{"/rva":62412,"/size":556,"/vaddr":4564513740,"@id":"?getArrayType@UnDecorator@@CA?AVDName@@AEBV2@@Z"}
 {"/rva":578896,"/size":0,"/vaddr":4565030224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":487960,"/size":0,"/vaddr":4564939288,"@id":"__imp_FreeEnvironmentStringsW"}
 {"/rva":488024,"/size":0,"/vaddr":4564939352,"@id":"__imp_GetStdHandle"}
 {"/rva":608528,"/size":0,"/vaddr":4565059856,"@id":"__lc_codepage"}
 {"/rva":177200,"/size":1888,"/vaddr":4564628528,"@id":"_assert"}
-{"/rva":104816,"/size":96,"/vaddr":4564556144,"@id":"_heapchk"}
-{"/rva":120448,"/size":20,"/vaddr":4564571776,"@id":"_mktemp_s"}
-{"/procedure_size":37,"/rva":476462,"/size":37,"/vaddr":4564927790,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$0"}
-{"/procedure_size":25,"/rva":478630,"/size":25,"/vaddr":4564929958,"@id":"flsall$fin$1"}
-{"/rva":105904,"/size":80,"/vaddr":4564557232,"@id":"free"}
-{"/rva":291664,"/size":32,"/vaddr":4564742992,"@id":"putwchar"}
-{"/procedure_size":24,"/rva":478947,"/size":24,"/vaddr":4564930275,"@id":"setvbuf$fin$0"}
+{"/rva":104800,"/size":96,"/vaddr":4564556128,"@id":"_heapchk"}
+{"/rva":120432,"/size":20,"/vaddr":4564571760,"@id":"_mktemp_s"}
+{"/procedure_size":37,"/rva":476416,"/size":37,"/vaddr":4564927744,"@id":"`std::shared_ptr<__ExceptionPtr>::_Resetp<__ExceptionPtr,void (__cdecl*)(__ExceptionPtr * __ptr64),_DebugMallocator<int> >'::`1'::catch$0"}
+{"/procedure_size":25,"/rva":478553,"/size":25,"/vaddr":4564929881,"@id":"flsall$fin$1"}
+{"/rva":105888,"/size":80,"/vaddr":4564557216,"@id":"free"}
+{"/rva":291584,"/size":32,"/vaddr":4564742912,"@id":"putwchar"}
+{"/procedure_size":24,"/rva":478976,"/size":24,"/vaddr":4564930304,"@id":"setvbuf$fin$0"}
 {"/rva":487192,"/size":0,"/vaddr":4564938520,"@id":"api-ms-win-core-datetime-l1-1-1_NULL_THUNK_DATA"}
 {"/rva":488048,"/size":0,"/vaddr":4564939376,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}

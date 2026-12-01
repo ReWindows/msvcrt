@@ -2,10 +2,10 @@
 {"/rva":506872,"/size":0,"/vaddr":4564958200,"@id":"??_C@_0BE@BHDOHPMC@spanish?9puerto?5rico?$AA@"}
 {"/rva":592016,"/size":0,"/vaddr":4565043344,"@id":"__flsindex"}
 {"/rva":488296,"/size":0,"/vaddr":4564939624,"@id":"__imp_SetLocalTime"}
-{"/rva":114352,"/size":48,"/vaddr":4564565680,"@id":"_kbhit"}
+{"/rva":114336,"/size":48,"/vaddr":4564565664,"@id":"_kbhit"}
 {"/rva":215296,"/size":48,"/vaddr":4564666624,"@id":"_snprintf_s"}
 {"/rva":371184,"/size":64,"/vaddr":4564822512,"@id":"_strrev"}
 {"/rva":372608,"/size":224,"/vaddr":4564823936,"@id":"_wcscoll_l"}
-{"/rva":293568,"/size":60,"/vaddr":4564744896,"@id":"fwscanf_s"}
-{"/procedure_size":477,"/rva":133692,"/size":477,"/vaddr":4564585020,"@id":"setSBUpLow"}
+{"/rva":293488,"/size":60,"/vaddr":4564744816,"@id":"fwscanf_s"}
+{"/procedure_size":477,"/rva":133676,"/size":477,"/vaddr":4564585004,"@id":"setSBUpLow"}
 {"/rva":488184,"/size":0,"/vaddr":4564939512,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":83816,"/size":140,"@id":"??$reset@V__ExceptionPtr@@P6AXPEAV1@@ZV?$_DebugMallocator@H@@@?$shared_ptr@V__ExceptionPtr@@@std@@QEAAXPEAV__ExceptionPtr@@P6AX0@ZV?$_DebugMallocator@H@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56960,"/size":144,"@id":"??YDName@@QEAAAEAV0@AEBV0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56976,"/size":144,"@id":"??YDName@@QEAAAEAV0@AEBV0@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85428,"/size":228,"@id":"?_CallCopyCtor@__ExceptionPtr@@AEBAXPEAX0_KQEBU_s_CatchableType@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202896,"/size":708,"@id":"__init_numeric"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425104,"/size":64,"@id":"_copysignf"}
