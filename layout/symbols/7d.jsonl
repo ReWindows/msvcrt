@@ -10,7 +10,7 @@
 {"/rva":109052,"/size":420,"/vaddr":4564560380,"@id":"_chsize_nolock"}
 {"/rva":607680,"/size":0,"/vaddr":4565059008,"@id":"_core_crt_dll_init_completed"}
 {"/rva":136080,"/size":32,"/vaddr":4564587408,"@id":"_ismbbkpunct_l"}
-{"/rva":239412,"/size":16,"/vaddr":4564690740,"@id":"_unlockexit"}
+{"/rva":239460,"/size":16,"/vaddr":4564690788,"@id":"_unlockexit"}
 {"/rva":34408,"/size":72,"/vaddr":4564485736,"@id":"_validdrive"}
-{"/procedure_size":25,"/rva":481847,"/size":25,"/vaddr":4564933175,"@id":"_wtmpnam_helper$fin$0"}
+{"/procedure_size":25,"/rva":482167,"/size":25,"/vaddr":4564933495,"@id":"_wtmpnam_helper$fin$0"}
 {"/rva":488136,"/size":0,"/vaddr":4564939464,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}

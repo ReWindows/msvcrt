@@ -1,7 +1,7 @@
 {"/rva":103392,"/size":16,"/vaddr":4564554720,"@id":"_aligned_malloc_dbg"}
-{"/rva":237792,"/size":336,"/vaddr":4564689120,"@id":"_filbuf_s"}
+{"/rva":237832,"/size":344,"/vaddr":4564689160,"@id":"_filbuf_s"}
 {"/rva":175020,"/size":36,"/vaddr":4564626348,"@id":"_initp_misc_winsig"}
-{"/rva":301104,"/size":64,"/vaddr":4564752432,"@id":"_snscanf_l"}
-{"/rva":469256,"/size":124,"/vaddr":4564920584,"@id":"_sptype"}
+{"/rva":301296,"/size":64,"/vaddr":4564752624,"@id":"_snscanf_l"}
+{"/rva":469576,"/size":124,"/vaddr":4564920904,"@id":"_sptype"}
 {"/rva":23264,"/size":432,"/vaddr":4564474592,"@id":"_wctomb_s_l"}
-{"/procedure_size":24,"/rva":481320,"/size":24,"/vaddr":4564932648,"@id":"fputws$fin$0"}
+{"/procedure_size":24,"/rva":481640,"/size":24,"/vaddr":4564932968,"@id":"fputws$fin$0"}

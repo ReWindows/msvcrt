@@ -6,8 +6,8 @@
 {"/rva":79392,"/size":44,"/vaddr":4564530720,"@id":"?_Doraise@bad_exception@std@@MEBAXXZ"}
 {"/procedure_size":169,"/rva":208124,"/size":169,"/vaddr":4564659452,"@id":"GetLcidFromLangCountry"}
 {"/rva":488424,"/size":0,"/vaddr":4564939752,"@id":"__imp_GetSystemTimeAsFileTime"}
-{"/rva":468640,"/size":36,"/vaddr":4564919968,"@id":"_clrfp"}
+{"/rva":468960,"/size":36,"/vaddr":4564920288,"@id":"_clrfp"}
 {"/rva":28432,"/size":224,"/vaddr":4564479760,"@id":"_getdiskfree"}
-{"/procedure_size":527,"/rva":374292,"/size":527,"/vaddr":4564825620,"@id":"_strupr_s_l_stat"}
-{"/procedure_size":27,"/rva":481057,"/size":27,"/vaddr":4564932385,"@id":"_wperror$fin$0"}
-{"/rva":320464,"/size":156,"/vaddr":4564771792,"@id":"fwrite"}
+{"/procedure_size":527,"/rva":374612,"/size":527,"/vaddr":4564825940,"@id":"_strupr_s_l_stat"}
+{"/procedure_size":27,"/rva":481377,"/size":27,"/vaddr":4564932705,"@id":"_wperror$fin$0"}
+{"/rva":320656,"/size":156,"/vaddr":4564771984,"@id":"fwrite"}

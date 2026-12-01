@@ -4,13 +4,13 @@
 {"/rva":532528,"/size":0,"/vaddr":4564983856,"@id":"??_R2__non_rtti_object@@8"}
 {"/rva":579356,"/size":0,"/vaddr":4565030684,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":166112,"/size":16,"/vaddr":4564617440,"@id":"___unguarded_readlc_active_add_func"}
-{"/rva":370560,"/size":112,"/vaddr":4564821888,"@id":"__ascii_memicmp"}
+{"/rva":370880,"/size":112,"/vaddr":4564822208,"@id":"__ascii_memicmp"}
 {"/rva":487216,"/size":0,"/vaddr":4564938544,"@id":"__imp_GetConsoleCP"}
 {"/rva":487560,"/size":0,"/vaddr":4564938888,"@id":"__imp_SetFileAttributesW"}
 {"/rva":519488,"/size":0,"/vaddr":4564970816,"@id":"__real@3f811110df01232d"}
-{"/procedure_size":25,"/rva":480268,"/size":25,"/vaddr":4564931596,"@id":"_alloc_osfhnd$fin$1"}
-{"/rva":294304,"/size":48,"/vaddr":4564745632,"@id":"_fwprintf_p"}
+{"/procedure_size":25,"/rva":480588,"/size":25,"/vaddr":4564931916,"@id":"_alloc_osfhnd$fin$1"}
+{"/rva":294496,"/size":48,"/vaddr":4564745824,"@id":"_fwprintf_p"}
 {"/rva":141504,"/size":64,"/vaddr":4564592832,"@id":"_mbctohira_l"}
 {"/rva":97680,"/size":288,"/vaddr":4564549008,"@id":"_wsystem"}
 {"/procedure_size":612,"/rva":16592,"/size":612,"/vaddr":4564467920,"@id":"strtoxq"}
-{"/rva":303964,"/size":356,"/vaddr":4564755292,"@id":"vfprintf_helper"}
+{"/rva":304156,"/size":356,"/vaddr":4564755484,"@id":"vfprintf_helper"}

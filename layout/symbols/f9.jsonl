@@ -4,4 +4,4 @@
 {"/rva":4896,"/size":16,"/vaddr":4564456224,"@id":"__toascii"}
 {"/rva":9312,"/size":240,"/vaddr":4564460640,"@id":"_ecvt_s"}
 {"/rva":137456,"/size":96,"/vaddr":4564588784,"@id":"_ismbckata_l"}
-{"/rva":302112,"/size":60,"/vaddr":4564753440,"@id":"sscanf"}
+{"/rva":302304,"/size":60,"/vaddr":4564753632,"@id":"sscanf"}

@@ -9,5 +9,5 @@
 {"/rva":10080,"/size":384,"/vaddr":4564461408,"@id":"_gcvt_s"}
 {"/rva":33264,"/size":240,"/vaddr":4564484592,"@id":"_getdrive"}
 {"/rva":13184,"/size":32,"/vaddr":4564464512,"@id":"_iswlower_l"}
-{"/rva":406576,"/size":16,"/vaddr":4564857904,"@id":"_mkgmtime"}
-{"/rva":258400,"/size":2668,"/vaddr":4564709728,"@id":"_vcprintf_s_l"}
+{"/rva":406896,"/size":16,"/vaddr":4564858224,"@id":"_mkgmtime"}
+{"/rva":258448,"/size":2668,"/vaddr":4564709776,"@id":"_vcprintf_s_l"}

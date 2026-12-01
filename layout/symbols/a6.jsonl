@@ -7,6 +7,6 @@
 {"/rva":168528,"/size":192,"/vaddr":4564619856,"@id":"_free_locale"}
 {"/rva":163248,"/size":16,"/vaddr":4564614576,"@id":"_malloc_dbg"}
 {"/rva":593112,"/size":0,"/vaddr":4565044440,"@id":"_timezone"}
-{"/rva":472080,"/size":3008,"/vaddr":4564923408,"@id":"pow"}
+{"/rva":472400,"/size":3008,"/vaddr":4564923728,"@id":"pow"}
 {"/rva":197360,"/size":176,"/vaddr":4564648688,"@id":"strerror"}
 {"/rva":26800,"/size":116,"/vaddr":4564478128,"@id":"wctob"}

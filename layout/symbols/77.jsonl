@@ -8,5 +8,5 @@
 {"/rva":117248,"/size":224,"/vaddr":4564568576,"@id":"_get_osfhandle"}
 {"/rva":139520,"/size":16,"/vaddr":4564590848,"@id":"_ismbstrail"}
 {"/procedure_size":647,"/rva":181000,"/size":647,"/vaddr":4564632328,"@id":"_putenv_helper"}
-{"/rva":316112,"/size":208,"/vaddr":4564767440,"@id":"fgetws"}
-{"/procedure_size":27,"/rva":480849,"/size":27,"/vaddr":4564932177,"@id":"setlocale$fin$1"}
+{"/rva":316304,"/size":208,"/vaddr":4564767632,"@id":"fgetws"}
+{"/procedure_size":27,"/rva":481169,"/size":27,"/vaddr":4564932497,"@id":"setlocale$fin$1"}

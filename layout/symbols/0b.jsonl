@@ -7,6 +7,6 @@
 {"/rva":32768,"/size":336,"/vaddr":4564484096,"@id":"_chdir"}
 {"/rva":531944,"/size":0,"/vaddr":4564983272,"@id":"_d_inf"}
 {"/rva":114576,"/size":52,"/vaddr":4564565904,"@id":"_ungetch"}
-{"/rva":303824,"/size":48,"/vaddr":4564755152,"@id":"_vfprintf_p_l"}
+{"/rva":304016,"/size":48,"/vaddr":4564755344,"@id":"_vfprintf_p_l"}
 {"/rva":30564,"/size":332,"/vaddr":4564481892,"@id":"_wfindnext64i32"}
-{"/rva":478080,"/size":239,"/vaddr":4564929408,"@id":"memset"}
+{"/rva":478400,"/size":239,"/vaddr":4564929728,"@id":"memset"}

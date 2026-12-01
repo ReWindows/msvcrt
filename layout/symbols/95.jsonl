@@ -9,5 +9,5 @@
 {"/rva":120196,"/size":364,"/vaddr":4564571524,"@id":"_mktemp_s_X"}
 {"/rva":17280,"/size":48,"/vaddr":4564468608,"@id":"_strtoi64_l"}
 {"/procedure_size":80,"/rva":216572,"/size":80,"/vaddr":4564667900,"@id":"_whiteout"}
-{"/procedure_size":78,"/rva":434288,"/size":78,"/vaddr":4564885616,"@id":"domain_err"}
-{"/rva":291008,"/size":32,"/vaddr":4564742336,"@id":"getwchar"}
+{"/procedure_size":78,"/rva":434608,"/size":78,"/vaddr":4564885936,"@id":"domain_err"}
+{"/rva":291200,"/size":32,"/vaddr":4564742528,"@id":"getwchar"}

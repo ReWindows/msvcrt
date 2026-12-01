@@ -9,9 +9,9 @@
 {"/rva":207264,"/size":376,"/vaddr":4564658592,"@id":"__report_gsfailure"}
 {"/rva":488568,"/size":0,"/vaddr":4564939896,"@id":"__xc_z"}
 {"/rva":8528,"/size":32,"/vaddr":4564459856,"@id":"_chvalidator"}
-{"/rva":314252,"/size":148,"/vaddr":4564765580,"@id":"_fclose_nolock"}
-{"/rva":238976,"/size":80,"/vaddr":4564690304,"@id":"_get_winver"}
-{"/rva":242080,"/size":76,"/vaddr":4564693408,"@id":"_lock"}
-{"/procedure_size":1386,"/rva":389184,"/size":1386,"/vaddr":4564840512,"@id":"_store_winword"}
+{"/rva":314444,"/size":148,"/vaddr":4564765772,"@id":"_fclose_nolock"}
+{"/rva":239024,"/size":80,"/vaddr":4564690352,"@id":"_get_winver"}
+{"/rva":242128,"/size":76,"/vaddr":4564693456,"@id":"_lock"}
+{"/procedure_size":1386,"/rva":389504,"/size":1386,"/vaddr":4564840832,"@id":"_store_winword"}
 {"/rva":30236,"/size":328,"/vaddr":4564481564,"@id":"_wfindfirst64i32"}
-{"/rva":403296,"/size":16,"/vaddr":4564854624,"@id":"gmtime"}
+{"/rva":403616,"/size":16,"/vaddr":4564854944,"@id":"gmtime"}

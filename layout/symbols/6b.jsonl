@@ -8,9 +8,9 @@
 {"/rva":488392,"/size":0,"/vaddr":4564939720,"@id":"__imp_GetLocalTime"}
 {"/rva":176480,"/size":80,"/vaddr":4564627808,"@id":"__pctype_func"}
 {"/rva":521304,"/size":0,"/vaddr":4564972632,"@id":"__real@3ec71de3a4e13e7d"}
-{"/rva":290976,"/size":0,"/vaddr":4564742304,"@id":"_fgetchar"}
+{"/rva":291168,"/size":0,"/vaddr":4564742496,"@id":"_fgetchar"}
 {"/rva":179936,"/size":48,"/vaddr":4564631264,"@id":"_local_unwind"}
-{"/rva":231404,"/size":268,"/vaddr":4564682732,"@id":"_safecrt_cfltcvt"}
-{"/rva":471536,"/size":160,"/vaddr":4564922864,"@id":"_setjmpex"}
-{"/rva":312176,"/size":688,"/vaddr":4564763504,"@id":"_wtempnam"}
+{"/rva":231452,"/size":268,"/vaddr":4564682780,"@id":"_safecrt_cfltcvt"}
+{"/rva":471856,"/size":160,"/vaddr":4564923184,"@id":"_setjmpex"}
+{"/rva":312368,"/size":688,"/vaddr":4564763696,"@id":"_wtempnam"}
 {"/procedure_size":149,"/rva":94260,"/size":149,"/vaddr":4564545588,"@id":"wcomexecmd#1"}
