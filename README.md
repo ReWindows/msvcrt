@@ -3,7 +3,7 @@
 What `msvcrt` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-47 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+48 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -90,3 +90,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `2222928953-3D6633E02A7A1306A00D36101110A822-1` | Windows 10.0.26200.9445 | 3 |
 | `1901987956-FC0417B8DF754857A6826A24039CC49D-1` | Windows 10.0.26300.9711 | 3 |
 | `1925527876-B35E2F638BA52A9820EA9FD5C8B807DA-1` | Windows 10.0.28000.1575 | 3 |
+| `3608084387-A1F9100C3729F1109754836B3F295117-1` | Windows 10.0.28000.1836 | 3 |
